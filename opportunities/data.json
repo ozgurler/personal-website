@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27",
- "count": 55,
+ "updated": "2026-11-28",
+ "count": 57,
  "items": [
   {
    "title": "RFP 26-028 - Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
@@ -52,23 +52,6 @@
    "due_iso": "2026-12-07",
    "country": "US",
    "kind": "government",
-   "category": "cybersecurity"
-  },
-  {
-   "title": "RFP \u2014 RHIT Cybersecurity Program Proposal",
-   "url": "https://nrhp.org/wp-content/uploads/2026/10/NRHPF_RHIT_Cybersecurity_RFP_2026.pdf",
-   "buyer": "Nevada Rural Hospital Partners Foundation",
-   "region": "Nevada",
-   "due": "no date listed",
-   "summary": "Cybersecurity program for rural hospitals including governance, HIPAA compliance, risk assessments, and managed security services.",
-   "tags": [
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
-   "kind": "nonprofit",
    "category": "cybersecurity"
   },
   {
@@ -259,6 +242,23 @@
    "category": "CRM & business systems"
   },
   {
+   "title": "Grants and Contributions Information Management System (GCIMS) Business and Financial Functions Integration",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-939-28540338",
+   "buyer": "Office of Infrastructure of Canada (INFC)",
+   "region": "",
+   "due": "Dec 08",
+   "summary": "Design and implement financial functions integration for grants management system with SAP.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-08",
+   "country": "CA",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
    "title": "Facility Maintenance Information System",
    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261118002",
    "buyer": "NYC Health + Hospitals",
@@ -378,6 +378,23 @@
    "category": "web & digital"
   },
   {
+   "title": "Website Redesign and Brand Management",
+   "url": "https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf",
+   "buyer": "Westside Resource Center",
+   "region": "",
+   "due": "no date listed",
+   "summary": "Redesign website with ADA/WCAG 2.2 AA compliance and improved language access.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
    "title": "USAC RFP: Enterprise Data Platform",
    "url": "https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view",
    "buyer": "FEDERAL COMMUNICATIONS COMMISSION",
@@ -425,6 +442,23 @@
    "scope": "US federal",
    "due_iso": "2026-12-11",
    "country": "US",
+   "kind": "government",
+   "category": "data & AI"
+  },
+  {
+   "title": "Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011",
+   "buyer": "Department of Transport (TC)",
+   "region": "*Canada",
+   "due": "Dec 17",
+   "summary": "Provide weekly air freight rate data for Canadian international origin/destination trade flows.",
+   "tags": [
+    "data & AI"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-17",
+   "country": "CA",
    "kind": "government",
    "category": "data & AI"
   },

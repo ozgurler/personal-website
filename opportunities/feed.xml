@@ -25,13 +25,6 @@
 <category>cybersecurity</category>
 </item>
 <item>
-<title>RFP — RHIT Cybersecurity Program Proposal</title>
-<link>https://nrhp.org/wp-content/uploads/2026/10/NRHPF_RHIT_Cybersecurity_RFP_2026.pdf</link>
-<guid isPermaLink="false">https://nrhp.org/wp-content/uploads/2026/10/NRHPF_RHIT_Cybersecurity_RFP_2026.pdf</guid>
-<description>Nonprofit &amp; foundation, Nevada Rural Hospital Partners Foundation. Due no date listed. Cybersecurity program for rural hospitals including governance, HIPAA compliance, risk assessments, and managed security services.</description>
-<category>cybersecurity</category>
-</item>
-<item>
 <title>DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)</title>
 <link>https://sam.gov/workspace/contract/opp/de2e45786d5c4450a810b991e1097175/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/de2e45786d5c4450a810b991e1097175/view</guid>
@@ -109,6 +102,13 @@
 <category>CRM &amp; business systems</category>
 </item>
 <item>
+<title>Grants and Contributions Information Management System (GCIMS) Business and Financial Functions Integration</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-939-28540338</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-939-28540338</guid>
+<description>Canada, Office of Infrastructure of Canada (INFC). Due Dec 08. Design and implement financial functions integration for grants management system with SAP.</description>
+<category>CRM &amp; business systems</category>
+</item>
+<item>
 <title>Facility Maintenance Information System</title>
 <link>https://a856-cityrecord.nyc.gov/RequestDetail/20261118002</link>
 <guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261118002</guid>
@@ -158,6 +158,13 @@
 <category>web &amp; digital</category>
 </item>
 <item>
+<title>Website Redesign and Brand Management</title>
+<link>https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf</link>
+<guid isPermaLink="false">https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf</guid>
+<description>Nonprofit &amp; foundation, Westside Resource Center. Due no date listed. Redesign website with ADA/WCAG 2.2 AA compliance and improved language access.</description>
+<category>web &amp; digital</category>
+</item>
+<item>
 <title>USAC RFP: Enterprise Data Platform</title>
 <link>https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view</guid>
@@ -176,6 +183,13 @@
 <link>https://sam.gov/workspace/contract/opp/f3d5e0f610c0445ea9e09ebb2fa94629/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/f3d5e0f610c0445ea9e09ebb2fa94629/view</guid>
 <description>US federal, STATE, DEPARTMENT OF. Due Dec 11. COTS facial recognition system with enterprise integration capabilities.</description>
+<category>data &amp; AI</category>
+</item>
+<item>
+<title>Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</guid>
+<description>Canada, Department of Transport (TC). Due Dec 17. Provide weekly air freight rate data for Canadian international origin/destination trade flows.</description>
 <category>data &amp; AI</category>
 </item>
 <item>
@@ -338,19 +352,5 @@
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/1dfd083c656f4d6faf0a52753306694d/view</guid>
 <description>US federal, COMMERCE, DEPARTMENT OF. Due no date listed. The National Oceanic and Atmospheric Administration (NOAA) National Environmental Satellite, Data, and Information Service (NESDIS) requires comprehensive management and technical…</description>
 <category>software &amp; apps</category>
-</item>
-<item>
-<title>DA10--Health Services Portfolio Technical Management and Strategic Solutioning Support (HTMS)</title>
-<link>https://sam.gov/workspace/contract/opp/7ca33cb238f948e58e942675e6cae33b/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/7ca33cb238f948e58e942675e6cae33b/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 07. Request for Information Health Services Portfolio Technical Management and Strategic Solutioning Support VA-27-0007804 Introduction This Request for Information (RFI) is for…</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>Mission Enabling Enforcement Services (MEES) -IRS-CI</title>
-<link>https://sam.gov/workspace/contract/opp/715697342234472185da32f932a97451/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/715697342234472185da32f932a97451/view</guid>
-<description>US federal, TREASURY, DEPARTMENT OF THE. Due Dec 08. The Mission Enabling Enforcement Services (MEES) will provide enterprise data engineering, advanced analytics, secure infrastructure, artificial intelligence, machine learning…</description>
-<category>IT consulting &amp; strategy</category>
 </item>
 </channel></rss>
