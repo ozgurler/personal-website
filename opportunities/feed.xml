@@ -4,10 +4,10 @@
 <link>https://www.emreozgurler.com/opportunities/</link>
 <description>Publicly posted technology RFPs from US and Canadian government and nonprofits, updated daily.</description>
 <item>
-<title>RFP 26-028 - Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services</title>
+<title>RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services</title>
 <link>https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf</link>
 <guid isPermaLink="false">https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf</guid>
-<description>Nonprofit &amp; foundation, Mexican American Opportunity Foundation. Due no date listed. Nonprofit seeks co-managed IT, cybersecurity, network management, and Microsoft 365 administration services.</description>
+<description>Nonprofit &amp; foundation, Mexican American Opportunity Foundation (MAOF). Due no date listed. Nonprofit seeks co-managed IT, cybersecurity, network management, and Microsoft 365 administration services.</description>
 <category>managed IT &amp; support</category>
 </item>
 <item>
@@ -158,13 +158,6 @@
 <category>web &amp; digital</category>
 </item>
 <item>
-<title>Website Redesign and Brand Management</title>
-<link>https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf</link>
-<guid isPermaLink="false">https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf</guid>
-<description>Nonprofit &amp; foundation, Westside Resource Center. Due no date listed. Redesign website with ADA/WCAG 2.2 AA compliance and improved language access.</description>
-<category>web &amp; digital</category>
-</item>
-<item>
 <title>USAC RFP: Enterprise Data Platform</title>
 <link>https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view</guid>
@@ -224,7 +217,7 @@
 <title>GE Positive Sequence Flow Software (PSLF)</title>
 <link>https://sam.gov/workspace/contract/opp/91030026a5814b699d5075e6a986c36c/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/91030026a5814b699d5075e6a986c36c/view</guid>
-<description>US federal, ENERGY, DEPARTMENT OF. Due Dec 07. Maintenance renewal for GE Positive Sequence Load Flow (PSLF), with a base and 4 (four) optional years. Please provide a quote to include one-year base period, along with 4…</description>
+<description>US federal, ENERGY, DEPARTMENT OF. Due Dec 07. Maintenance renewal for GE Positive Sequence Load Flow software.</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -256,6 +249,13 @@
 <category>software &amp; apps</category>
 </item>
 <item>
+<title>Pharmacy Patient Workflow Tracking System</title>
+<link>https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 09. Implement pharmacy patient workflow tracking system.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
 <title>PR26881 - UT862-278282 JIRA, Subscription licenses for Innovation, Science and Economic Development Canada</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007254810-Doc6007269289</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007254810-Doc6007269289</guid>
@@ -273,7 +273,7 @@
 <title>Visiopharm Subscription + Perpetual Maintenance</title>
 <link>https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 11. See attached Notice of Intent.</description>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 11. Provide Visiopharm subscription and perpetual maintenance license.</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -294,7 +294,7 @@
 <title>OPM USA HIRE II Support Services - NOTICE OF ACQUISITION STRATEGY</title>
 <link>https://sam.gov/workspace/contract/opp/643c2b54f36249989b91e821eb704344/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/643c2b54f36249989b91e821eb704344/view</guid>
-<description>US federal, GENERAL SERVICES ADMINISTRATION. Due Dec 20. November 25, 2026 NOTICE OF ACQUISITION STRATEGY This letter is an advance notice that the General Services Administration (GSA) Federal Acquisition Service (FAS) Assisted…</description>
+<description>US federal, GENERAL SERVICES ADMINISTRATION. Due Dec 20. Talent acquisition platform with skills-based assessments for federal hiring.</description>
 <category>software &amp; apps</category>
 </item>
 <item>

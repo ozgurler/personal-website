@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28",
- "count": 57,
+ "updated": "2026-11-29",
+ "count": 56,
  "items": [
   {
-   "title": "RFP 26-028 - Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
+   "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
    "url": "https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf",
-   "buyer": "Mexican American Opportunity Foundation",
+   "buyer": "Mexican American Opportunity Foundation (MAOF)",
    "region": "",
    "due": "no date listed",
    "summary": "Nonprofit seeks co-managed IT, cybersecurity, network management, and Microsoft 365 administration services.",
@@ -347,7 +347,7 @@
    "title": "Request for Proposals: Website Redesign",
    "url": "https://thefriends.org/2026/11/16/request-for-proposals-website-redesign/",
    "buyer": "The Friends of the Saint Paul Public Library",
-   "region": "Minnesota",
+   "region": "Saint Paul, Minnesota",
    "due": "Jan 18",
    "summary": "Full website redesign with responsive design, hosting, and ongoing support services.",
    "tags": [
@@ -374,23 +374,6 @@
    "scope": "Nonprofit & foundation",
    "due_iso": null,
    "country": "CA",
-   "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
-   "title": "Website Redesign and Brand Management",
-   "url": "https://westsiderc.org/wp-content/uploads/2026/10/Westside-Website-RFP.pdf",
-   "buyer": "Westside Resource Center",
-   "region": "",
-   "due": "no date listed",
-   "summary": "Redesign website with ADA/WCAG 2.2 AA compliance and improved language access.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
    "kind": "nonprofit",
    "category": "web & digital"
   },
@@ -536,7 +519,7 @@
    "buyer": "ENERGY, DEPARTMENT OF",
    "region": "DC",
    "due": "Dec 07",
-   "summary": "Maintenance renewal for GE Positive Sequence Load Flow (PSLF), with a base and 4 (four) optional years. Please provide a quote to include one-year base period, along with 4\u2026",
+   "summary": "Maintenance renewal for GE Positive Sequence Load Flow software.",
    "tags": [
     "software & apps"
    ],
@@ -616,6 +599,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Pharmacy Patient Workflow Tracking System",
+   "url": "https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "NM",
+   "due": "Dec 09",
+   "summary": "Implement pharmacy patient workflow tracking system.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-09",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "PR26881 - UT862-278282 JIRA, Subscription licenses for Innovation, Science and Economic Development Canada",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007254810-Doc6007269289",
    "buyer": "Department of Public Works and Government Services (PSPC)",
@@ -655,7 +655,7 @@
    "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
    "region": "NC",
    "due": "Dec 11",
-   "summary": "See attached Notice of Intent.",
+   "summary": "Provide Visiopharm subscription and perpetual maintenance license.",
    "tags": [
     "software & apps"
    ],
@@ -706,7 +706,7 @@
    "buyer": "GENERAL SERVICES ADMINISTRATION",
    "region": "DC",
    "due": "Dec 20",
-   "summary": "November 25, 2026 NOTICE OF ACQUISITION STRATEGY This letter is an advance notice that the General Services Administration (GSA) Federal Acquisition Service (FAS) Assisted\u2026",
+   "summary": "Talent acquisition platform with skills-based assessments for federal hiring.",
    "tags": [
     "software & apps"
    ],
@@ -894,23 +894,6 @@
    "region": "",
    "due": "Dec 09",
    "summary": "Please see the attached RFI documents. This name of this anticipated effort was formerly referred to as ISICRASS and CIRCA but will now be IT Control and Material Weakness\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
-   "title": "Pharmacy Patient Workflow Tracking System",
-   "url": "https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NM",
-   "due": "Dec 09",
-   "summary": "Refer to 75H71027Q00004 for solicitation details. Amendment No. 1 posted on 11/25/2026.",
    "tags": [
     "IT consulting & strategy"
    ],
