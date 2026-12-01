@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "count": 56,
+ "updated": "2026-12-01",
+ "count": 47,
  "items": [
   {
    "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
@@ -26,7 +26,7 @@
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
    "region": "",
    "due": "no date listed",
-   "summary": "At this time, an acquisition strategy has not been determined on RFI 36C10B27Q0035.\u00c2 A second RFI has been posted under RFI 36C10B27Q0134. No further updates or information will\u2026",
+   "summary": "Information request on Enterprise Service Desk consolidated effort services.",
    "tags": [
     "managed IT & support"
    ],
@@ -36,40 +36,6 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
-  },
-  {
-   "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-   "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
-   "buyer": "GENERAL SERVICES ADMINISTRATION",
-   "region": "DC",
-   "due": "Dec 07",
-   "summary": "Post-quantum cryptography readiness assessment and validation status documentation.",
-   "tags": [
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "cybersecurity"
-  },
-  {
-   "title": "DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)",
-   "url": "https://sam.gov/workspace/contract/opp/de2e45786d5c4450a810b991e1097175/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 07",
-   "summary": "Enterprise bi-directional medical image and report exchange system.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "National Resources Inventory (NRI) Survey Operations, Statistical Services, Data Systems, and Technical Support Sources Sought Notice",
@@ -293,23 +259,6 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "RFP CRM Implementation",
-   "url": "https://ufwfoundation.org/about/careers/rfpcrmimplementation/",
-   "buyer": "UFW Foundation",
-   "region": "",
-   "due": "no date listed",
-   "summary": "CRM platform and implementation for high-security multi-department environment.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "CRM & business systems"
-  },
-  {
    "title": "Digital Pesticide Labeling Platform Pilot",
    "url": "https://sam.gov/workspace/contract/opp/30316c938edf4019a4b97cd8777f4e09/view",
    "buyer": "ENVIRONMENTAL PROTECTION AGENCY",
@@ -376,23 +325,6 @@
    "country": "CA",
    "kind": "nonprofit",
    "category": "web & digital"
-  },
-  {
-   "title": "USAC RFP: Enterprise Data Platform",
-   "url": "https://sam.gov/workspace/contract/opp/3034e3cb78094813804161ce95ffd33d/view",
-   "buyer": "FEDERAL COMMUNICATIONS COMMISSION",
-   "region": "DC",
-   "due": "Dec 07",
-   "summary": "Update: Proposal due date extened to December 7, 2026, at 11:00 AM ET. At the request of the Federal Communications Commission (FCC) Office of Managing Director (OMD), and to\u2026",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "data & AI"
   },
   {
    "title": "Mesh and Hydrodynamic Framework for Shellfish Water Classification Program",
@@ -478,74 +410,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "7A21--Electronic Quality Management Software System IDIQ",
-   "url": "https://sam.gov/workspace/contract/opp/6fb99714204d412ba40d625e346a38ec/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 07",
-   "summary": "THIS REQUEST FOR INFORMATION (RFI) IS ISSUED SOLELY FOR INFORMATION AND PLANNING PURPOSES ONLY AND DOES NOT CONSTITUTE A SOLICITATION. THE SUBMISSION OF PRICING, CAPABILITIES FOR\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "JamF Software Licenses",
-   "url": "https://sam.gov/workspace/contract/opp/c1e67a020a6d48b396f06a1fb7b36300/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 07",
-   "summary": "The Food and Drug Administration\u0092s (FDA) Center for Drug Evaluation and Research (CDER) to procure to renew the licensing, maintenance, and support for the JamF Casper Suite\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "GE Positive Sequence Flow Software (PSLF)",
-   "url": "https://sam.gov/workspace/contract/opp/91030026a5814b699d5075e6a986c36c/view",
-   "buyer": "ENERGY, DEPARTMENT OF",
-   "region": "DC",
-   "due": "Dec 07",
-   "summary": "Maintenance renewal for GE Positive Sequence Load Flow software.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-   "url": "https://sam.gov/workspace/contract/opp/584d9822a413468ba6f859a7452c6710/view",
-   "buyer": "GENERAL SERVICES ADMINISTRATION",
-   "region": "DC",
-   "due": "Dec 07",
-   "summary": "Federal agencies are preparing for the transition from cryptographic algorithms that may be vulnerable to future quantum computing attacks to quantum-resistant cryptographic\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "36C25527Q0049 - IVX & Cerner to Interface with EHRM",
@@ -852,23 +716,6 @@
    "country": "US",
    "kind": "government",
    "category": "software & apps"
-  },
-  {
-   "title": "DA10--Health Services Portfolio Technical Management and Strategic Solutioning Support (HTMS)",
-   "url": "https://sam.gov/workspace/contract/opp/7ca33cb238f948e58e942675e6cae33b/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 07",
-   "summary": "Request for Information Health Services Portfolio Technical Management and Strategic Solutioning Support VA-27-0007804 Introduction This Request for Information (RFI) is for\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-07",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
   },
   {
    "title": "Mission Enabling Enforcement Services (MEES) -IRS-CI",
