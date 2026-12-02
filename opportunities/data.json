@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01",
- "count": 47,
+ "updated": "2026-12-02",
+ "count": 53,
  "items": [
   {
    "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
@@ -38,40 +38,6 @@
    "category": "managed IT & support"
   },
   {
-   "title": "National Resources Inventory (NRI) Survey Operations, Statistical Services, Data Systems, and Technical Support Sources Sought Notice",
-   "url": "https://sam.gov/workspace/contract/opp/90129b9c283448a68725a859274c52c5/view",
-   "buyer": "AGRICULTURE, DEPARTMENT OF",
-   "region": "DC",
-   "due": "Dec 08",
-   "summary": "THIS IS NOT A SOLICITATION This Sources Sought Notice is issued solely for information and planning purposes and does not constitute a solicitation, Request for Proposal (RFP)\u2026",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-08",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
-   "title": "1N001-265342 - Request for Information (RFI) \u2013 Cloud-Based Library Services Platform (LSP)",
-   "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110030881?anId=ANONYMOUS",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Dec 08",
-   "summary": "Information on cloud-based library services platforms for Supreme Court of Canada.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
    "title": "Emergency Alert SaaS Solution",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-794-96635747",
    "buyer": "Department of Agriculture and Agri-Food (AAFC)",
@@ -85,6 +51,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-14",
    "country": "CA",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "Extraction and Conversion of Mixed Media Files for FAA 9/11 Project - Digital Format",
+   "url": "https://sam.gov/workspace/contract/opp/7a5a14bee18841549a2052fb29178ed1/view",
+   "buyer": "NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+   "region": "",
+   "due": "Dec 18",
+   "summary": "Combined Synopsis Solicitation is attached",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
    "kind": "government",
    "category": "cloud & infrastructure"
   },
@@ -123,12 +106,63 @@
    "category": "cloud & infrastructure"
   },
   {
+   "title": "R499--Pension Optimization Initiative (POI) Request for Information (RFI)",
+   "url": "https://sam.gov/workspace/contract/opp/5e6bd2f534b249de8cc059f703f4f8e0/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Jan 07",
+   "summary": "Request for Information (RFI) Pension Optimization Initiative (POI) Section 1: Introduction, Purpose and Market-Research Objective THIS IS NOT A SOLICITATION.\u00c2 The Department of\u2026",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-07",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
+   "url": "https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view",
+   "buyer": "COMMERCE, DEPARTMENT OF",
+   "region": "VA",
+   "due": "Jan 08",
+   "summary": "Please see the attachments for description of this Requiest for Information (RFI).",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
    "title": "SATELLITE TELVISION PROGRAMMING SERVICES",
    "url": "https://sam.gov/workspace/contract/opp/d683cce433b64f6d9e156b7e51588685/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
    "region": "CA",
    "due": "Dec 09",
    "summary": "1. This is a combined synopsis/solicitation for commercial services prepared in accordance with FAR Part 12, as supplemented with additional information included in this notice.\u2026",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-09",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "SATELLITE TELEVISION PROGRAMMING SERVICES",
+   "url": "https://sam.gov/workspace/contract/opp/7ab1b50352944957bcc7d7adefcf9ca9/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "CA",
+   "due": "Dec 09",
+   "summary": "AMENDMENT 0002 - Solicitation 36C26127Q0113 \u0096 Satellite Television Programming Services The Department of Veterans Affairs, Network Contracting Office 21, hereby issues Amendment\u2026",
    "tags": [
     "telecom & networking"
    ],
@@ -191,40 +225,6 @@
    "category": "telecom & networking"
   },
   {
-   "title": "Records Management System Southeastern Power",
-   "url": "https://sam.gov/workspace/contract/opp/75df0a1c712e435bb2decfcca8278a5d/view",
-   "buyer": "ENERGY, DEPARTMENT OF",
-   "region": "GA",
-   "due": "Dec 08",
-   "summary": "Southeastern Power Administration (SEPA) is seeking information from qualified vendors with proven expertise in providing an onsite Records Management System (RMS) to perform the\u2026",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-08",
-   "country": "US",
-   "kind": "government",
-   "category": "CRM & business systems"
-  },
-  {
-   "title": "Grants and Contributions Information Management System (GCIMS) Business and Financial Functions Integration",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-939-28540338",
-   "buyer": "Office of Infrastructure of Canada (INFC)",
-   "region": "",
-   "due": "Dec 08",
-   "summary": "Design and implement financial functions integration for grants management system with SAP.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "CRM & business systems"
-  },
-  {
    "title": "Facility Maintenance Information System",
    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261118002",
    "buyer": "NYC Health + Hospitals",
@@ -259,18 +259,18 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "Digital Pesticide Labeling Platform Pilot",
-   "url": "https://sam.gov/workspace/contract/opp/30316c938edf4019a4b97cd8777f4e09/view",
-   "buyer": "ENVIRONMENTAL PROTECTION AGENCY",
+   "title": "R605--AJCC Cancer Journals (VA-27-00020472)",
+   "url": "https://sam.gov/workspace/contract/opp/aeb4ddf09d654c3a9172e3d0a38e38b9/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
    "region": "",
-   "due": "Dec 08",
-   "summary": "Build digital platform for pesticide labeling pilot program.",
+   "due": "Dec 09",
+   "summary": "Sources Sought Notice Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 4 ** IMPORTANT: Please read this notice in full BEFORE responding! ** The Department\u2026",
    "tags": [
     "web & digital"
    ],
    "value": "",
    "scope": "US federal",
-   "due_iso": "2026-12-08",
+   "due_iso": "2026-12-09",
    "country": "US",
    "kind": "government",
    "category": "web & digital"
@@ -290,6 +290,23 @@
    "due_iso": "2026-12-15",
    "country": "US",
    "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
+   "title": "Transport Canada Migration Preparedness - Canada.ca",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-597-96078053",
+   "buyer": "Department of Transport (TC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Dec 15",
+   "summary": "Assess Transport Canada's web migration readiness to Canada.ca platform and develop modernization roadmap.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-15",
+   "country": "CA",
+   "kind": "government",
    "category": "web & digital"
   },
   {
@@ -412,40 +429,6 @@
    "category": "data & AI"
   },
   {
-   "title": "36C25527Q0049 - IVX & Cerner to Interface with EHRM",
-   "url": "https://sam.gov/workspace/contract/opp/ef0438d3bd8f46a6bbb2e5085994e346/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "MO",
-   "due": "Dec 08",
-   "summary": "This is the Combined Synopsis/Solicitation notice for the IVX & Cerner software to interface with EHRM. See the document, Combined Synopsis-Solicitation_36C25527Q0049, document\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-08",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA10--BASE: 12/11/2026 through 12/10/2027. 523-27-1-3801-0004 - MedBridge (VA-27-00017114)",
-   "url": "https://sam.gov/workspace/contract/opp/d4eba5ee37c94c90842a543c80589468/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 08",
-   "summary": "Intent to Sole Source-Proprietary and Exclusive to Publisher",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-08",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
    "url": "https://sam.gov/workspace/contract/opp/0b48a6495bdb4fe5b3cb53e0b962a913/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -497,12 +480,63 @@
    "category": "software & apps"
   },
   {
+   "title": "Etech System Software for Laundry CTX",
+   "url": "https://sam.gov/workspace/contract/opp/59d7011a10ee494e9ad289bd66289833/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "TX",
+   "due": "Dec 10",
+   "summary": "Sources Sought: The requirement is for Laundry 226 eVue Monorail Control System Software and Hardware Upgrade. The contractor shall furnish, install, configure, test, commission\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-10",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "COMMERCIAL DATABASE SERVICES FOR RESPONDENT LOCATING AND CONTACT INFORMATION",
    "url": "https://sam.gov/workspace/contract/opp/477c4688593e49a180f8439db7e28d6c/view",
    "buyer": "COMMERCE, DEPARTMENT OF",
    "region": "MD",
    "due": "Dec 10",
    "summary": "The U.S. Census Bureau is conducting market research to determine the availability and capabilities of commercial sources that can provide secure access to a comprehensive\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-10",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Stat!Ref Annual subscription renewal",
+   "url": "https://sam.gov/workspace/contract/opp/66461c2cd63c4349bade96704bccecc1/view",
+   "buyer": "SOCIAL SECURITY ADMINISTRATION",
+   "region": "",
+   "due": "Dec 10",
+   "summary": "Stat!Ref Annual subscription renewal - base year +2 OYs Access medical conditions to see if alleged symptoms match the condition. Look up unfamiliar conditions and formulate\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-10",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "6515--Small-form Factor Computer (NeuroWorks/SleepWorks",
+   "url": "https://sam.gov/workspace/contract/opp/5cab61ef62bf46e9a5da599dec85f471/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 10",
+   "summary": "PAGE 1 OF 1. REQUISITION NO. 2. CONTRACT NO. 3. AWARD/EFFECTIVE DATE 4. ORDER NO. 5. SOLICITATION NUMBER 6. SOLICITATION ISSUE DATE a. NAME b. TELEPHONE NO. (No Collect Calls) 8.\u2026",
    "tags": [
     "software & apps"
    ],
@@ -537,6 +571,23 @@
    "region": "",
    "due": "Dec 11",
    "summary": "Utilization management software with enterprise licensing and EHR integration.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-11",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "FDA Continuing Education Portal",
+   "url": "https://sam.gov/workspace/contract/opp/6dc7ddd37af74e56bacada4bad782146/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Dec 11",
+   "summary": "The purpose of this SSN is to increase the Government\u0092s understanding and knowledge of the commercial marketplace concerning its ability to provide the capabilities described in\u2026",
    "tags": [
     "software & apps"
    ],
@@ -718,23 +769,6 @@
    "category": "software & apps"
   },
   {
-   "title": "Mission Enabling Enforcement Services (MEES) -IRS-CI",
-   "url": "https://sam.gov/workspace/contract/opp/715697342234472185da32f932a97451/view",
-   "buyer": "TREASURY, DEPARTMENT OF THE",
-   "region": "DC",
-   "due": "Dec 08",
-   "summary": "The Mission Enabling Enforcement Services (MEES) will provide enterprise data engineering, advanced analytics, secure infrastructure, artificial intelligence, machine learning\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-08",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
    "title": "DA10--IT Control and Material Weakness Remediation [TSS Re-compete] (VA-27-00001285)",
    "url": "https://sam.gov/workspace/contract/opp/cfd2bb292b394e778a636a84f39ca4ef/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -747,6 +781,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-09",
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustainment & Enhancement Services (New contract) & Optional Task (VA-27-00012010)",
+   "url": "https://sam.gov/workspace/contract/opp/bb350d4f94a24dba87a2c5ed1209cf40/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 14",
+   "summary": "Request for Information Education Veteran Readiness and Employment Products Delivery Services (VA-27-00012010) Introduction This Request for Information (RFI) is for planning\u2026",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-14",
    "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"
@@ -766,6 +817,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-15",
    "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "RPA IT Planning Solution",
+   "url": "https://sam.gov/workspace/contract/opp/6cf74a6c11b44cd59f6d0d7c920dd24a/view",
+   "buyer": "ADMINISTRATIVE OFFICE OF THE US COURTS",
+   "region": "DC",
+   "due": "Dec 15",
+   "summary": "The Administrative Offices of the U.S. Courts (AOUSC) seeks to identify potential vendors with the knowledge, skills, and capabilities necessary to provide commercially available\u2026",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-15",
+   "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"
   },
@@ -793,6 +861,40 @@
    "region": "",
    "due": "no date listed",
    "summary": "This posting serves as notice to industry as to the acquisition strategy for the associated Light Electronic Action Framework Platform Support Services effort.\u00c2 The solicitation\u2026",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": null,
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "DA01--VA OIT BAM Product Line Appeals Modernization - RFI",
+   "url": "https://sam.gov/workspace/contract/opp/1a3c70437f5b470297d91a1c031e691e/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "no date listed",
+   "summary": "A follow up Request for Information has been posted for this procurement on SAM.gov under 36C10B27Q0141.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": null,
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "DA01--VA OIT BAM Product Line Appeals Modernization - RFI",
+   "url": "https://sam.gov/workspace/contract/opp/b153229225ec4841b5745a07977030e4/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "no date listed",
+   "summary": "After participating in demonstrations, VA has a better understanding of what is available in the current marketplace to meet its needs for Appeals Modernization. VA is currently\u2026",
    "tags": [
     "IT consulting & strategy"
    ],
