@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "count": 53,
+ "count": 48,
  "items": [
   {
    "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
@@ -140,40 +140,6 @@
    "category": "cloud & infrastructure"
   },
   {
-   "title": "SATELLITE TELVISION PROGRAMMING SERVICES",
-   "url": "https://sam.gov/workspace/contract/opp/d683cce433b64f6d9e156b7e51588685/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "CA",
-   "due": "Dec 09",
-   "summary": "1. This is a combined synopsis/solicitation for commercial services prepared in accordance with FAR Part 12, as supplemented with additional information included in this notice.\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
-   "title": "SATELLITE TELEVISION PROGRAMMING SERVICES",
-   "url": "https://sam.gov/workspace/contract/opp/7ab1b50352944957bcc7d7adefcf9ca9/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "CA",
-   "due": "Dec 09",
-   "summary": "AMENDMENT 0002 - Solicitation 36C26127Q0113 \u0096 Satellite Television Programming Services The Department of Veterans Affairs, Network Contracting Office 21, hereby issues Amendment\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
    "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
    "url": "https://sam.gov/workspace/contract/opp/a6973d34a467470fad9f87454e755960/view",
    "buyer": "COMMERCE, DEPARTMENT OF",
@@ -257,23 +223,6 @@
    "country": "US",
    "kind": "nonprofit",
    "category": "CRM & business systems"
-  },
-  {
-   "title": "R605--AJCC Cancer Journals (VA-27-00020472)",
-   "url": "https://sam.gov/workspace/contract/opp/aeb4ddf09d654c3a9172e3d0a38e38b9/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 09",
-   "summary": "Sources Sought Notice Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 4 ** IMPORTANT: Please read this notice in full BEFORE responding! ** The Department\u2026",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "web & digital"
   },
   {
    "title": "Request for Proposal for Website Redesign: Ruralhome.org",
@@ -427,23 +376,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
-   "url": "https://sam.gov/workspace/contract/opp/0b48a6495bdb4fe5b3cb53e0b962a913/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 09",
-   "summary": "Title: Radiology and Cardiology Foundational Enterprise Imaging System Please see the attached Solicitation.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "Pharmacy Patient Workflow Tracking System",
@@ -767,23 +699,6 @@
    "country": "US",
    "kind": "government",
    "category": "software & apps"
-  },
-  {
-   "title": "DA10--IT Control and Material Weakness Remediation [TSS Re-compete] (VA-27-00001285)",
-   "url": "https://sam.gov/workspace/contract/opp/cfd2bb292b394e778a636a84f39ca4ef/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 09",
-   "summary": "Please see the attached RFI documents. This name of this anticipated effort was formerly referred to as ISICRASS and CIRCA but will now be IT Control and Material Weakness\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
   },
   {
    "title": "DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustainment & Enhancement Services (New contract) & Optional Task (VA-27-00012010)",

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RFP Digest, December 02, 2026 | Emre Ozgurler</title>
+<meta name="description" content="Weekly RFP Digest issue of December 02, 2026: 25 opportunities.">
+<link rel="canonical" href="https://www.emreozgurler.com/opportunities/issues/2026-12-02.html">
+<link rel="alternate" type="application/rss+xml" title="RFP Digest" href="/opportunities/feed.xml">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="preload" href="/fonts/BarlowCondensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Page layout only. Colours, fonts, top bar, header band and footer come from the
+     site's shared /theme.css so this page follows the rest of emreozgurler.com. */
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{line-height:1.55;font-size:17px;-webkit-text-size-adjust:100%}
+  .wrap{max-width:960px;margin:0 auto}
+  .eo-nav .links{display:flex;align-items:center;gap:.2rem}
+  .eo-nav .links a:not(.back){font-weight:500;font-size:.95rem;color:#000;text-decoration:none;padding:.5rem .8rem;border-radius:8px}
+  .eo-nav .links a:not(.back):hover,.eo-nav .links a.on{background:var(--mint)}
+  .eo-nav .links .back{margin-left:.5rem}
+  header{padding:clamp(2.2rem,6vh,3.6rem) clamp(1.1rem,4vw,3rem) clamp(2.2rem,6vh,3.4rem)}
+  header h1{margin:.5rem 0 .9rem}
+  header p{max-width:40em;font-size:1.08rem}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,11rem));gap:.8rem;margin-top:1.6rem}
+  .stats div{background:#fff;color:var(--text);border-radius:12px;padding:.8rem 1rem .9rem;font-size:.9rem}
+  .stats b{display:block;font-family:var(--display);font-weight:700;font-size:2.1rem;line-height:1;color:var(--green);margin-bottom:.25rem}
+  main{padding:clamp(2rem,6vh,3.5rem) clamp(1.1rem,4vw,3rem) clamp(2.5rem,7vh,4rem)}
+  .tools{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .pills a,.pills button{font:500 .9rem var(--body);color:var(--green);background:#fff;border:1px solid var(--mint-2);border-radius:999px;padding:.35rem .85rem;text-decoration:none;cursor:pointer}
+  .pills a:hover,.pills button:hover{background:var(--mint)}
+  .pills button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  .pills a{display:inline-block}
+  .pills a::first-letter{text-transform:uppercase}
+  .pills span{color:var(--mute);margin-left:.25rem}
+  h2.section{font-size:1.8rem;line-height:1.05;margin:2.4rem 0 1rem;padding-top:1rem;text-transform:none;
+     background:linear-gradient(var(--mark),var(--mark)) 0 0/3.2rem 6px no-repeat}
+  h2.section::first-letter{text-transform:uppercase}
+  h2.section span{font:500 .9rem var(--body);color:var(--mute);margin-left:.7rem}
+  .list{display:grid;gap:.9rem}
+  .list .entry,.issue{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--mint-2);
+     border-top:1px solid var(--mint-2);border-left:4px solid var(--green-mid);border-radius:12px;padding:1.1rem 1.3rem 1.2rem}
+  .list .entry.np{border-left-color:var(--mark)}
+  .meta{display:flex;gap:.5rem .9rem;flex-wrap:wrap;align-items:center;font-size:.86rem;font-weight:500;color:var(--mute);margin-bottom:.5rem}
+  .meta .cat{background:var(--mint);color:var(--green);border-radius:999px;padding:.1rem .7rem;font-weight:600}
+  .list .entry.np .meta .cat{background:#FFF3B8;color:#5A4A00}
+  .meta .due{color:#9A2B17;font-weight:600}
+  .entry h3,.issue h3{font-size:1.3rem;line-height:1.15;margin-bottom:.35rem}
+  .entry p{font-size:.97rem;max-width:52em;color:var(--text)}
+  .entry .buyer{font-size:.9rem;color:var(--mute);margin-top:.4rem}
+  .entry.closed{opacity:.55;border-left-color:var(--mint-2)}
+  .entry.closed .meta .due{color:var(--mute)}
+  .entry.closed .meta .due::after{content:" (closed)"}
+  .public{background:var(--mint);border-left:4px solid var(--mark);border-radius:8px;padding:.8rem 1rem;margin-bottom:1.4rem;font-size:.97rem}
+  .empty{background:var(--mint);border-radius:12px;padding:1.2rem 1.4rem}
+  .note{font-size:.9rem;color:var(--mute);margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--mint-2)}
+  .subscribe{margin:1.6rem 0 0;padding:1.2rem 1.4rem;background:var(--mint);border:1px solid var(--mint-2);border-radius:12px}
+  .subscribe a{color:var(--green);font-weight:600}
+  [hidden]{display:none!important}
+  @media(max-width:480px){.eo-nav .logo span{display:none}}
+  @media(max-width:720px){
+    .eo-nav .links a:not(.back):not(.keep){display:none}
+    .eo-nav .links a{white-space:nowrap;padding:.45rem .6rem!important;font-size:.9rem!important}
+    .eo-nav .links .back{display:none}
+    .stats{grid-template-columns:1fr 1fr}
+  }
+</style>
+<link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+<div class="eo-nav" role="navigation" aria-label="Site"><div class="bar">
+  <a class="logo" href="/index.html"><b>EO</b><span>Emre Ozgurler</span></a>
+  <div class="links">
+    <a href="/opportunities/index.html" class="keep">Public RFPs</a>
+    <a href="/opportunities/issues/index.html" class="keep on">Weekly issues</a>
+    <a href="/insights/index.html">Insights</a>
+    <a class="back" href="/index.html">Back to site</a>
+  </div>
+</div></div>
+<header>
+  <div class="wrap">
+    <span class="mono-label">Weekly issue</span>
+    <h1>December 02, 2026</h1>
+    <p>25 opportunities in this issue. Closed ones are greyed out.</p>
+    
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    
+
+<p class="public">These are public notices. Each buyer has published its RFP openly so that any qualified vendor can respond, and every card links to the buyer's own posting.</p>
+<div class="tools">
+  <div class="pills" id="kind" role="group" aria-label="Filter by buyer">
+    <button type="button" data-kind="all" aria-pressed="true">All buyers</button>
+    <button type="button" data-kind="nonprofit" aria-pressed="false">Nonprofit</button>
+    <button type="button" data-kind="government" aria-pressed="false">Government</button>
+  </div>
+  <div class="pills"><a href="#managed-it-support">managed IT &amp; support<span>1</span></a><a href="#cloud-infrastructure">cloud &amp; infrastructure<span>4</span></a><a href="#crm-business-systems">CRM &amp; business systems<span>1</span></a><a href="#web-digital">web &amp; digital<span>1</span></a><a href="#data-ai">data &amp; AI<span>1</span></a><a href="#software-apps">software &amp; apps<span>12</span></a><a href="#it-consulting-strategy">IT consulting &amp; strategy<span>5</span></a></div>
+</div>
+
+<section data-group>
+<h2 class="section" id="managed-it-support">managed IT &amp; support<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">No deadline listed</span></div>
+    <h3>DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI (VA-27-00011677)</h3>
+    <p>Information request on Enterprise Service Desk consolidated effort services.</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="cloud-infrastructure">cloud &amp; infrastructure<span>4 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/7a5a14bee18841549a2052fb29178ed1/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 18</span></div>
+    <h3>Extraction and Conversion of Mixed Media Files for FAA 9/11 Project - Digital Format</h3>
+    <p>Combined Synopsis Solicitation is attached</p>
+    <div class="buyer">NATIONAL ARCHIVES AND RECORDS ADMINISTRATION</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/192c105687b44582a21d211c56a3cdac/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 31</span></div>
+    <h3>18690 MORU PROVIDE LENEL SECURITY SRVC</h3>
+    <p>18690 MORU PROVIDE LENEL SECURITY SRVC</p>
+    <div class="buyer">INTERIOR, DEPARTMENT OF THE</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/5e6bd2f534b249de8cc059f703f4f8e0/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 07</span></div>
+    <h3>R499--Pension Optimization Initiative (POI) Request for Information (RFI)</h3>
+    <p>Request for Information (RFI) Pension Optimization Initiative (POI) Section 1: Introduction, Purpose and Market-Research Objective THIS IS NOT A SOLICITATION.Â The Department of…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 08</span></div>
+    <h3>Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process</h3>
+    <p>Please see the attachments for description of this Requiest for Information (RFI).</p>
+    <div class="buyer">COMMERCE, DEPARTMENT OF, VA</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="crm-business-systems">CRM &amp; business systems<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry np" data-kind="nonprofit" href="https://apprenticareers.org/request-for-proposals-salesforce-architect/" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Nonprofit &amp; foundation</span><span class="due">No deadline listed</span></div>
+    <h3>RFP: Salesforce Architect</h3>
+    <p>Salesforce architect to redesign nonprofit platform with automation and integrations.</p>
+    <div class="buyer">Apprenti</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="web-digital">web &amp; digital<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-597-96078053" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Dec 15</span></div>
+    <h3>Transport Canada Migration Preparedness - Canada.ca</h3>
+    <p>Assess Transport Canada&#39;s web migration readiness to Canada.ca platform and develop modernization roadmap.</p>
+    <div class="buyer">Department of Transport (TC), *National Capital Region (NCR)</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="data-ai">data &amp; AI<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Dec 17</span></div>
+    <h3>Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows</h3>
+    <p>Provide weekly air freight rate data for Canadian international origin/destination trade flows.</p>
+    <div class="buyer">Department of Transport (TC), *Canada</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="software-apps">software &amp; apps<span>12 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 09</span></div>
+    <h3>Pharmacy Patient Workflow Tracking System</h3>
+    <p>Implement pharmacy patient workflow tracking system.</p>
+    <div class="buyer">HEALTH AND HUMAN SERVICES, DEPARTMENT OF, NM</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007254810-Doc6007269289" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Dec 09</span></div>
+    <h3>PR26881 - UT862-278282 JIRA, Subscription licenses for Innovation, Science and Economic Development Canada</h3>
+    <p>JIRA subscription licenses for Innovation, Science and Economic Development Canada.</p>
+    <div class="buyer">Department of Public Works and Government Services (PSPC), *Canada</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/59d7011a10ee494e9ad289bd66289833/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 10</span></div>
+    <h3>Etech System Software for Laundry CTX</h3>
+    <p>Sources Sought: The requirement is for Laundry 226 eVue Monorail Control System Software and Hardware Upgrade. The contractor shall furnish, install, configure, test, commission…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF, TX</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/66461c2cd63c4349bade96704bccecc1/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 10</span></div>
+    <h3>Stat!Ref Annual subscription renewal</h3>
+    <p>Stat!Ref Annual subscription renewal - base year +2 OYs Access medical conditions to see if alleged symptoms match the condition. Look up unfamiliar conditions and formulate…</p>
+    <div class="buyer">SOCIAL SECURITY ADMINISTRATION</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/5cab61ef62bf46e9a5da599dec85f471/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 10</span></div>
+    <h3>6515--Small-form Factor Computer (NeuroWorks/SleepWorks</h3>
+    <p>PAGE 1 OF 1. REQUISITION NO. 2. CONTRACT NO. 3. AWARD/EFFECTIVE DATE 4. ORDER NO. 5. SOLICITATION NUMBER 6. SOLICITATION ISSUE DATE a. NAME b. TELEPHONE NO. (No Collect Calls) 8.…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 11</span></div>
+    <h3>Visiopharm Subscription + Perpetual Maintenance</h3>
+    <p>Provide Visiopharm subscription and perpetual maintenance license.</p>
+    <div class="buyer">HEALTH AND HUMAN SERVICES, DEPARTMENT OF, NC</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/6dc7ddd37af74e56bacada4bad782146/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 11</span></div>
+    <h3>FDA Continuing Education Portal</h3>
+    <p>The purpose of this SSN is to increase the Governments understanding and knowledge of the commercial marketplace concerning its ability to provide the capabilities described in…</p>
+    <div class="buyer">HEALTH AND HUMAN SERVICES, DEPARTMENT OF, MD</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/643c2b54f36249989b91e821eb704344/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 20</span></div>
+    <h3>OPM USA HIRE II Support Services - NOTICE OF ACQUISITION STRATEGY</h3>
+    <p>Talent acquisition platform with skills-based assessments for federal hiring.</p>
+    <div class="buyer">GENERAL SERVICES ADMINISTRATION, DC</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 21</span></div>
+    <h3>DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929)</h3>
+    <p>Request for Information Appeals Innovation and Integration Services (AI2S) VA-27-00017929 Introduction This Request for Information (RFI) is for planning purposes only and shall…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Dec 22</span></div>
+    <h3>Digital Registry Solution (DRS) for ISED and Corporations Canada</h3>
+    <p>Digital registry solution with content management and data security software.</p>
+    <div class="buyer">Department of Public Works and Government Services (PSPC), *Canada</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032437?anId=ANONYMOUS" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Jan 08</span></div>
+    <h3>9F008-260063 - C2M2 ISS Payload</h3>
+    <p>C2M2 ISS payload software development.</p>
+    <div class="buyer">Department of Public Works and Government Services (PSPC), *Quebec (except NCR) *Canada</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032433?anId=ANONYMOUS" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Jan 11</span></div>
+    <h3>COMMON OPEN RECONFIGURABLE ENVIRONMENT MULTI PURPOSE RECONFIGURABLE TRAINER NAVY SIMULATOR V3</h3>
+    <p>Simulation development and support services for reconfigurable Navy training systems.</p>
+    <div class="buyer">Department of Public Works and Government Services (PSPC), *Canada</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="it-consulting-strategy">IT consulting &amp; strategy<span>5 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/bb350d4f94a24dba87a2c5ed1209cf40/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 14</span></div>
+    <h3>DA01--PACT ACT-Veteran Readiness and Employment (VR&amp;E) Product Sustainment &amp; Enhancement Services (New contract) &amp; Optional Task (VA-27-00012010)</h3>
+    <p>Request for Information Education Veteran Readiness and Employment Products Delivery Services (VA-27-00012010) Introduction This Request for Information (RFI) is for planning…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-661-61121176" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Dec 15</span></div>
+    <h3>TBIPS: Department of Foreign Affaires Trade and Development - Professional Services for IT Security Design Specialist and Business Analyst Level 3</h3>
+    <p>Provide IT security design specialist and business analyst Level 3 professional services.</p>
+    <div class="buyer">Department of Foreign Affairs, Trade and Development (GAC), *National Capital Region (NCR) *Canada</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/6cf74a6c11b44cd59f6d0d7c920dd24a/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Dec 15</span></div>
+    <h3>RPA IT Planning Solution</h3>
+    <p>The Administrative Offices of the U.S. Courts (AOUSC) seeks to identify potential vendors with the knowledge, skills, and capabilities necessary to provide commercially available…</p>
+    <div class="buyer">ADMINISTRATIVE OFFICE OF THE US COURTS, DC</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/1a3c70437f5b470297d91a1c031e691e/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">No deadline listed</span></div>
+    <h3>DA01--VA OIT BAM Product Line Appeals Modernization - RFI</h3>
+    <p>A follow up Request for Information has been posted for this procurement on SAM.gov under 36C10B27Q0141.</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/b153229225ec4841b5745a07977030e4/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">No deadline listed</span></div>
+    <h3>DA01--VA OIT BAM Product Line Appeals Modernization - RFI</h3>
+    <p>After participating in demonstrations, VA has a better understanding of what is available in the current marketplace to meet its needs for Appeals Modernization. VA is currently…</p>
+    <div class="buyer">VETERANS AFFAIRS, DEPARTMENT OF</div>
+  </a>
+
+</div>
+</section>
+
+<p class="empty" id="none" hidden>Nothing open from this kind of buyer today. The list refreshes every morning.</p>
+<script>
+(function(){
+  var bar=document.getElementById('kind'); if(!bar) return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return; var k=b.dataset.kind, shown=0;
+    bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('[data-group]').forEach(function(g){
+      var n=0; g.querySelectorAll('.entry').forEach(function(a){var on=k==='all'||a.dataset.kind===k; a.hidden=!on; if(on)n++;});
+      g.hidden=!n; shown+=n;
+    });
+    document.getElementById('none').hidden=shown>0;
+  });
+})();
+</script>
+
+
+    
+    <p class="note"><b>Everything listed here is public information.</b> Each notice was published openly by the buyer for any vendor to read and respond to; nothing here is confidential or restricted. Government notices come from official open-data feeds (SAM.gov, CanadaBuys, city open-data portals). Nonprofit postings are found by a daily web search and link to the organization's own page. Confirm details and deadlines at the source before you bid. Updated December 02, 2026.</p>
+  </div>
+</main>
+<div class="eo-foot" role="contentinfo"><div class="bar"><span>Emre Ozgurler, Portland, OR</span><span>© 2026</span></div></div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6620711eeb8e4f23ac8d801ad4790456"}'></script>
+</body>
+</html>
