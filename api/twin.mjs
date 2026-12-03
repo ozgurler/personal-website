@@ -54,15 +54,7 @@ const KNOWLEDGE = "At a glance\n" +
   "Apollo, Clay, HubSpot, Salesforce, Python, Claude\n" +
   "Based in\n" +
   "Portland, Oregon\n" +
-  "General description\n" +
   "Electronics engineer turned sales professional. Ten years helping companies adopt IT, SaaS, and AI that actually fits, and lately building the machinery behind the number: signal-based prospecting, outbound infrastructure, and AI workflows that run without me watching them. I understand the stack from the circuit board to the sequence.\n" +
-  "Functional block diagram\n" +
-  "Your product Take it apart engineering\n" +
-  "A straight answer on fit\n" +
-  "Buying signals Build the system automation\n" +
-  "Pipeline that runs itself\n" +
-  "Your buyers Sell it people\n" +
-  "Deals that stay closed\n" +
   "3×\n" +
   "Reply rate after rebuilding outbound email infrastructure\n" +
   "80%+\n" +
