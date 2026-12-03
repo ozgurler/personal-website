@@ -114,11 +114,18 @@
   .top .sheet{grid-template-columns:13.5rem minmax(0,1fr)}
   .top-poster{padding:clamp(.8rem,2vw,1.4rem) 0 2rem}
   .top-poster img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  /* tablets: the poster stays beside the text, in a narrower column */
   @media(max-width:1060px){
-    .top{grid-template-columns:minmax(0,1fr)}
-    .top h1{font-size:clamp(3.1rem,10.4vw,6.3rem)}
+    .top{grid-template-columns:minmax(0,1fr) minmax(0,40%)}
+    .top h1{font-size:clamp(2.6rem,6vw,4.2rem)}
     .top .sheet{grid-template-columns:minmax(0,1fr)}
     .top .sheet .desc{grid-column:1/-1}
+    .top .glance dl{grid-template-columns:repeat(2,1fr)}
+  }
+  /* phones: one column, poster under the text */
+  @media(max-width:760px){
+    .top{grid-template-columns:minmax(0,1fr)}
+    .top h1{font-size:clamp(3.1rem,10.4vw,6.3rem)}
     .top-poster{padding-top:0;max-width:34rem}
   }
   /* measured results */
@@ -603,7 +610,6 @@
       </div>
 
       <div class="desc">
-        <h2>General description</h2>
         <p>Electronics engineer turned sales professional. Ten years helping companies adopt IT, SaaS, and AI that actually fits, and lately building the machinery behind the number: signal-based prospecting, outbound infrastructure, and AI workflows that run without me watching them. I understand the stack from the circuit board to the sequence.</p>
         <div class="hero-cta">
           <a class="btn btn-solid" href="#contact">Work with me</a>
