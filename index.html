@@ -667,7 +667,7 @@
             <input id="twin-input" type="text" maxlength="500" autocomplete="off" placeholder="Ask about my work, services or background" required>
             <button class="btn btn-solid" type="submit" id="twin-send">Send</button>
           </form>
-          <p class="twin-saved" id="twin-saved" hidden>Conversations are saved so I can improve the answers. Please do not share anything private.</p>
+          <p class="twin-saved" id="twin-saved" hidden>Conversations are saved, with your approximate location and network provider, so I can improve the answers. Please do not share anything private.</p>
         </div>
       </div>
     </div>
@@ -1006,6 +1006,7 @@ var TWIN = { poster: 'twin/poster.jpg?v=4', video: true };
   if (TWIN.poster) { poster.src = TWIN.poster; poster.onload = function () { poster.hidden = false; }; }
   var mode = document.getElementById('twin-mode'), videoRun = 0;
   // Random id for this visit, so one visitor's questions can be read together in the log.
+  var cameFrom = (document.referrer || '').slice(0, 300);
   var cid = (Date.now().toString(36) + Math.random().toString(36).slice(2, 12)).slice(0, 20);
 
   // Reply mode. Text is the default so nothing plays sound unless the visitor asks for it.
@@ -1091,7 +1092,7 @@ var TWIN = { poster: 'twin/poster.jpg?v=4', video: true };
     bubble('me', text); history.push({ role: 'user', content: text });
     var wait = bubble('ai wait', 'Thinking…');
     try {
-      var r = await fetch('/api/twin', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history.slice(-12), video: wantVideo, cid: cid }) });
+      var r = await fetch('/api/twin', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history.slice(-12), video: wantVideo, cid: cid, ref: cameFrom }) });
       var data = await r.json().catch(function () { return {}; });
       wait.remove();
       if (!r.ok || !data.reply) { history.pop(); bubble('err', data.error || 'I could not answer just now. Please use the contact form.'); }

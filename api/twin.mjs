@@ -256,8 +256,46 @@ async function startVideo(text) {
   } catch { return null; }
 }
 
-// Saves one question and answer to the Google Sheet. No IP address is sent, only the country.
-// Never blocks or fails the reply: errors are swallowed and it gives up after 3 seconds.
+// Saves one question and answer to the Google Sheet. The IP address itself is never saved: only the
+// country, city, the organisation that owns the visitor's network, and the site they arrived from.
+// Never blocks or fails the reply: errors are swallowed and it gives up after 9 seconds.
+const owners = new Map();
+// Looks up who the visitor's network is registered to, in the public internet registry (RDAP).
+// For most people this is their internet provider; for larger companies it is the company itself.
+export async function networkOwner(ip) {
+  if (!ip || ip === 'unknown' || /^(10\.|127\.|192\.168\.|::1$|f[cd])/i.test(ip)) return '';
+  if (owners.has(ip)) return owners.get(ip);
+  let name = '';
+  try {
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 2500);
+    const r = await fetch('https://rdap.arin.net/registry/ip/' + encodeURIComponent(ip), { headers: { accept: 'application/rdap+json', 'user-agent': 'emreozgurler.com site log' }, signal: ctl.signal });
+    clearTimeout(timer);
+    if (r.ok) {
+      const d = await r.json();
+      const fn = e => (e?.vcardArray?.[1] || []).find(v => v[0] === 'fn')?.[3] || '';
+      const ents = d.entities || [];
+      const org = ents.find(e => (e.roles || []).includes('registrant')) || ents.find(e => fn(e));
+      name = String(fn(org) || d.name || '').replace(/[\r\n|]+/g, ' ').trim().slice(0, 60);
+    }
+  } catch {}
+  if (owners.size > 2000) owners.clear();
+  owners.set(ip, name);
+  return name;
+}
+// "linkedin.com/feed" from a full address: no query string, so nothing private rides along.
+export function cameFrom(ref) {
+  try {
+    const u = new URL(String(ref || ''));
+    if (!/^https?:$/.test(u.protocol) || /(^|\.)emreozgurler\.com$/i.test(u.hostname)) return '';
+    return (u.hostname.replace(/^www\./, '') + (u.pathname === '/' ? '' : u.pathname)).replace(/[^\w.\-\/~%]/g, '').slice(0, 80);
+  } catch { return ''; }
+}
+export async function describeVisitor(req, ip, ref) {
+  const h = k => { try { return decodeURIComponent(String(req.headers[k] || '')); } catch { return ''; } };
+  const place = [h('x-vercel-ip-country'), [h('x-vercel-ip-city'), h('x-vercel-ip-country-region')].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+  const from = cameFrom(ref);
+  return [place, await networkOwner(ip), from && 'via ' + from].filter(Boolean).join(' | ').slice(0, 200);
+}
 const LOG_ON = /^https:\/\/script\.google\.com\//.test(process.env.TWIN_LOG_URL || '');
 async function saveExchange(row) {
   if (!LOG_ON) return;
@@ -301,8 +339,9 @@ export default async function handler(req, res) {
     const cid = typeof body.cid === 'string' && /^[a-z0-9-]{8,40}$/.test(body.cid) ? body.cid : '';
     // Google takes around three seconds to add a row, so the visitor's reply does not wait for it
     // when the platform can finish the save in the background.
-    const saving = saveExchange({ conversation: cid, question: messages[messages.length - 1].content, answer: reply,
-      video: body.video === true, country: String(req.headers['x-vercel-ip-country'] || '') });
+    const saving = describeVisitor(req, ip, body.ref).catch(() => String(req.headers['x-vercel-ip-country'] || ''))
+      .then(visitor => saveExchange({ conversation: cid, question: messages[messages.length - 1].content, answer: reply,
+        video: body.video === true, country: visitor }));
     const ctx = globalThis[Symbol.for('@vercel/request-context')]?.get?.();
     const video_job = body.video === true ? await startVideo(reply) : null;
     if (typeof ctx?.waitUntil === 'function') ctx.waitUntil(saving); else await saving;
