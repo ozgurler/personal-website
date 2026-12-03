@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-02",
- "count": 48,
+ "updated": "2026-12-03",
+ "count": 52,
  "items": [
+  {
+   "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125005",
+   "buyer": "School Construction Authority",
+   "region": "New York, NY",
+   "due": "Dec 16",
+   "summary": "Provide contingent and temporary IT professional staffing services for NYC School Construction Authority.",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "US state & local",
+   "due_iso": "2026-12-16",
+   "country": "US",
+   "kind": "government",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "Hosting, Support and Maintenance of the Recalls and Safety Alerts (RSA) System",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-752-79369895",
+   "buyer": "Department of Health (HC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 08",
+   "summary": "Hosting, support and maintenance of Drupal-based recalls and safety alerts system.",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-08",
+   "country": "CA",
+   "kind": "government",
+   "category": "managed IT & support"
+  },
   {
    "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
    "url": "https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf",
@@ -36,6 +70,23 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
+  },
+  {
+   "title": "Request for Bids for Varonis Software Licensing",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+   "buyer": "NYC Health + Hospitals",
+   "region": "New York, NY",
+   "due": "Dec 11",
+   "summary": "License Varonis data security software platform for privacy and compliance monitoring.",
+   "tags": [
+    "cybersecurity"
+   ],
+   "value": "",
+   "scope": "US state & local",
+   "due_iso": "2026-12-11",
+   "country": "US",
+   "kind": "government",
+   "category": "cybersecurity"
   },
   {
    "title": "Emergency Alert SaaS Solution",
@@ -191,6 +242,23 @@
    "category": "telecom & networking"
   },
   {
+   "title": "SBIPS Grants and Contributions Management System Accelerator Solution",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-603-84540716",
+   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
+   "region": "",
+   "due": "Dec 16",
+   "summary": "Grants and contributions management system accelerator solution implementation.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-16",
+   "country": "CA",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
    "title": "Facility Maintenance Information System",
    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261118002",
    "buyer": "NYC Health + Hospitals",
@@ -204,6 +272,23 @@
    "scope": "US state & local",
    "due_iso": "2026-12-28",
    "country": "US",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "A.3 ERP Programmer Analyst - Level 3",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-49-34895492",
+   "buyer": "Department of Industry (ISED)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 11",
+   "summary": "ERP programmer analyst for SAP IFMS design, development and maintenance.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-11",
+   "country": "CA",
    "kind": "government",
    "category": "CRM & business systems"
   },
@@ -223,6 +308,23 @@
    "country": "US",
    "kind": "nonprofit",
    "category": "CRM & business systems"
+  },
+  {
+   "title": "R605--New England Journal of Medicine Subscription NEJM (VA-27-00024454)",
+   "url": "https://sam.gov/workspace/contract/opp/c4dd02992f7a4992b49d9fadf37d45a8/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 11",
+   "summary": "The Veterans Administration (VA) Regional Procurement Office Central (RPOC) is in the process of planning a requirement in which a contractor will be required to provide New\u2026",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-11",
+   "country": "US",
+   "kind": "government",
+   "category": "web & digital"
   },
   {
    "title": "Request for Proposal for Website Redesign: Ruralhome.org",
@@ -361,6 +463,23 @@
    "category": "data & AI"
   },
   {
+   "title": "A.7 Programmer/Analyst - Level 3",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377",
+   "buyer": "Department of Industry (ISED)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 11",
+   "summary": "Programmer/analyst for business intelligence, data analytics and reporting solutions.",
+   "tags": [
+    "data & AI"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-11",
+   "country": "CA",
+   "kind": "government",
+   "category": "data & AI"
+  },
+  {
    "title": "Request for Information (RFI) on Accessible Digital Technologies including Artificial Intelligence Systems",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-941-69633101",
    "buyer": "Department of Employment and Social Development (ESDC)",
@@ -376,74 +495,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "Pharmacy Patient Workflow Tracking System",
-   "url": "https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NM",
-   "due": "Dec 09",
-   "summary": "Implement pharmacy patient workflow tracking system.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-09",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "PR26881 - UT862-278282 JIRA, Subscription licenses for Innovation, Science and Economic Development Canada",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007254810-Doc6007269289",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Canada",
-   "due": "Dec 09",
-   "summary": "JIRA subscription licenses for Innovation, Science and Economic Development Canada.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-09",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Etech System Software for Laundry CTX",
-   "url": "https://sam.gov/workspace/contract/opp/59d7011a10ee494e9ad289bd66289833/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "TX",
-   "due": "Dec 10",
-   "summary": "Sources Sought: The requirement is for Laundry 226 eVue Monorail Control System Software and Hardware Upgrade. The contractor shall furnish, install, configure, test, commission\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-10",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "COMMERCIAL DATABASE SERVICES FOR RESPONDENT LOCATING AND CONTACT INFORMATION",
-   "url": "https://sam.gov/workspace/contract/opp/477c4688593e49a180f8439db7e28d6c/view",
-   "buyer": "COMMERCE, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 10",
-   "summary": "The U.S. Census Bureau is conducting market research to determine the availability and capabilities of commercial sources that can provide secure access to a comprehensive\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-10",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "Stat!Ref Annual subscription renewal",
@@ -531,6 +582,23 @@
    "category": "software & apps"
   },
   {
+   "title": "A--Digital Pesticide Labeling Platform Pilot",
+   "url": "https://sam.gov/workspace/contract/opp/4ab003869315453597c9a5de87948b59/view",
+   "buyer": "ENVIRONMENTAL PROTECTION AGENCY",
+   "region": "",
+   "due": "Dec 15",
+   "summary": "PSC: AJ11 NAICS: 541519 Digital Pesticide Labeling Platform Pilot",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-15",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Computer Aided Dispatch Replacement",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533",
    "buyer": "Government of the Northwest Territories (GNWT)",
@@ -543,6 +611,23 @@
    "value": "",
    "scope": "Canada",
    "due_iso": "2026-12-16",
+   "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "0E174-261405 - Analytical Statistical software, Canadian Institutes of Health Research",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007152576-Doc6017751489",
+   "buyer": "Department of Public Works and Government Services (PSPC)",
+   "region": "*Canada",
+   "due": "Dec 18",
+   "summary": "Renew Antidote analytical statistical software licenses.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-18",
    "country": "CA",
    "kind": "government",
    "category": "software & apps"
@@ -611,23 +696,6 @@
    "value": "",
    "scope": "Canada",
    "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "COMMON OPEN RECONFIGURABLE ENVIRONMENT MULTI PURPOSE RECONFIGURABLE TRAINER NAVY SIMULATOR V3",
-   "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032433?anId=ANONYMOUS",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Canada",
-   "due": "Jan 11",
-   "summary": "Simulation development and support services for reconfigurable Navy training systems.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-11",
    "country": "CA",
    "kind": "government",
    "category": "software & apps"
