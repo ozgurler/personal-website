@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "count": 52,
  "items": [
   {
@@ -37,24 +37,6 @@
    "category": "managed IT & support"
   },
   {
-   "title": "RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services",
-   "url": "https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf",
-   "buyer": "Mexican American Opportunity Foundation (MAOF)",
-   "region": "",
-   "due": "no date listed",
-   "summary": "Nonprofit seeks co-managed IT, cybersecurity, network management, and Microsoft 365 administration services.",
-   "tags": [
-    "managed IT & support",
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "managed IT & support"
-  },
-  {
    "title": "DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI (VA-27-00011677)",
    "url": "https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -70,23 +52,6 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
-  },
-  {
-   "title": "Request for Bids for Varonis Software Licensing",
-   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
-   "buyer": "NYC Health + Hospitals",
-   "region": "New York, NY",
-   "due": "Dec 11",
-   "summary": "License Varonis data security software platform for privacy and compliance monitoring.",
-   "tags": [
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "US state & local",
-   "due_iso": "2026-12-11",
-   "country": "US",
-   "kind": "government",
-   "category": "cybersecurity"
   },
   {
    "title": "Emergency Alert SaaS Solution",
@@ -119,6 +84,23 @@
    "scope": "US federal",
    "due_iso": "2026-12-18",
    "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136",
+   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Dec 24",
+   "summary": "Professional services for Microsoft 365 collaboration and information management solution planning, design, implementation.",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-24",
+   "country": "CA",
    "kind": "government",
    "category": "cloud & infrastructure"
   },
@@ -310,20 +292,20 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "R605--New England Journal of Medicine Subscription NEJM (VA-27-00024454)",
-   "url": "https://sam.gov/workspace/contract/opp/c4dd02992f7a4992b49d9fadf37d45a8/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "title": "Website Redesign: Ruralhome.org",
+   "url": "https://bidreadyrfps.com/rfp/4730-website-redesign--ruralhome-org",
+   "buyer": "Housing Assistance Council",
    "region": "",
-   "due": "Dec 11",
-   "summary": "The Veterans Administration (VA) Regional Procurement Office Central (RPOC) is in the process of planning a requirement in which a contractor will be required to provide New\u2026",
+   "due": "Dec 14",
+   "summary": "Website redesign with CMS, WCAG accessibility, analytics, and responsive design.",
    "tags": [
     "web & digital"
    ],
    "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-11",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2026-12-14",
    "country": "US",
-   "kind": "government",
+   "kind": "nonprofit",
    "category": "web & digital"
   },
   {
@@ -395,40 +377,6 @@
    "category": "web & digital"
   },
   {
-   "title": "Mesh and Hydrodynamic Framework for Shellfish Water Classification Program",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-359-62513851",
-   "buyer": "Department of the Environment (ECCC )",
-   "region": "*British Columbia *Canada",
-   "due": "Dec 10",
-   "summary": "Develop hydrodynamic models and mesh framework for shellfish water quality classification.",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-10",
-   "country": "CA",
-   "kind": "government",
-   "category": "data & AI"
-  },
-  {
-   "title": "Integrated Biometrics System/Facial Recognition",
-   "url": "https://sam.gov/workspace/contract/opp/f3d5e0f610c0445ea9e09ebb2fa94629/view",
-   "buyer": "STATE, DEPARTMENT OF",
-   "region": "DC",
-   "due": "Dec 11",
-   "summary": "COTS facial recognition system with enterprise integration capabilities.",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-11",
-   "country": "US",
-   "kind": "government",
-   "category": "data & AI"
-  },
-  {
    "title": "Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011",
    "buyer": "Department of Transport (TC)",
@@ -497,86 +445,35 @@
    "category": "data & AI"
   },
   {
-   "title": "Stat!Ref Annual subscription renewal",
-   "url": "https://sam.gov/workspace/contract/opp/66461c2cd63c4349bade96704bccecc1/view",
-   "buyer": "SOCIAL SECURITY ADMINISTRATION",
-   "region": "",
-   "due": "Dec 10",
-   "summary": "Stat!Ref Annual subscription renewal - base year +2 OYs Access medical conditions to see if alleged symptoms match the condition. Look up unfamiliar conditions and formulate\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-10",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "6515--Small-form Factor Computer (NeuroWorks/SleepWorks",
-   "url": "https://sam.gov/workspace/contract/opp/5cab61ef62bf46e9a5da599dec85f471/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 10",
-   "summary": "PAGE 1 OF 1. REQUISITION NO. 2. CONTRACT NO. 3. AWARD/EFFECTIVE DATE 4. ORDER NO. 5. SOLICITATION NUMBER 6. SOLICITATION ISSUE DATE a. NAME b. TELEPHONE NO. (No Collect Calls) 8.\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-10",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Visiopharm Subscription + Perpetual Maintenance",
-   "url": "https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view",
+   "title": "Visiopharm Subscription and Perpetual License Maintenance \u0096 Base Year and One Option Year",
+   "url": "https://sam.gov/workspace/contract/opp/66f7e6721fed416aa6f3ca283a469fc4/view",
    "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
    "region": "NC",
-   "due": "Dec 11",
-   "summary": "Provide Visiopharm subscription and perpetual maintenance license.",
+   "due": "Dec 12",
+   "summary": "Notice of Intent to Award on a Sole-Source Basis Visiopharm Subscription and Perpetual License Maintenance \u0096 Base Year and One Option Year SAM.gov notice type \u0097 Presolicitation\u2026",
    "tags": [
     "software & apps"
    ],
    "value": "",
    "scope": "US federal",
-   "due_iso": "2026-12-11",
+   "due_iso": "2026-12-12",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
   {
-   "title": "DA10--Utilization Management Software (VA-27-00009483)",
-   "url": "https://sam.gov/workspace/contract/opp/b0998b24866242dc92ee4ce9648316aa/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "title": "Waterfall Renewal 2027",
+   "url": "https://sam.gov/workspace/contract/opp/703877031e9e4151a0e79a56e355753c/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
    "region": "",
-   "due": "Dec 11",
-   "summary": "Utilization management software with enterprise licensing and EHR integration.",
+   "due": "Dec 14",
+   "summary": "Waterfall Renewal 2027",
    "tags": [
     "software & apps"
    ],
    "value": "",
    "scope": "US federal",
-   "due_iso": "2026-12-11",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "FDA Continuing Education Portal",
-   "url": "https://sam.gov/workspace/contract/opp/6dc7ddd37af74e56bacada4bad782146/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 11",
-   "summary": "The purpose of this SSN is to increase the Government\u0092s understanding and knowledge of the commercial marketplace concerning its ability to provide the capabilities described in\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-11",
+   "due_iso": "2026-12-14",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -599,6 +496,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit",
+   "url": "https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "MN",
+   "due": "Dec 16",
+   "summary": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit. This will be awarded as a Firm Fixed Price, Base plus 4 One-Year Options. This is set aside for\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-16",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Computer Aided Dispatch Replacement",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533",
    "buyer": "Government of the Northwest Territories (GNWT)",
@@ -616,6 +530,23 @@
    "category": "software & apps"
   },
   {
+   "title": "DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)",
+   "url": "https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 18",
+   "summary": "The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0004 is as follows: To extend the Offer Due Date to December 18, 2026 at 12:00pm EDT. A subsequent amendment will\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "0E174-261405 - Analytical Statistical software, Canadian Institutes of Health Research",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007152576-Doc6017751489",
    "buyer": "Department of Public Works and Government Services (PSPC)",
@@ -629,6 +560,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-18",
    "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in Eagle Butte, SD.",
+   "url": "https://sam.gov/workspace/contract/opp/13f884c6be8c40d2ba62d34bb0f32e3b/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "SD",
+   "due": "Dec 18",
+   "summary": "Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
@@ -680,6 +628,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-22",
    "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
+   "url": "https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Jan 06",
+   "summary": "The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0003 is as follows: To extend the Offer Due Date to January 6, 2027 at 10:00am ET. A subsequent amendment will be\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-06",
+   "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
@@ -833,6 +798,40 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-17",
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "DTB Accelerating In-Flight Projects",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057",
+   "buyer": "Department of Health (HC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Dec 18",
+   "summary": "IT consulting for in-flight projects accelerating; application/software architect roles.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-18",
+   "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "Operations Services in Connection with Internal Audit Co-Source and Risk Advisory",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124046",
+   "buyer": "School Construction Authority",
+   "region": "New York, NY",
+   "due": "Jan 05",
+   "summary": "Internal audit co-sourcing and risk advisory services for School Construction Authority.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US state & local",
+   "due_iso": "2027-01-05",
    "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"

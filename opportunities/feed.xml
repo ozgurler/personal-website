@@ -18,25 +18,11 @@
 <category>managed IT &amp; support</category>
 </item>
 <item>
-<title>RFP 26-028 Co-Managed Information Technology, Cybersecurity, Network Management, and Strategic IT Services</title>
-<link>https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf</link>
-<guid isPermaLink="false">https://cdn.prod.website-files.com/61d648ede73de45b640ab3c4/6ad90858f26cc0c7933df487_RFP%2026-028%20-Information%20Technology%20%20IT%20Services.pdf</guid>
-<description>Nonprofit &amp; foundation, Mexican American Opportunity Foundation (MAOF). Due no date listed. Nonprofit seeks co-managed IT, cybersecurity, network management, and Microsoft 365 administration services.</description>
-<category>managed IT &amp; support</category>
-</item>
-<item>
 <title>DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI (VA-27-00011677)</title>
 <link>https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view</guid>
 <description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due no date listed. Information request on Enterprise Service Desk consolidated effort services.</description>
 <category>managed IT &amp; support</category>
-</item>
-<item>
-<title>Request for Bids for Varonis Software Licensing</title>
-<link>https://a856-cityrecord.nyc.gov/RequestDetail/20261124043</link>
-<guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261124043</guid>
-<description>US state &amp; local, NYC Health + Hospitals. Due Dec 11. License Varonis data security software platform for privacy and compliance monitoring.</description>
-<category>cybersecurity</category>
 </item>
 <item>
 <title>Emergency Alert SaaS Solution</title>
@@ -50,6 +36,13 @@
 <link>https://sam.gov/workspace/contract/opp/7a5a14bee18841549a2052fb29178ed1/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/7a5a14bee18841549a2052fb29178ed1/view</guid>
 <description>US federal, NATIONAL ARCHIVES AND RECORDS ADMINISTRATION. Due Dec 18. Combined Synopsis Solicitation is attached</description>
+<category>cloud &amp; infrastructure</category>
+</item>
+<item>
+<title>Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136</guid>
+<description>Canada, Department of Foreign Affairs, Trade and Development (GAC). Due Dec 24. Professional services for Microsoft 365 collaboration and information management solution planning, design, implementation.</description>
 <category>cloud &amp; infrastructure</category>
 </item>
 <item>
@@ -130,10 +123,10 @@
 <category>CRM &amp; business systems</category>
 </item>
 <item>
-<title>R605--New England Journal of Medicine Subscription NEJM (VA-27-00024454)</title>
-<link>https://sam.gov/workspace/contract/opp/c4dd02992f7a4992b49d9fadf37d45a8/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/c4dd02992f7a4992b49d9fadf37d45a8/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 11. The Veterans Administration (VA) Regional Procurement Office Central (RPOC) is in the process of planning a requirement in which a contractor will be required to provide New…</description>
+<title>Website Redesign: Ruralhome.org</title>
+<link>https://bidreadyrfps.com/rfp/4730-website-redesign--ruralhome-org</link>
+<guid isPermaLink="false">https://bidreadyrfps.com/rfp/4730-website-redesign--ruralhome-org</guid>
+<description>Nonprofit &amp; foundation, Housing Assistance Council. Due Dec 14. Website redesign with CMS, WCAG accessibility, analytics, and responsive design.</description>
 <category>web &amp; digital</category>
 </item>
 <item>
@@ -165,20 +158,6 @@
 <category>web &amp; digital</category>
 </item>
 <item>
-<title>Mesh and Hydrodynamic Framework for Shellfish Water Classification Program</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-359-62513851</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-359-62513851</guid>
-<description>Canada, Department of the Environment (ECCC ). Due Dec 10. Develop hydrodynamic models and mesh framework for shellfish water quality classification.</description>
-<category>data &amp; AI</category>
-</item>
-<item>
-<title>Integrated Biometrics System/Facial Recognition</title>
-<link>https://sam.gov/workspace/contract/opp/f3d5e0f610c0445ea9e09ebb2fa94629/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/f3d5e0f610c0445ea9e09ebb2fa94629/view</guid>
-<description>US federal, STATE, DEPARTMENT OF. Due Dec 11. COTS facial recognition system with enterprise integration capabilities.</description>
-<category>data &amp; AI</category>
-</item>
-<item>
 <title>Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</guid>
@@ -207,38 +186,17 @@
 <category>data &amp; AI</category>
 </item>
 <item>
-<title>Stat!Ref Annual subscription renewal</title>
-<link>https://sam.gov/workspace/contract/opp/66461c2cd63c4349bade96704bccecc1/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/66461c2cd63c4349bade96704bccecc1/view</guid>
-<description>US federal, SOCIAL SECURITY ADMINISTRATION. Due Dec 10. Stat!Ref Annual subscription renewal - base year +2 OYs Access medical conditions to see if alleged symptoms match the condition. Look up unfamiliar conditions and formulate…</description>
+<title>Visiopharm Subscription and Perpetual License Maintenance  Base Year and One Option Year</title>
+<link>https://sam.gov/workspace/contract/opp/66f7e6721fed416aa6f3ca283a469fc4/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/66f7e6721fed416aa6f3ca283a469fc4/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 12. Notice of Intent to Award on a Sole-Source Basis Visiopharm Subscription and Perpetual License Maintenance  Base Year and One Option Year SAM.gov notice type  Presolicitation…</description>
 <category>software &amp; apps</category>
 </item>
 <item>
-<title>6515--Small-form Factor Computer (NeuroWorks/SleepWorks</title>
-<link>https://sam.gov/workspace/contract/opp/5cab61ef62bf46e9a5da599dec85f471/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/5cab61ef62bf46e9a5da599dec85f471/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 10. PAGE 1 OF 1. REQUISITION NO. 2. CONTRACT NO. 3. AWARD/EFFECTIVE DATE 4. ORDER NO. 5. SOLICITATION NUMBER 6. SOLICITATION ISSUE DATE a. NAME b. TELEPHONE NO. (No Collect Calls) 8.…</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>Visiopharm Subscription + Perpetual Maintenance</title>
-<link>https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2a9e1a95743c452cbb6cc05b1de9a412/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 11. Provide Visiopharm subscription and perpetual maintenance license.</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>DA10--Utilization Management Software (VA-27-00009483)</title>
-<link>https://sam.gov/workspace/contract/opp/b0998b24866242dc92ee4ce9648316aa/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/b0998b24866242dc92ee4ce9648316aa/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 11. Utilization management software with enterprise licensing and EHR integration.</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>FDA Continuing Education Portal</title>
-<link>https://sam.gov/workspace/contract/opp/6dc7ddd37af74e56bacada4bad782146/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/6dc7ddd37af74e56bacada4bad782146/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 11. The purpose of this SSN is to increase the Governments understanding and knowledge of the commercial marketplace concerning its ability to provide the capabilities described in…</description>
+<title>Waterfall Renewal 2027</title>
+<link>https://sam.gov/workspace/contract/opp/703877031e9e4151a0e79a56e355753c/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/703877031e9e4151a0e79a56e355753c/view</guid>
+<description>US federal, INTERIOR, DEPARTMENT OF THE. Due Dec 14. Waterfall Renewal 2027</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -249,6 +207,13 @@
 <category>software &amp; apps</category>
 </item>
 <item>
+<title>Resource Patient Management System (RPMS) Services for the Red Lake Service Unit</title>
+<link>https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 16. Resource Patient Management System (RPMS) Services for the Red Lake Service Unit. This will be awarded as a Firm Fixed Price, Base plus 4 One-Year Options. This is set aside for…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
 <title>Computer Aided Dispatch Replacement</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533</guid>
@@ -256,10 +221,24 @@
 <category>software &amp; apps</category>
 </item>
 <item>
+<title>DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)</title>
+<link>https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 18. The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0004 is as follows: To extend the Offer Due Date to December 18, 2026 at 12:00pm EDT. A subsequent amendment will…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
 <title>0E174-261405 - Analytical Statistical software, Canadian Institutes of Health Research</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007152576-Doc6017751489</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007152576-Doc6017751489</guid>
 <description>Canada, Department of Public Works and Government Services (PSPC). Due Dec 18. Renew Antidote analytical statistical software licenses.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in Eagle Butte, SD.</title>
+<link>https://sam.gov/workspace/contract/opp/13f884c6be8c40d2ba62d34bb0f32e3b/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/13f884c6be8c40d2ba62d34bb0f32e3b/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 18. Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in…</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -281,6 +260,13 @@
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202</guid>
 <description>Canada, Department of Public Works and Government Services (PSPC). Due Dec 22. Digital registry solution with content management and data security software.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)</title>
+<link>https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 06. The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0003 is as follows: To extend the Offer Due Date to January 6, 2027 at 10:00am ET. A subsequent amendment will be…</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -344,6 +330,20 @@
 <link>https://sam.gov/workspace/contract/opp/40753072fa68490cbeeeba31dab9fd29/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/40753072fa68490cbeeeba31dab9fd29/view</guid>
 <description>US federal, TREASURY, DEPARTMENT OF THE. Due Dec 17. Enterprise and solutions architecture services for SBIR/STTR programs.</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
+<title>DTB Accelerating In-Flight Projects</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057</guid>
+<description>Canada, Department of Health (HC). Due Dec 18. IT consulting for in-flight projects accelerating; application/software architect roles.</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
+<title>Operations Services in Connection with Internal Audit Co-Source and Risk Advisory</title>
+<link>https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</link>
+<guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</guid>
+<description>US state &amp; local, School Construction Authority. Due Jan 05. Internal audit co-sourcing and risk advisory services for School Construction Authority.</description>
 <category>IT consulting &amp; strategy</category>
 </item>
 <item>
