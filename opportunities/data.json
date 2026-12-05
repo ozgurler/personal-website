@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "count": 52,
  "items": [
   {
@@ -84,6 +84,41 @@
    "scope": "US federal",
    "due_iso": "2026-12-18",
    "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "Account Management Agent (AMA) Systems Operational Controls (SOC) 1 Type 2 Assessment",
+   "url": "https://sam.gov/workspace/contract/opp/12b5787f3c364b9b83e55a7d21d3aaad/view",
+   "buyer": "AGRICULTURE, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Dec 18",
+   "summary": "This is a combined synopsis/solicitation for commercial items prepared in accordance with the format in FAR Part 12. This announcement constitutes the only solicitation.\u2026",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS) - SBIPS - NEICS and NEXCOL Hosting, Operations, Maintenance and Disaster Recovery Services",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-34-59729582",
+   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Dec 19",
+   "summary": "Managed hosting, infrastructure operations, maintenance, cybersecurity, disaster recovery services.",
+   "tags": [
+    "cloud & infrastructure",
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-19",
+   "country": "CA",
    "kind": "government",
    "category": "cloud & infrastructure"
   },
@@ -185,6 +220,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-17",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "Request for Information for Telecom Voice Services",
+   "url": "https://sam.gov/workspace/contract/opp/a1a1af93a55e4e26a1dcf600dc66f982/view",
+   "buyer": "SOCIAL SECURITY ADMINISTRATION",
+   "region": "",
+   "due": "Jan 05",
+   "summary": "Request for Information (RFI) for Telecom Voice Services.",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-05",
    "country": "US",
    "kind": "government",
    "category": "telecom & networking"
@@ -445,23 +497,6 @@
    "category": "data & AI"
   },
   {
-   "title": "Visiopharm Subscription and Perpetual License Maintenance \u0096 Base Year and One Option Year",
-   "url": "https://sam.gov/workspace/contract/opp/66f7e6721fed416aa6f3ca283a469fc4/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NC",
-   "due": "Dec 12",
-   "summary": "Notice of Intent to Award on a Sole-Source Basis Visiopharm Subscription and Perpetual License Maintenance \u0096 Base Year and One Option Year SAM.gov notice type \u0097 Presolicitation\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-12",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "Waterfall Renewal 2027",
    "url": "https://sam.gov/workspace/contract/opp/703877031e9e4151a0e79a56e355753c/view",
    "buyer": "INTERIOR, DEPARTMENT OF THE",
@@ -678,40 +713,6 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-30",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA10--(NEW) (RFI) - Emergent Virtual Face-to-Face (VF2F) Network (VA-26-00045329)",
-   "url": "https://sam.gov/workspace/contract/opp/82e83d3401164e2883421b2d47ed11fa/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "no date listed",
-   "summary": "This notice is to inform industry of the RFI Status 36C10B26Q0226, Emergent Virtual Face-to-Face Network. At this time the acquisition strategy is undetermined, once known it will\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": null,
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA10--(NEW) (RFI) - Emergent Virtual Face-to-Face (VF2F) Network (VA-26-00045329)",
-   "url": "https://sam.gov/workspace/contract/opp/c7f2d2c171bb4e13a4727bb7bc734a9d/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "no date listed",
-   "summary": "This notice is to inform industry of the RFI Status 36C10B26Q0226, Emergent Virtual Face-to-Face Network. At this time the acquisition strategy is undetermined, once known it will\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": null,
    "country": "US",
    "kind": "government",
    "category": "software & apps"
