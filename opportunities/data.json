@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "count": 52,
+ "updated": "2026-12-06",
+ "count": 53,
  "items": [
   {
    "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
@@ -230,7 +230,7 @@
    "buyer": "SOCIAL SECURITY ADMINISTRATION",
    "region": "",
    "due": "Jan 05",
-   "summary": "Request for Information (RFI) for Telecom Voice Services.",
+   "summary": "Seek telecom voice services provider for Social Security Administration.",
    "tags": [
     "telecom & networking"
    ],
@@ -392,6 +392,23 @@
    "due_iso": "2026-12-15",
    "country": "CA",
    "kind": "government",
+   "category": "web & digital"
+  },
+  {
+   "title": "Redesign and rebuild of a nonprofit foundation's website, merging two existing sites",
+   "url": "https://rfp.task4it.pt/oportunidade/web-rfp-in-the-united-states-nonprofit/",
+   "buyer": "Nonprofit foundation",
+   "region": "",
+   "due": "Jan 08",
+   "summary": "Redesign and rebuild nonprofit foundation website merging two existing sites with improved navigation and mobile-friendly design.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "nonprofit",
    "category": "web & digital"
   },
   {
