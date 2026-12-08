@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "count": 53,
+ "updated": "2026-12-08",
+ "count": 48,
  "items": [
   {
    "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
@@ -52,23 +52,6 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
-  },
-  {
-   "title": "Emergency Alert SaaS Solution",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-794-96635747",
-   "buyer": "Department of Agriculture and Agri-Food (AAFC)",
-   "region": "*Canada",
-   "due": "Dec 14",
-   "summary": "Cloud-based emergency notification SaaS for multi-channel employee alerts.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-14",
-   "country": "CA",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "Extraction and Conversion of Mixed Media Files for FAA 9/11 Project - Digital Format",
@@ -344,40 +327,6 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "Website Redesign: Ruralhome.org",
-   "url": "https://bidreadyrfps.com/rfp/4730-website-redesign--ruralhome-org",
-   "buyer": "Housing Assistance Council",
-   "region": "",
-   "due": "Dec 14",
-   "summary": "Website redesign with CMS, WCAG accessibility, analytics, and responsive design.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2026-12-14",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
-   "title": "Request for Proposal for Website Redesign: Ruralhome.org",
-   "url": "http://ruralhome.org/rfp-website-redesign/",
-   "buyer": "Housing Assistance Council",
-   "region": "",
-   "due": "Dec 15",
-   "summary": "Redesign housing nonprofit website with improved user experience and intuitive interface.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2026-12-15",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
    "title": "Transport Canada Migration Preparedness - Canada.ca",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-597-96078053",
    "buyer": "Department of Transport (TC)",
@@ -512,23 +461,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "Waterfall Renewal 2027",
-   "url": "https://sam.gov/workspace/contract/opp/703877031e9e4151a0e79a56e355753c/view",
-   "buyer": "INTERIOR, DEPARTMENT OF THE",
-   "region": "",
-   "due": "Dec 14",
-   "summary": "Waterfall Renewal 2027",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-14",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "A--Digital Pesticide Labeling Platform Pilot",
@@ -750,23 +682,6 @@
    "country": "US",
    "kind": "government",
    "category": "software & apps"
-  },
-  {
-   "title": "DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustainment & Enhancement Services (New contract) & Optional Task (VA-27-00012010)",
-   "url": "https://sam.gov/workspace/contract/opp/bb350d4f94a24dba87a2c5ed1209cf40/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 14",
-   "summary": "Request for Information Education Veteran Readiness and Employment Products Delivery Services (VA-27-00012010) Introduction This Request for Information (RFI) is for planning\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-14",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
   },
   {
    "title": "TBIPS: Department of Foreign Affaires Trade and Development - Professional Services for IT Security Design Specialist and Business Analyst Level 3",
