@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09",
- "count": 46,
+ "updated": "2026-12-10",
+ "count": 49,
  "items": [
   {
-   "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
-   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125005",
-   "buyer": "School Construction Authority",
-   "region": "New York, NY",
-   "due": "Dec 16",
-   "summary": "Provide contingent and temporary IT professional staffing services for NYC School Construction Authority.",
+   "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
+   "url": "https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 31",
+   "summary": "Request for Information # 36C10B27Q0168 Department of Veterans Affairs Title: National Cemetery Administration Device-as-a-Service See attachments Request for Information\u2026",
    "tags": [
     "managed IT & support"
    ],
    "value": "",
-   "scope": "US state & local",
-   "due_iso": "2026-12-16",
+   "scope": "US federal",
+   "due_iso": "2026-12-31",
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
@@ -208,6 +208,23 @@
    "category": "telecom & networking"
   },
   {
+   "title": "Task-Based Informatics Professional Services (TBIPS) \u2013 Network Analyst, Level 3 (Cisco Meraki Expertise) \u2013 LEVEL-0 Network Platform",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349",
+   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Dec 23",
+   "summary": "Network Analyst Level 3 with Cisco Meraki expertise for LAN platform support.",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-23",
+   "country": "CA",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
    "title": "Request for Information for Telecom Voice Services",
    "url": "https://sam.gov/workspace/contract/opp/a1a1af93a55e4e26a1dcf600dc66f982/view",
    "buyer": "SOCIAL SECURITY ADMINISTRATION",
@@ -257,23 +274,6 @@
    "country": "CA",
    "kind": "government",
    "category": "telecom & networking"
-  },
-  {
-   "title": "SBIPS Grants and Contributions Management System Accelerator Solution",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-603-84540716",
-   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
-   "region": "",
-   "due": "Dec 16",
-   "summary": "Grants and contributions management system accelerator solution implementation.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-16",
-   "country": "CA",
-   "kind": "government",
-   "category": "CRM & business systems"
   },
   {
    "title": "Facility Maintenance Information System",
@@ -446,40 +446,6 @@
    "category": "data & AI"
   },
   {
-   "title": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit",
-   "url": "https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "MN",
-   "due": "Dec 16",
-   "summary": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit. This will be awarded as a Firm Fixed Price, Base plus 4 One-Year Options. This is set aside for\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-16",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Computer Aided Dispatch Replacement",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533",
-   "buyer": "Government of the Northwest Territories (GNWT)",
-   "region": "",
-   "due": "Dec 16",
-   "summary": "Replace Computer Aided Dispatch system for Northwest Territories government.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-16",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)",
    "url": "https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -503,6 +469,23 @@
    "region": "",
    "due": "Dec 18",
    "summary": "The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0004 is as follows: To extend the Offer Due Date to December 18, 2026 at 12:00pm EDT. A subsequent amendment will\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "DB01--RFI - Support for VA Enterprise Multi-Linux Management",
+   "url": "https://sam.gov/workspace/contract/opp/2c626eae9e034764866250f63d396689/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 18",
+   "summary": "Enterprise Multi-Linux Management Request for Information 36C10B27Q0173 See attached Request for Information Document and DRAFT Performance Work Statement.",
    "tags": [
     "software & apps"
    ],
@@ -577,6 +560,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-21",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "CFPB Certificate Automation RFI",
+   "url": "https://sam.gov/workspace/contract/opp/502a7a49505141ca916a84c5623ecccd/view",
+   "buyer": "CONSUMER FINANCIAL PROTECTION BUREAU",
+   "region": "DC",
+   "due": "Dec 22",
+   "summary": "The Consumer Financial Protection Bureau (CFPB) is conducting market research on commercial solutions for enterprise certificate automation and certificate lifecycle management\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-22",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -701,6 +701,23 @@
    "category": "IT consulting & strategy"
   },
   {
+   "title": "Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms \u0096 AV/VTC Systems",
+   "url": "https://sam.gov/workspace/contract/opp/3813d57eef5b40f19f57fdeebeeb6056/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 23",
+   "summary": "See attached.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-23",
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
    "title": "Operations Services in Connection with Internal Audit Co-Source and Risk Advisory",
    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124046",
    "buyer": "School Construction Authority",
@@ -718,6 +735,24 @@
    "category": "IT consulting & strategy"
   },
   {
+   "title": "Application/Software Architect \u2013 Level 3",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985",
+   "buyer": "Department of Industry (ISED)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 08",
+   "summary": "Application architect to guide cloud adoption and modernization of government digital services.",
+   "tags": [
+    "IT consulting & strategy",
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-08",
+   "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
    "title": "PeopleSoft Operations and Maintenance",
    "url": "https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view",
    "buyer": "UNITED STATES HOLOCAUST MEMORIAL MUSEUM",
@@ -730,6 +765,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)",
+   "url": "https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view",
+   "buyer": "GENERAL SERVICES ADMINISTRATION",
+   "region": "NC",
+   "due": "Jan 11",
+   "summary": "The Government is requesting information on solutions for an enterprise Data Rights Management and Data Loss Prevention architecture to include management tools, clients, and\u2026",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-11",
    "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"

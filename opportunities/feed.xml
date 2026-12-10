@@ -4,10 +4,10 @@
 <link>https://www.emreozgurler.com/opportunities/</link>
 <description>Publicly posted technology RFPs from US and Canadian government and nonprofits, updated daily.</description>
 <item>
-<title>RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing</title>
-<link>https://a856-cityrecord.nyc.gov/RequestDetail/20261125005</link>
-<guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261125005</guid>
-<description>US state &amp; local, School Construction Authority. Due Dec 16. Provide contingent and temporary IT professional staffing services for NYC School Construction Authority.</description>
+<title>R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)</title>
+<link>https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 31. Request for Information # 36C10B27Q0168 Department of Veterans Affairs Title: National Cemetery Administration Device-as-a-Service See attachments Request for Information…</description>
 <category>managed IT &amp; support</category>
 </item>
 <item>
@@ -88,6 +88,13 @@
 <category>telecom &amp; networking</category>
 </item>
 <item>
+<title>Task-Based Informatics Professional Services (TBIPS) – Network Analyst, Level 3 (Cisco Meraki Expertise) – LEVEL-0 Network Platform</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349</guid>
+<description>Canada, Department of Foreign Affairs, Trade and Development (GAC). Due Dec 23. Network Analyst Level 3 with Cisco Meraki expertise for LAN platform support.</description>
+<category>telecom &amp; networking</category>
+</item>
+<item>
 <title>Request for Information for Telecom Voice Services</title>
 <link>https://sam.gov/workspace/contract/opp/a1a1af93a55e4e26a1dcf600dc66f982/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/a1a1af93a55e4e26a1dcf600dc66f982/view</guid>
@@ -107,13 +114,6 @@
 <guid isPermaLink="false">https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031879?anId=ANONYMOUS</guid>
 <description>Canada, Department of Public Works and Government Services (PSPC). Due Jan 18. Modernize legacy voice communication switches and recorders for Air Traffic Control units.</description>
 <category>telecom &amp; networking</category>
-</item>
-<item>
-<title>SBIPS Grants and Contributions Management System Accelerator Solution</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-603-84540716</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-603-84540716</guid>
-<description>Canada, Department of Foreign Affairs, Trade and Development (GAC). Due Dec 16. Grants and contributions management system accelerator solution implementation.</description>
-<category>CRM &amp; business systems</category>
 </item>
 <item>
 <title>Facility Maintenance Information System</title>
@@ -186,20 +186,6 @@
 <category>data &amp; AI</category>
 </item>
 <item>
-<title>Resource Patient Management System (RPMS) Services for the Red Lake Service Unit</title>
-<link>https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/686b77df448649d8890eb6e9537a6013/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 16. Resource Patient Management System (RPMS) Services for the Red Lake Service Unit. This will be awarded as a Firm Fixed Price, Base plus 4 One-Year Options. This is set aside for…</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>Computer Aided Dispatch Replacement</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-363-74648533</guid>
-<description>Canada, Government of the Northwest Territories (GNWT). Due Dec 16. Replace Computer Aided Dispatch system for Northwest Territories government.</description>
-<category>software &amp; apps</category>
-</item>
-<item>
 <title>R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)</title>
 <link>https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view</guid>
@@ -211,6 +197,13 @@
 <link>https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view</guid>
 <description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 18. The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0004 is as follows: To extend the Offer Due Date to December 18, 2026 at 12:00pm EDT. A subsequent amendment will…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>DB01--RFI - Support for VA Enterprise Multi-Linux Management</title>
+<link>https://sam.gov/workspace/contract/opp/2c626eae9e034764866250f63d396689/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2c626eae9e034764866250f63d396689/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 18. Enterprise Multi-Linux Management Request for Information 36C10B27Q0173 See attached Request for Information Document and DRAFT Performance Work Statement.</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -239,6 +232,13 @@
 <link>https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view</guid>
 <description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 21. Request for Information Appeals Innovation and Integration Services (AI2S) VA-27-00017929 Introduction This Request for Information (RFI) is for planning purposes only and shall…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>CFPB Certificate Automation RFI</title>
+<link>https://sam.gov/workspace/contract/opp/502a7a49505141ca916a84c5623ecccd/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/502a7a49505141ca916a84c5623ecccd/view</guid>
+<description>US federal, CONSUMER FINANCIAL PROTECTION BUREAU. Due Dec 22. The Consumer Financial Protection Bureau (CFPB) is conducting market research on commercial solutions for enterprise certificate automation and certificate lifecycle management…</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -291,6 +291,13 @@
 <category>IT consulting &amp; strategy</category>
 </item>
 <item>
+<title>Operations and Maintenance (O&amp;M) Support for HHS Executive Conference Rooms  AV/VTC Systems</title>
+<link>https://sam.gov/workspace/contract/opp/3813d57eef5b40f19f57fdeebeeb6056/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3813d57eef5b40f19f57fdeebeeb6056/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 23. See attached.</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
 <title>Operations Services in Connection with Internal Audit Co-Source and Risk Advisory</title>
 <link>https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</link>
 <guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</guid>
@@ -298,10 +305,24 @@
 <category>IT consulting &amp; strategy</category>
 </item>
 <item>
+<title>Application/Software Architect – Level 3</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985</guid>
+<description>Canada, Department of Industry (ISED). Due Jan 08. Application architect to guide cloud adoption and modernization of government digital services.</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
 <title>PeopleSoft Operations and Maintenance</title>
 <link>https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view</guid>
 <description>US federal, UNITED STATES HOLOCAUST MEMORIAL MUSEUM. Due Jan 08. This is a combined synopsis/solicitation for commercial services prepared in accordance with part 12. This announcement constitutes the only solicitation. Offers are being…</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
+<title>REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)</title>
+<link>https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view</guid>
+<description>US federal, GENERAL SERVICES ADMINISTRATION. Due Jan 11. The Government is requesting information on solutions for an enterprise Data Rights Management and Data Loss Prevention architecture to include management tools, clients, and…</description>
 <category>IT consulting &amp; strategy</category>
 </item>
 <item>
