@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-10",
- "count": 49,
+ "updated": "2026-12-11",
+ "count": 55,
  "items": [
+  {
+   "title": "RFP for IT Support Services",
+   "url": "https://nysacho.org/news/rfp-for-it-support-services/",
+   "buyer": "NYSACHO",
+   "region": "New York",
+   "due": "Dec 31",
+   "summary": "Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.",
+   "tags": [
+    "managed IT & support",
+    "cybersecurity"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2026-12-31",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "managed IT & support"
+  },
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
    "url": "https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view",
@@ -157,6 +175,23 @@
    "category": "cloud & infrastructure"
   },
   {
+   "title": "Enterprise Architect (System Migration Specialist) \u2013 Level 3",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-291-15585356",
+   "buyer": "Department of Industry (ISED)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 04",
+   "summary": "Level 3 Enterprise Architect for cloud migration, governance, and system modernization support.",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-04",
+   "country": "CA",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
    "title": "R499--Pension Optimization Initiative (POI) Request for Information (RFI)",
    "url": "https://sam.gov/workspace/contract/opp/5e6bd2f534b249de8cc059f703f4f8e0/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -191,23 +226,6 @@
    "category": "cloud & infrastructure"
   },
   {
-   "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
-   "url": "https://sam.gov/workspace/contract/opp/a6973d34a467470fad9f87454e755960/view",
-   "buyer": "COMMERCE, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 17",
-   "summary": "The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-17",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
    "title": "Task-Based Informatics Professional Services (TBIPS) \u2013 Network Analyst, Level 3 (Cisco Meraki Expertise) \u2013 LEVEL-0 Network Platform",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349",
    "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
@@ -221,6 +239,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-23",
    "country": "CA",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "B--IDIQ Satellite Data Collection and Location Processing",
+   "url": "https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
+   "region": "",
+   "due": "Dec 24",
+   "summary": "The U.S. Geological Survey (USGS), Reston Science Acquisition Branch, intends to award an indefinite delivery contract to The Woods Hole Group, Inc. (Woods Hole), located in\u2026",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-24",
+   "country": "US",
    "kind": "government",
    "category": "telecom & networking"
   },
@@ -378,23 +413,6 @@
    "category": "web & digital"
   },
   {
-   "title": "Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011",
-   "buyer": "Department of Transport (TC)",
-   "region": "*Canada",
-   "due": "Dec 17",
-   "summary": "Provide weekly air freight rate data for Canadian international origin/destination trade flows.",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-17",
-   "country": "CA",
-   "kind": "government",
-   "category": "data & AI"
-  },
-  {
    "title": "Digital Twin Workplace Inventory and Asset Management Solution",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963",
    "buyer": "Canada Revenue Agency (CRA)",
@@ -444,23 +462,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)",
-   "url": "https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 17",
-   "summary": "Sources Sought Notice Sources Sought Notice Page 11 of 11 Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 11 Department of Veterans Affairs (VA) Enterprise\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-17",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)",
@@ -548,6 +549,23 @@
    "category": "software & apps"
   },
   {
+   "title": "36C25527Q0070 - Omnicell IVX & Cerner Interface (EHRM)",
+   "url": "https://sam.gov/workspace/contract/opp/062bfcb80ac04cab8dd5620a435b0c90/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "MO",
+   "due": "Dec 21",
+   "summary": "This is the Combined Synopsis/Solicitation notice for the services to implement the Omnicell IVX & Cerner Interface (EHRM). See the documents attached for all details. IMPORTANT\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-21",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929)",
    "url": "https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -595,6 +613,57 @@
    "scope": "Canada",
    "due_iso": "2026-12-22",
    "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "NATIONAL LEVEL VEHICLE DATA AND STATISTICS TO SUPPORT NHTSA DATABASE AND ANALYSIS",
+   "url": "https://sam.gov/workspace/contract/opp/3cbdb133ba8f4ff9936783833b0af04f/view",
+   "buyer": "TRANSPORTATION, DEPARTMENT OF",
+   "region": "DC",
+   "due": "Dec 22",
+   "summary": "The National Highway Traffic Safety Administration (NHTSA) is issuing this Sources Sought Notice to identify potential qualified businesses, including small businesses and all\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-22",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "re-tender - IT Programmer/Analyst",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006",
+   "buyer": "Canadian Institutes of Health Research (CIHR)",
+   "region": "",
+   "due": "Dec 23",
+   "summary": "Level 3 Programmer Analyst for IM/IT projects, system enhancements, and custom application development.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-23",
+   "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Fire Eye Trellix Subscription Maintenance",
+   "url": "https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view",
+   "buyer": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "region": "VA",
+   "due": "Dec 28",
+   "summary": "The?proposal?due?date?under?this?RFP/Q?is?December?28,?2026,?by?12:00?p.m.,?local?time?of?the?FDIC?office?issuing?this?solicitation.?Proposals?received?after?that?date?and?time?may\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-28",
+   "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
@@ -667,23 +736,6 @@
    "category": "software & apps"
   },
   {
-   "title": "Sources Sought for SBIR/STTR Enterprise Architecture and Solutions Architecture",
-   "url": "https://sam.gov/workspace/contract/opp/40753072fa68490cbeeeba31dab9fd29/view",
-   "buyer": "TREASURY, DEPARTMENT OF THE",
-   "region": "DC",
-   "due": "Dec 17",
-   "summary": "Enterprise and solutions architecture services for SBIR/STTR programs.",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-17",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
    "title": "DTB Accelerating In-Flight Projects",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057",
    "buyer": "Department of Health (HC)",
@@ -697,6 +749,23 @@
    "scope": "Canada",
    "due_iso": "2026-12-18",
    "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "Pharmacy Patient Workflow Tracking System",
+   "url": "https://sam.gov/workspace/contract/opp/575a28b1145049d28063ab7ed5d14456/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "NM",
+   "due": "Dec 18",
+   "summary": "Refer to 75H71027Q00004 for solicitation details. Amendment No. 1 posted on 11/25/2026. Amendment No. 2 posted on 12/9/2026.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-18",
+   "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"
   },
@@ -783,6 +852,40 @@
    "scope": "US federal",
    "due_iso": "2027-01-11",
    "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "Information Management and Information Technology Research and Advisory Services",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-133-8269443",
+   "buyer": "Department of Employment and Social Development (ESDC)",
+   "region": "*Canada",
+   "due": "Jan 12",
+   "summary": "Tier 1 Executive License for IM/IT research, advisory, benchmarking, and subject matter expert access.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-12",
+   "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "CMAS Implementation Lead",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-805-72103838",
+   "buyer": "Government of the Northwest Territories (GNWT)",
+   "region": "",
+   "due": "Jan 13",
+   "summary": "Full-time implementation lead as senior solutions architect for Loan Manager and CMAS modernization.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-13",
+   "country": "CA",
    "kind": "government",
    "category": "IT consulting & strategy"
   },

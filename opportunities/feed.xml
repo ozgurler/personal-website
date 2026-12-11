@@ -4,6 +4,13 @@
 <link>https://www.emreozgurler.com/opportunities/</link>
 <description>Publicly posted technology RFPs from US and Canadian government and nonprofits, updated daily.</description>
 <item>
+<title>RFP for IT Support Services</title>
+<link>https://nysacho.org/news/rfp-for-it-support-services/</link>
+<guid isPermaLink="false">https://nysacho.org/news/rfp-for-it-support-services/</guid>
+<description>Nonprofit &amp; foundation, NYSACHO. Due Dec 31. Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.</description>
+<category>managed IT &amp; support</category>
+</item>
+<item>
 <title>R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)</title>
 <link>https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view</guid>
@@ -67,6 +74,13 @@
 <category>cloud &amp; infrastructure</category>
 </item>
 <item>
+<title>Enterprise Architect (System Migration Specialist) – Level 3</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-291-15585356</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-291-15585356</guid>
+<description>Canada, Department of Industry (ISED). Due Jan 04. Level 3 Enterprise Architect for cloud migration, governance, and system modernization support.</description>
+<category>cloud &amp; infrastructure</category>
+</item>
+<item>
 <title>R499--Pension Optimization Initiative (POI) Request for Information (RFI)</title>
 <link>https://sam.gov/workspace/contract/opp/5e6bd2f534b249de8cc059f703f4f8e0/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/5e6bd2f534b249de8cc059f703f4f8e0/view</guid>
@@ -81,17 +95,17 @@
 <category>cloud &amp; infrastructure</category>
 </item>
 <item>
-<title>RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers Warning Information Network (EMWIN) Services</title>
-<link>https://sam.gov/workspace/contract/opp/a6973d34a467470fad9f87454e755960/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/a6973d34a467470fad9f87454e755960/view</guid>
-<description>US federal, COMMERCE, DEPARTMENT OF. Due Dec 17. The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and…</description>
-<category>telecom &amp; networking</category>
-</item>
-<item>
 <title>Task-Based Informatics Professional Services (TBIPS) – Network Analyst, Level 3 (Cisco Meraki Expertise) – LEVEL-0 Network Platform</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-635-3728349</guid>
 <description>Canada, Department of Foreign Affairs, Trade and Development (GAC). Due Dec 23. Network Analyst Level 3 with Cisco Meraki expertise for LAN platform support.</description>
+<category>telecom &amp; networking</category>
+</item>
+<item>
+<title>B--IDIQ Satellite Data Collection and Location Processing</title>
+<link>https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view</guid>
+<description>US federal, INTERIOR, DEPARTMENT OF THE. Due Dec 24. The U.S. Geological Survey (USGS), Reston Science Acquisition Branch, intends to award an indefinite delivery contract to The Woods Hole Group, Inc. (Woods Hole), located in…</description>
 <category>telecom &amp; networking</category>
 </item>
 <item>
@@ -158,13 +172,6 @@
 <category>web &amp; digital</category>
 </item>
 <item>
-<title>Air Freight Rate Data Services for Canadian International Origin / Destination Trade Flows</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-162-19030011</guid>
-<description>Canada, Department of Transport (TC). Due Dec 17. Provide weekly air freight rate data for Canadian international origin/destination trade flows.</description>
-<category>data &amp; AI</category>
-</item>
-<item>
 <title>Digital Twin Workplace Inventory and Asset Management Solution</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963</guid>
@@ -184,13 +191,6 @@
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-941-69633101</guid>
 <description>Canada, Department of Employment and Social Development (ESDC). Due Jan 29. Information on accessible digital technologies and AI systems capabilities and practices.</description>
 <category>data &amp; AI</category>
-</item>
-<item>
-<title>R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)</title>
-<link>https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2625cc3b56c4412ab2baa9a3af5b71d0/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 17. Sources Sought Notice Sources Sought Notice Page 11 of 11 Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 11 Department of Veterans Affairs (VA) Enterprise…</description>
-<category>software &amp; apps</category>
 </item>
 <item>
 <title>DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)</title>
@@ -228,6 +228,13 @@
 <category>software &amp; apps</category>
 </item>
 <item>
+<title>36C25527Q0070 - Omnicell IVX &amp; Cerner Interface (EHRM)</title>
+<link>https://sam.gov/workspace/contract/opp/062bfcb80ac04cab8dd5620a435b0c90/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/062bfcb80ac04cab8dd5620a435b0c90/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 21. This is the Combined Synopsis/Solicitation notice for the services to implement the Omnicell IVX &amp; Cerner Interface (EHRM). See the documents attached for all details. IMPORTANT…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
 <title>DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929)</title>
 <link>https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view</guid>
@@ -246,6 +253,27 @@
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202</guid>
 <description>Canada, Department of Public Works and Government Services (PSPC). Due Dec 22. Digital registry solution with content management and data security software.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>NATIONAL LEVEL VEHICLE DATA AND STATISTICS TO SUPPORT NHTSA DATABASE AND ANALYSIS</title>
+<link>https://sam.gov/workspace/contract/opp/3cbdb133ba8f4ff9936783833b0af04f/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3cbdb133ba8f4ff9936783833b0af04f/view</guid>
+<description>US federal, TRANSPORTATION, DEPARTMENT OF. Due Dec 22. The National Highway Traffic Safety Administration (NHTSA) is issuing this Sources Sought Notice to identify potential qualified businesses, including small businesses and all…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>re-tender - IT Programmer/Analyst</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006</guid>
+<description>Canada, Canadian Institutes of Health Research (CIHR). Due Dec 23. Level 3 Programmer Analyst for IM/IT projects, system enhancements, and custom application development.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>Fire Eye Trellix Subscription Maintenance</title>
+<link>https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view</guid>
+<description>US federal, FEDERAL DEPOSIT INSURANCE CORPORATION. Due Dec 28. The?proposal?due?date?under?this?RFP/Q?is?December?28,?2026,?by?12:00?p.m.,?local?time?of?the?FDIC?office?issuing?this?solicitation.?Proposals?received?after?that?date?and?time?may…</description>
 <category>software &amp; apps</category>
 </item>
 <item>
@@ -277,17 +305,17 @@
 <category>software &amp; apps</category>
 </item>
 <item>
-<title>Sources Sought for SBIR/STTR Enterprise Architecture and Solutions Architecture</title>
-<link>https://sam.gov/workspace/contract/opp/40753072fa68490cbeeeba31dab9fd29/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/40753072fa68490cbeeeba31dab9fd29/view</guid>
-<description>US federal, TREASURY, DEPARTMENT OF THE. Due Dec 17. Enterprise and solutions architecture services for SBIR/STTR programs.</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
 <title>DTB Accelerating In-Flight Projects</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057</guid>
 <description>Canada, Department of Health (HC). Due Dec 18. IT consulting for in-flight projects accelerating; application/software architect roles.</description>
+<category>IT consulting &amp; strategy</category>
+</item>
+<item>
+<title>Pharmacy Patient Workflow Tracking System</title>
+<link>https://sam.gov/workspace/contract/opp/575a28b1145049d28063ab7ed5d14456/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/575a28b1145049d28063ab7ed5d14456/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Dec 18. Refer to 75H71027Q00004 for solicitation details. Amendment No. 1 posted on 11/25/2026. Amendment No. 2 posted on 12/9/2026.</description>
 <category>IT consulting &amp; strategy</category>
 </item>
 <item>
@@ -323,27 +351,6 @@
 <link>https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view</guid>
 <description>US federal, GENERAL SERVICES ADMINISTRATION. Due Jan 11. The Government is requesting information on solutions for an enterprise Data Rights Management and Data Loss Prevention architecture to include management tools, clients, and…</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>DA01--Light Electronic Action Framework Platform Support Services (VA-27-00002271)</title>
-<link>https://sam.gov/workspace/contract/opp/2c63335327a1411f84aae8f06adb5b86/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/2c63335327a1411f84aae8f06adb5b86/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due no date listed. This posting serves as notice to industry as to the acquisition strategy for the associated Light Electronic Action Framework Platform Support Services effort.Â The solicitation…</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>DA01--VA OIT BAM Product Line Appeals Modernization - RFI</title>
-<link>https://sam.gov/workspace/contract/opp/1a3c70437f5b470297d91a1c031e691e/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/1a3c70437f5b470297d91a1c031e691e/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due no date listed. A follow up Request for Information has been posted for this procurement on SAM.gov under 36C10B27Q0141.</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>DA01--VA OIT BAM Product Line Appeals Modernization - RFI</title>
-<link>https://sam.gov/workspace/contract/opp/b153229225ec4841b5745a07977030e4/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/b153229225ec4841b5745a07977030e4/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due no date listed. After participating in demonstrations, VA has a better understanding of what is available in the current marketplace to meet its needs for Appeals Modernization. VA is currently…</description>
 <category>IT consulting &amp; strategy</category>
 </item>
 </channel></rss>
