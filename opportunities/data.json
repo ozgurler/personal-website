@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "count": 55,
+ "updated": "2026-12-12",
+ "count": 49,
  "items": [
   {
    "title": "RFP for IT Support Services",
@@ -70,40 +70,6 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
-  },
-  {
-   "title": "Extraction and Conversion of Mixed Media Files for FAA 9/11 Project - Digital Format",
-   "url": "https://sam.gov/workspace/contract/opp/7a5a14bee18841549a2052fb29178ed1/view",
-   "buyer": "NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
-   "region": "",
-   "due": "Dec 18",
-   "summary": "Combined Synopsis Solicitation is attached",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
-   "title": "Account Management Agent (AMA) Systems Operational Controls (SOC) 1 Type 2 Assessment",
-   "url": "https://sam.gov/workspace/contract/opp/12b5787f3c364b9b83e55a7d21d3aaad/view",
-   "buyer": "AGRICULTURE, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 18",
-   "summary": "This is a combined synopsis/solicitation for commercial items prepared in accordance with the format in FAR Part 12. This announcement constitutes the only solicitation.\u2026",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS) - SBIPS - NEICS and NEXCOL Hosting, Operations, Maintenance and Disaster Recovery Services",
@@ -379,6 +345,24 @@
    "category": "web & digital"
   },
   {
+   "title": "TBIPS: A.16 Web Multi-media Content and B.5. Business Process Re-engineering Consultant",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-23-55272998",
+   "buyer": "Department of the Environment (ECCC )",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 08",
+   "summary": "Web multimedia content and business process re-engineering consultants.",
+   "tags": [
+    "web & digital",
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-08",
+   "country": "CA",
+   "kind": "government",
+   "category": "web & digital"
+  },
+  {
    "title": "Request for Proposals: Website Redesign",
    "url": "https://thefriends.org/2026/11/16/request-for-proposals-website-redesign/",
    "buyer": "The Friends of the Saint Paul Public Library",
@@ -462,74 +446,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "DA10--VA Enterprise Bi-Directional Image and Report Exchange (VA-26-00054513)",
-   "url": "https://sam.gov/workspace/contract/opp/5cf7dc39094145ff9002101b1f64b1d3/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 18",
-   "summary": "The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0004 is as follows: To extend the Offer Due Date to December 18, 2026 at 12:00pm EDT. A subsequent amendment will\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DB01--RFI - Support for VA Enterprise Multi-Linux Management",
-   "url": "https://sam.gov/workspace/contract/opp/2c626eae9e034764866250f63d396689/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 18",
-   "summary": "Enterprise Multi-Linux Management Request for Information 36C10B27Q0173 See attached Request for Information Document and DRAFT Performance Work Statement.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "0E174-261405 - Analytical Statistical software, Canadian Institutes of Health Research",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6007152576-Doc6017751489",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Canada",
-   "due": "Dec 18",
-   "summary": "Renew Antidote analytical statistical software licenses.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-18",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in Eagle Butte, SD.",
-   "url": "https://sam.gov/workspace/contract/opp/13f884c6be8c40d2ba62d34bb0f32e3b/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "SD",
-   "due": "Dec 18",
-   "summary": "Sources Sought: Simplifi 795/797m800 Compliance Tool, Commercial Software-as-a-Service SaaS Subscription Services to be provided at the Cheyenne River Health Center, located in\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "OPM USA HIRE II Support Services - NOTICE OF ACQUISITION STRATEGY",
@@ -634,23 +550,6 @@
    "category": "software & apps"
   },
   {
-   "title": "re-tender - IT Programmer/Analyst",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006",
-   "buyer": "Canadian Institutes of Health Research (CIHR)",
-   "region": "",
-   "due": "Dec 23",
-   "summary": "Level 3 Programmer Analyst for IM/IT projects, system enhancements, and custom application development.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-23",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "Fire Eye Trellix Subscription Maintenance",
    "url": "https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view",
    "buyer": "FEDERAL DEPOSIT INSURANCE CORPORATION",
@@ -663,6 +562,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-28",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "DA10--Privileged Access Management Tool (NEXT GEN PAM) - RFI via sam.gov (VA-27-00019703)",
+   "url": "https://sam.gov/workspace/contract/opp/1f1fc3abcf194fe88aa33846afd69f80/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "TX",
+   "due": "Jan 04",
+   "summary": "VA NextGen Privileged Access Management (PAM) Solution TAC Number: VA-27-00019703 Page 14 of 33 N/A Please look at attachments.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-04",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -702,6 +618,23 @@
    "category": "software & apps"
   },
   {
+   "title": "re-tender - IT Programmer/Analyst",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006",
+   "buyer": "Canadian Institutes of Health Research (CIHR)",
+   "region": "",
+   "due": "Jan 11",
+   "summary": "Level 3 Programmer Analyst for IM/IT projects, system enhancements, and custom application development.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-11",
+   "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Next Generation (NextGen) Passport Personalization Printers Support",
    "url": "https://sam.gov/workspace/contract/opp/bb11d6041195431fab93de7c1c084aa0/view",
    "buyer": "STATE, DEPARTMENT OF",
@@ -734,40 +667,6 @@
    "country": "US",
    "kind": "government",
    "category": "software & apps"
-  },
-  {
-   "title": "DTB Accelerating In-Flight Projects",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-685-84545057",
-   "buyer": "Department of Health (HC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Dec 18",
-   "summary": "IT consulting for in-flight projects accelerating; application/software architect roles.",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-18",
-   "country": "CA",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
-   "title": "Pharmacy Patient Workflow Tracking System",
-   "url": "https://sam.gov/workspace/contract/opp/575a28b1145049d28063ab7ed5d14456/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NM",
-   "due": "Dec 18",
-   "summary": "Refer to 75H71027Q00004 for solicitation details. Amendment No. 1 posted on 11/25/2026. Amendment No. 2 posted on 12/9/2026.",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-18",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
   },
   {
    "title": "Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms \u0096 AV/VTC Systems",
