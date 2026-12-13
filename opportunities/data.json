@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 49,
+ "updated": "2026-12-13",
+ "count": 52,
  "items": [
   {
    "title": "RFP for IT Support Services",
@@ -70,24 +70,6 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
-  },
-  {
-   "title": "SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS) - SBIPS - NEICS and NEXCOL Hosting, Operations, Maintenance and Disaster Recovery Services",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-34-59729582",
-   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Dec 19",
-   "summary": "Managed hosting, infrastructure operations, maintenance, cybersecurity, disaster recovery services.",
-   "tags": [
-    "cloud & infrastructure",
-    "managed IT & support"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-19",
-   "country": "CA",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.",
@@ -311,6 +293,23 @@
    "category": "CRM & business systems"
   },
   {
+   "title": "Request for Requirement Refinement - Round 3 - Priority B - Electronic Health Record Platform (EHRP) Project",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS3430950409-Doc5490277813",
+   "buyer": "Department of Public Works and Government Services (PSPC)",
+   "region": "*Canada",
+   "due": "Jan 11",
+   "summary": "Electronic Health Record Platform implementation and application services consultation.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-11",
+   "country": "CA",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
    "title": "RFP: Salesforce Architect",
    "url": "https://apprenticareers.org/request-for-proposals-salesforce-architect/",
    "buyer": "Apprenti",
@@ -395,6 +394,23 @@
    "country": "CA",
    "kind": "nonprofit",
    "category": "web & digital"
+  },
+  {
+   "title": "AI Agent Development and Implementation",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-522-44378806",
+   "buyer": "Office of the Auditor General (OAG)",
+   "region": "*Canada",
+   "due": "Dec 28",
+   "summary": "AI agent development and implementation with practical business use cases.",
+   "tags": [
+    "data & AI"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2026-12-28",
+   "country": "CA",
+   "kind": "government",
+   "category": "data & AI"
   },
   {
    "title": "Digital Twin Workplace Inventory and Asset Management Solution",
@@ -601,6 +617,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Etech System Software for Laundry CTX",
+   "url": "https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "TX",
+   "due": "Jan 07",
+   "summary": "See Attached Solicitation",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-07",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "9F008-260063 - C2M2 ISS Payload",
    "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032437?anId=ANONYMOUS",
    "buyer": "Department of Public Works and Government Services (PSPC)",
@@ -658,6 +691,23 @@
    "region": "MD",
    "due": "no date listed",
    "summary": "The National Oceanic and Atmospheric Administration (NOAA) National Environmental Satellite, Data, and Information Service (NESDIS) requires comprehensive management and technical\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": null,
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Total Channel Updates",
+   "url": "https://sam.gov/workspace/contract/opp/9b4784a59f2b471f9ee467f42a43ee8f/view",
+   "buyer": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY",
+   "region": "DC",
+   "due": "no date listed",
+   "summary": "Total Change software updates.",
    "tags": [
     "software & apps"
    ],
