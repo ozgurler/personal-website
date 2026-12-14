@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "count": 52,
  "items": [
   {
@@ -70,6 +70,24 @@
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
+  },
+  {
+   "title": "RFI - Canadian Forces Land Electronic Warfare Modernization (CFLEWM) Project",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6009047011-Doc6013977274",
+   "buyer": "Department of Public Works and Government Services (PSPC)",
+   "region": "*Canada",
+   "due": "Apr 12",
+   "summary": "Seek industry input on Canadian Forces Land Electronic Warfare Modernization project procurement.",
+   "tags": [
+    "cybersecurity",
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-04-12",
+   "country": "CA",
+   "kind": "government",
+   "category": "cybersecurity"
   },
   {
    "title": "Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.",
@@ -464,23 +482,6 @@
    "category": "data & AI"
   },
   {
-   "title": "OPM USA HIRE II Support Services - NOTICE OF ACQUISITION STRATEGY",
-   "url": "https://sam.gov/workspace/contract/opp/643c2b54f36249989b91e821eb704344/view",
-   "buyer": "GENERAL SERVICES ADMINISTRATION",
-   "region": "DC",
-   "due": "Dec 20",
-   "summary": "Talent acquisition platform with skills-based assessments for federal hiring.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-20",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "36C25527Q0070 - Omnicell IVX & Cerner Interface (EHRM)",
    "url": "https://sam.gov/workspace/contract/opp/062bfcb80ac04cab8dd5620a435b0c90/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -622,7 +623,7 @@
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
    "region": "TX",
    "due": "Jan 07",
-   "summary": "See Attached Solicitation",
+   "summary": "Etech System Software for laundry CTX equipment.",
    "tags": [
     "software & apps"
    ],
