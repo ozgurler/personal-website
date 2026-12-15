@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-14",
- "count": 52,
+ "updated": "2026-12-15",
+ "count": 53,
  "items": [
-  {
-   "title": "RFP for IT Support Services",
-   "url": "https://nysacho.org/news/rfp-for-it-support-services/",
-   "buyer": "NYSACHO",
-   "region": "New York",
-   "due": "Dec 31",
-   "summary": "Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.",
-   "tags": [
-    "managed IT & support",
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2026-12-31",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "managed IT & support"
-  },
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
    "url": "https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view",
@@ -221,6 +203,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-24",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
+   "url": "https://sam.gov/workspace/contract/opp/27210ad6cf9e4c56925de37ba9ba5ca5/view",
+   "buyer": "COMMERCE, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Dec 29",
+   "summary": "The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and\u2026",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-29",
    "country": "US",
    "kind": "government",
    "category": "telecom & networking"
@@ -431,6 +430,23 @@
    "category": "data & AI"
   },
   {
+   "title": "Advancing AI-Enabled Models for Care and Community Transformation",
+   "url": "https://www.caresource.com/about-us/caresource-foundation/advancing-care-transformation-rfp/",
+   "buyer": "CareSource Foundation",
+   "region": "",
+   "due": "Jan 06",
+   "summary": "AI-enabled solutions to improve care delivery and community engagement for Medicaid populations.",
+   "tags": [
+    "data & AI"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-06",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "data & AI"
+  },
+  {
    "title": "Digital Twin Workplace Inventory and Asset Management Solution",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963",
    "buyer": "Canada Revenue Agency (CRA)",
@@ -480,40 +496,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "36C25527Q0070 - Omnicell IVX & Cerner Interface (EHRM)",
-   "url": "https://sam.gov/workspace/contract/opp/062bfcb80ac04cab8dd5620a435b0c90/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "MO",
-   "due": "Dec 21",
-   "summary": "This is the Combined Synopsis/Solicitation notice for the services to implement the Omnicell IVX & Cerner Interface (EHRM). See the documents attached for all details. IMPORTANT\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-21",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929)",
-   "url": "https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 21",
-   "summary": "Request for Information Appeals Innovation and Integration Services (AI2S) VA-27-00017929 Introduction This Request for Information (RFI) is for planning purposes only and shall\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-21",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "CFPB Certificate Automation RFI",
@@ -579,6 +561,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-28",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Total Channel Updates",
+   "url": "https://sam.gov/workspace/contract/opp/ed1183ea98274fa58b95923fd7058c9f/view",
+   "buyer": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY",
+   "region": "DC",
+   "due": "Dec 30",
+   "summary": "This is a request for quote for the brand name Total Channel software updates. Only quotes furnishing the brand name items identified in the solicitation are acceptable. All\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-30",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -665,6 +664,23 @@
    "scope": "Canada",
    "due_iso": "2027-01-11",
    "country": "CA",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Forensic Toxicology Laboratory Information Management System",
+   "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
+   "buyer": "TRANSPORTATION, DEPARTMENT OF",
+   "region": "OK",
+   "due": "Jan 14",
+   "summary": "The Federal Aviation Administration (FAA) is issuing a Request for Information (RFI) for a \u0093Forensic Toxicology Laboratory Information Management System (LIMS).\u0094 Please see\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-14",
+   "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
