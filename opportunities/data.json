@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "count": 53,
+ "updated": "2026-12-16",
+ "count": 58,
  "items": [
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -259,6 +259,23 @@
    "category": "telecom & networking"
   },
   {
+   "title": "University Lunar Tracking and Communication Services",
+   "url": "https://sam.gov/workspace/contract/opp/035add69701444c2816fa36f652b5e20/view",
+   "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+   "region": "",
+   "due": "Jan 08",
+   "summary": "The purpose of Amendment 002 is as follows: To provide answers to questions submitted. To revise the RFQ Solicitation Section \"Supplies or Services and Prices/Cost \" to reflect a\u2026",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
    "title": "Voice Communication Switch System - Air Traffic Control",
    "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031879?anId=ANONYMOUS",
    "buyer": "Department of Public Works and Government Services (PSPC)",
@@ -344,6 +361,23 @@
    "category": "CRM & business systems"
   },
   {
+   "title": "Request for Proposals: Salesforce Support for the National Young Farmers Coalition (2027)",
+   "url": "https://youngfarmers.org/2026/12/salesforce-rfp/",
+   "buyer": "National Young Farmers Coalition",
+   "region": "",
+   "due": "no date listed",
+   "summary": "Maintain, troubleshoot and extend Salesforce instance with Nonprofit Success Pack support.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "CRM & business systems"
+  },
+  {
    "title": "Redesign and rebuild of a nonprofit foundation's website, merging two existing sites",
    "url": "https://rfp.task4it.pt/oportunidade/web-rfp-in-the-united-states-nonprofit/",
    "buyer": "Nonprofit foundation",
@@ -393,6 +427,40 @@
    "due_iso": "2027-01-18",
    "country": "US",
    "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
+   "title": "Friends of the Saint Paul Public Library Website Redesign RFP",
+   "url": "https://lootleads.ai/blog/website-rfp-examples",
+   "buyer": "Friends of the Saint Paul Public Library",
+   "region": "Saint Paul, MN",
+   "due": "Jan 18",
+   "summary": "Redesign website with improved user experience and functionality for library foundation.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-18",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
+   "title": "Web-Based Payment Portal Services",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208033",
+   "buyer": "Finance",
+   "region": "New York, NY",
+   "due": "Jan 18",
+   "summary": "Web-based payment portal services enabling New York City to receive real property tax payments.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "US state & local",
+   "due_iso": "2027-01-18",
+   "country": "US",
+   "kind": "government",
    "category": "web & digital"
   },
   {
@@ -498,52 +566,18 @@
    "category": "data & AI"
   },
   {
-   "title": "CFPB Certificate Automation RFI",
-   "url": "https://sam.gov/workspace/contract/opp/502a7a49505141ca916a84c5623ecccd/view",
-   "buyer": "CONSUMER FINANCIAL PROTECTION BUREAU",
-   "region": "DC",
-   "due": "Dec 22",
-   "summary": "The Consumer Financial Protection Bureau (CFPB) is conducting market research on commercial solutions for enterprise certificate automation and certificate lifecycle management\u2026",
+   "title": "NexoDose/Dose Monitoring",
+   "url": "https://sam.gov/workspace/contract/opp/a9b975dc3ba84f8095840aa246ffe80a/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "MO",
+   "due": "Dec 28",
+   "summary": "NexoDose/Dose Monitoring Licensing and Maintenance and support.",
    "tags": [
     "software & apps"
    ],
    "value": "",
    "scope": "US federal",
-   "due_iso": "2026-12-22",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Digital Registry Solution (DRS) for ISED and Corporations Canada",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS4856241079-Doc6008937202",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Canada",
-   "due": "Dec 22",
-   "summary": "Digital registry solution with content management and data security software.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-22",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "NATIONAL LEVEL VEHICLE DATA AND STATISTICS TO SUPPORT NHTSA DATABASE AND ANALYSIS",
-   "url": "https://sam.gov/workspace/contract/opp/3cbdb133ba8f4ff9936783833b0af04f/view",
-   "buyer": "TRANSPORTATION, DEPARTMENT OF",
-   "region": "DC",
-   "due": "Dec 22",
-   "summary": "The National Highway Traffic Safety Administration (NHTSA) is issuing this Sources Sought Notice to identify potential qualified businesses, including small businesses and all\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-22",
+   "due_iso": "2026-12-28",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -578,6 +612,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-30",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "7E20--Workstations PCs and Microsoft Office LTSC Standard 2024 License",
+   "url": "https://sam.gov/workspace/contract/opp/2cae12c029b74a929796d3fa1830122d/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "CA",
+   "due": "Dec 31",
+   "summary": "Pre-solicitation for Commercial Products and Commercial Services at or under the SAT IAW FAR 12.201-1 (c)(1)(2) Notice Type: Request for Information (RFI)/ Sources Sought Point of\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-31",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -630,6 +681,23 @@
    "scope": "US federal",
    "due_iso": "2027-01-07",
    "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "DTB - Submission Gateway Replacement",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-157-36400167",
+   "buyer": "Department of Health (HC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 08",
+   "summary": "Replace Health Canada's DTB submission gateway system.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-08",
+   "country": "CA",
    "kind": "government",
    "category": "software & apps"
   },
@@ -818,6 +886,23 @@
    "scope": "US federal",
    "due_iso": "2027-01-11",
    "country": "US",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "Provision of Research and Advisory Services to Support Transport Canada (TC) Digital Modernization Agenda",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-763-30784992",
+   "buyer": "Department of Transport (TC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 11",
+   "summary": "Research and advisory services supporting Transport Canada digital modernization agenda.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-11",
+   "country": "CA",
    "kind": "government",
    "category": "IT consulting & strategy"
   },
