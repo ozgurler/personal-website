@@ -175,14 +175,14 @@ const KNOWLEDGE = "At a glance\n" +
   "L'Institut Supérieur d'Électronique de Paris\n" +
   "Erasmus exchange, electronics engineering\n" +
   "Latest from the field\n" +
+  "Outbound December 2026\n" +
+  "Why Blasting Emails Stopped Working, and What I Do Instead\n" +
+  "Deliverability, signals and a useful finding before the pitch, and what I think outreach will look like in 2027.\n" +
+  "Read post\n" +
   "AI Explained September 2026\n" +
   "The AI Words People Use Without Explaining Them\n" +
   "Open source vs. open weight, parameters, machine learning, neural networks, inference. Plain definitions so you can evaluate vendors without a translator.\n" +
   "Read post\n" +
-  "Cybersecurity webinar July 2026\n" +
-  "Identity Under Attack: Phishing & Dark Web Monitoring Explained\n" +
-  "Attackers do not break in, they log in. The credential threat explained, with the full webinar recording as well.\n" +
-  "Watch and read\n" +
   "Go-to-Market August 2026\n" +
   "From Go-to-Market to Go-to-Market Engineering\n" +
   "The lever used to be headcount and now it is system design. The new stack, the new skill mix and what I believe you should not automate.\n" +

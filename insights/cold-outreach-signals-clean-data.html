@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Blasting Emails Stopped Working, and What I Do Instead | Emre Ozgurler</title>
+<meta name="description" content="Why mass cold email stopped working, and what I do instead: fix deliverability, look for signals, diagnose before pitching, and prepare for outreach in 2027.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.emreozgurler.com/insights/cold-outreach-signals-clean-data.html">
+<meta property="og:title" content="Why Blasting Emails Stopped Working, and What I Do Instead">
+<meta property="og:description" content="Mass email was a numbers game and it is getting harder. Deliverability, signals, a useful finding before the pitch, and outreach in 2027.">
+<meta property="og:image" content="https://www.emreozgurler.com/og-image.png">
+<link rel="canonical" href="https://www.emreozgurler.com/insights/cold-outreach-signals-clean-data.html">
+<link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=3" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Why Blasting Emails Stopped Working, and What I Do Instead","author":{"@type":"Person","name":"Emre Ozgurler"},"datePublished":"2026-12-16"}
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6620711eeb8e4f23ac8d801ad4790456"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+  :root{
+    --ink:#000000; --paper:#FFFFFF; --copper:#FFD60A; --copper-deep:#000000;
+    --slate:#5C5F5A; --line:#C8CAC4; --trace-dark:#3A3A38;
+    --display:'Barlow Condensed',sans-serif; --body:'Barlow',sans-serif; --mono:'Barlow',sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px}
+  ::selection{background:var(--copper);color:#fff}
+  a:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:0}
+
+  nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+      padding:1.1rem clamp(1.25rem,5vw,4rem);background:rgba(0,0,0,.92);backdrop-filter:blur(12px);
+      border-bottom:1px solid #FFD60A}
+  nav .logo{font-family:var(--mono);font-size:.85rem;color:#FFFFFF;text-decoration:none;font-weight:500}
+  nav .logo b{color:var(--copper)}
+  nav a.back{font-family:var(--mono);font-size:.88rem;
+             color:#E4E4E0;text-decoration:none;font-weight:500}
+  nav a.back:hover{color:var(--copper)}
+
+  header{background:var(--ink);color:#FFFFFF;padding:clamp(3rem,8vh,5rem) clamp(1.25rem,5vw,4rem)}
+  .wrap{max-width:760px;margin:0 auto}
+  .meta{display:flex;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.88rem;
+        color:#B4B6B0;margin-bottom:.9rem;font-weight:500}
+  .meta .cat{color:var(--copper)}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:18px}
+  header .dek{color:#E4E4E0;max-width:44em;font-size:1.08rem}
+
+  article{padding:clamp(2.5rem,7vh,4rem) clamp(1.25rem,5vw,4rem)}
+  article p{margin-bottom:1.15rem;color:#1E1E1C;max-width:44em}
+  article h2{font-family:var(--display);font-weight:700;font-size:1.35rem;margin:2.2rem 0 .8rem;color:var(--ink)}
+  article h3{font-family:var(--display);font-weight:700;font-size:1.02rem;margin:1.5rem 0 .4rem;color:var(--ink)}
+  article ul{margin:0 0 1.15rem 1.3rem;color:#1E1E1C}
+  article ul li{margin-bottom:.5rem}
+  article strong{color:var(--ink)}
+  .lead{font-size:1.1rem}
+
+  /* then / now comparison */
+  .shift{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+         border:1px solid var(--line);border-radius:0;overflow:hidden;margin:1.6rem 0 1.8rem}
+  .shift div{background:#fff;padding:1.2rem 1.3rem}
+  .shift .lbl{font-family:var(--mono);font-size:.88rem;
+              color:var(--slate);margin-bottom:.5rem;font-weight:500}
+  .shift .now .lbl{color:var(--copper-deep)}
+  .shift p{font-size:.93rem;margin:0}
+  @media(max-width:640px){.shift{grid-template-columns:1fr}}
+
+  /* stack layers */
+  .layer{background:#fff;border:1px solid var(--line);border-left:4px solid var(--copper);
+         border-radius:0;padding:1.1rem 1.3rem;margin-bottom:.8rem}
+  .layer b{font-family:var(--display);font-size:1rem}
+  .layer p{font-size:.93rem;margin:.2rem 0 0;color:#1E1E1C}
+  .layer .eg{font-family:var(--mono);font-size:.88rem;color:var(--slate);margin-top:.4rem;display:block;font-weight:500}
+
+  .callout{background:var(--ink);color:rgba(255,255,255,.92);border-radius:0;
+           padding:1.5rem 1.7rem;margin:2rem 0;font-size:1rem}
+  .callout strong{color:var(--copper)}
+  .callout p{color:rgba(255,255,255,.92);max-width:none;margin:0}
+
+  .cta{background:var(--ink);border-radius:0;padding:1.6rem 1.8rem;margin-top:2.4rem;color:#FFFFFF}
+  .cta p{color:#E4E4E0;margin-bottom:1rem;max-width:none}
+  .cta a{display:inline-block;font-family:var(--mono);font-size:.88rem;
+         text-decoration:none;background:var(--copper-deep);color:#fff;padding:.85rem 1.5rem;border-radius:0;font-weight:500}
+  .cta a:hover{background:#333333}
+
+  .related{margin-top:2rem;font-size:.93rem;color:var(--slate)}
+  .related a{color:var(--copper-deep);font-weight:500}
+
+  footer{background:var(--ink);border-top:1px solid var(--trace-dark);padding:1.4rem;text-align:center;
+         font-family:var(--mono);font-size:.88rem;color:#B4B6B0;font-weight:500}
+  /* thresholds table */
+  .nums{width:100%;border-collapse:collapse;margin:1.4rem 0 1.8rem;font-size:.95rem;max-width:44em}
+  .nums caption{text-align:left;font-family:var(--display);font-weight:700;font-size:1.02rem;padding-bottom:.5rem}
+  .nums th,.nums td{text-align:left;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+  .nums th{font-weight:600;font-size:.88rem;color:var(--slate)}
+  .nums td:nth-child(2){font-weight:600;white-space:nowrap}
+  @media(max-width:560px){.nums td:nth-child(2){white-space:normal}.nums th:nth-child(3),.nums td:nth-child(3){display:none}}
+  .mail{background:#fff;border:1px solid var(--line);border-left:4px solid var(--copper);padding:1.1rem 1.3rem;margin:1.2rem 0 1.6rem;max-width:44em}
+  .mail p{margin-bottom:.7rem;font-size:.97rem}
+  .mail p:last-child{margin-bottom:0}
+  .mail .subj{font-weight:600}
+  article ol{margin:0 0 1.15rem 1.4rem;color:#1E1E1C;max-width:44em}
+  article ol li{margin-bottom:.5rem}
+  .sources{margin-top:1.6rem;font-size:.88rem;color:var(--slate);max-width:44em}
+  .sources a{color:inherit}
+</style>
+<link rel="preload" href="/fonts/BarlowCondensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+
+<div class="eo-nav" role="navigation" aria-label="Site"><div class="bar"><a class="logo" href="../index.html"><b>EO</b><span>Emre Ozgurler</span></a><a class="back" href="index.html">All insights</a></div></div>
+
+<header>
+  <div class="wrap">
+    <div class="meta"><span class="cat">Outbound</span><span>December 2026</span><span>By Emre Ozgurler</span><span>7 min read</span></div>
+    <h1>Why Blasting Emails Stopped Working, and What I Do Instead</h1>
+    <p class="dek">Mass email used to be a numbers game, where you built a list, sent enough emails and hoped some people would respond. I believe that approach is getting harder every year, and here is what I do instead.</p>
+  </div>
+</header>
+
+<article>
+  <div class="wrap">
+
+    <p class="lead">At an AI event recently, someone offered to add me to their newsletter and reassured me that they didn't send many emails. I smiled, but I already get too many. It reminded me of a friend who missed an email about a holiday lunch, which was not spam at all and simply got lost in his inbox among everything else.</p>
+
+    <p>That is the environment we are dealing with, as getting an email delivered is one thing and getting someone to care enough to read it is another. So I have been focusing on a different approach than sending more emails.</p>
+
+    <h2>1. Deliverability is the starting point</h2>
+
+    <p>Before talking about prospecting there is a basic problem to solve, which is making sure that your emails reach the inbox. Google has tightened its requirements for bulk senders, and its guidance is to keep spam complaint rates below 0.1% and to avoid 0.3% or higher. Bounce rates, domain authentication and sender reputation matter as well, and Apollo for example recommends keeping total bounces below 2%, with hard bounces ideally below 1%.</p>
+
+    <p>I believe data is where most of these problems start, even though people usually blame the message. Contact data goes stale quickly as people change jobs and companies change domains, and vendors' estimates put the decay at around 2% of a list every month. I think this is also why many teams still pay for providers such as ZoomInfo, which says it has more than 300 human researchers verifying its data next to the machine learning.</p>
+
+    <p>I learned the importance of this firsthand at FLYONIT. We had a campaign where the spam blocks started increasing unexpectedly, and some of the leads which my own scoring had rated highly were contributing to the problem. I went back to the data and adjusted the scripts and the scoring to exclude those leads, and we rebuilt the sending infrastructure across four authenticated domains with mailbox rotation and sending-volume limits.</p>
+
+    <p>The results were much healthier, as read rates went above 80% and reply rates tripled. I would not treat read rates as a perfect measure of engagement, as privacy features can inflate them, but the improvement in replies was meaningful. For comparison, Instantly's 2026 benchmark report puts the average cold email reply rate at 3.43%.</p>
+
+    <p>You cannot build an outbound campaign on unhealthy data and infrastructure, but even when everything is technically right there is still the question of why someone should read your email in the first place.</p>
+
+    <h2>2. Stop building lists and start looking for signals</h2>
+
+    <p>This is where my approach to prospecting started to change. I used to begin with a list of companies and ask who I could email, and now I ask what I can find out about a company that would give me a legitimate reason to contact them. I use Python scripts to go through publicly available information and identify potential business signals, such as the following:</p>
+
+    <ul>
+      <li>An outdated website technology stack could indicate an opportunity for a website refresh.</li>
+      <li>A domain without DMARC enforcement could be a reason to discuss email security.</li>
+      <li>Customer reviews mentioning unanswered phone calls could indicate an opportunity to explore an AI receptionist.</li>
+    </ul>
+
+    <p>These are clues worth investigating and they are not automatic buying signals. The unanswered calls are a good example of how common such gaps are. CallRail says that on average 28% of calls to businesses go unanswered, and Quo looked at more than 18 million missed calls between July and September 2026 and found that only around 2.8 million of them ended in a voicemail, so most of those callers simply hung up. It does not mean that every business with a missed call needs an AI receptionist, but it shows how public information such as reviews can point to something worth discussing.</p>
+
+    <p>You can build scripts to find these signals yourself or use tools which already collect and organize this information. I believe the tool matters much less than having a reason to start the conversation.</p>
+
+    <h2>3. Diagnose before you pitch</h2>
+
+    <p>Finding a signal is only the first step, as you still need to understand what it means before contacting someone. Imagine receiving two emails, where the first one introduces a company, lists its services, mentions its experience and asks whether you are available for a meeting, and the second one points out something specific about your business that you might not have noticed. I believe most people would read the second one.</p>
+
+    <p>For example, if my script finds public reviews where customers mention calls that nobody answered, I might write the following:</p>
+
+    <div class="mail">
+      <p class="subj">Subject: Missed calls at [Company]</p>
+      <p>Hi [Name],</p>
+      <p>Four of your Google reviews from the last three months mention calls that nobody answered.</p>
+      <p>An AI receptionist can pick up every call, answer the common questions and book the appointment, including after hours.</p>
+      <p>I prepared a one-page summary of those reviews and what the setup would look like for [Company], and it is free, so let me know if I should send it.</p>
+      <p>Best,<br>Emre</p>
+    </div>
+
+    <p>It has three sentences, which are the finding, the solution and something free and tangible that I have already prepared for them. There is no long introduction about my company in it, no list of services and no meeting request, as I am starting with an observation which may matter to the recipient. The finding needs to be accurate of course, and public information should not be used to exaggerate a problem or to create urgency that is not there. The goal is to start a relevant conversation, and I would not send the email if its only purpose was to manufacture a reason to sell something.</p>
+
+    <h2>4. Make the prospecting experience more useful</h2>
+
+    <p>I believe the next step for outreach goes beyond sending a better email. Prospects increasingly want to understand what a company can do before they commit to a conversation, and this is where personalized assessments, interactive demos, prototypes and AI-powered experiences can make a difference. So instead of asking someone to book a meeting only to learn about your services, you could let them:</p>
+
+    <ul>
+      <li>Complete an assessment to identify potential problems.</li>
+      <li>Explore a personalized demo based on their business.</li>
+      <li>Interact with an AI version of your team and ask technical or commercial questions.</li>
+      <li>Review the findings and decide whether a conversation with a real person makes sense.</li>
+    </ul>
+
+    <p>I have been experimenting with this on my own website, where visitors can talk to <a href="../index.html#twin">an AI version of me</a> and use tools such as the <a href="../ai-readiness.html">AI Readiness Check</a> and the <a href="../website-check.html">Website &amp; AI Visibility Check</a>, so that people understand what I can offer before I ask for their time.</p>
+
+    <p>This also connects to what I think cold outreach will look like in 2027. The inbox itself has started to decide what gets seen, as Google announced an AI Inbox for Gmail in January which picks your VIPs based on the people you email frequently, your contacts and the relationships it can infer from your messages, and a stranger is not a VIP in anyone's inbox. I expect us to move toward a more agentic buying experience, where AI handles much of the initial research, qualification and evaluation before a salesperson gets involved. Yes, some of that AI will be on the buyer's side, so I believe the opportunity is to make it easier for prospects to discover, evaluate and understand a solution, which is different from automating one more sales pitch.</p>
+
+    <h2>5. What I would change in an outbound campaign</h2>
+
+    <p>If I were setting up an outbound campaign today, I would approach it in this order:</p>
+
+    <ol>
+      <li><strong>Verify the data.</strong> Don't assume your contact database is accurate or current.</li>
+      <li><strong>Fix the infrastructure.</strong> Authenticate domains, monitor bounce rates and protect sender reputation.</li>
+      <li><strong>Identify business signals.</strong> Look for specific indicators which could reveal a need or an opportunity.</li>
+      <li><strong>Research before contacting.</strong> Understand the finding instead of relying on an automated assumption.</li>
+      <li><strong>Send fewer, more relevant messages.</strong> Give people a reason to read and respond.</li>
+      <li><strong>Measure meaningful engagement.</strong> Pay attention to replies and conversations as well as email opens.</li>
+    </ol>
+
+    <p>I would rather send ten emails with a real reason behind them than a hundred that just add to the noise.</p>
+
+    <h2>6. Where this approach falls short</h2>
+
+    <p>I am not suggesting that signal-based prospecting is a perfect solution. Research takes time, scripts need maintenance, websites change and data sources are not always reliable. Lower-volume campaigns require a different mindset as well, as you cannot expect the same number of initial contacts as a mass campaign.</p>
+
+    <p>There is another consideration, which is that information being publicly available does not mean every observation should be turned into an email, so context and judgment matter. And of course even a relevant, well-written email will not guarantee a response, as cold outreach is still difficult.</p>
+
+    <h2>Where I stand</h2>
+
+    <p>I do not think cold email is dead. I think the old numbers game is becoming less effective and more expensive, and even though deliverability and clean data still matter, neither of them replaces having a legitimate reason to contact someone. My approach is to understand a business, identify a potential problem and bring something useful to its attention before asking for a meeting.</p>
+
+    <p>How are you approaching cold outreach today? Are you still relying on volume, or have you started moving toward signal-based prospecting?</p>
+
+    <div class="cta">
+      <p>Do you need help with your IT, or with putting AI to work in your business? I offer managed IT services and AI implementation for small and mid-sized businesses, and I start with a look at where your team's hours go.</p>
+      <a href="../index.html#contact">Start a conversation</a>
+    </div>
+
+    <p class="related">Related: <a href="go-to-market-engineering.html">From Go-to-Market to Go-to-Market Engineering</a>, which covers why this work became an engineering job. There is also <a href="apollo-claude-bd-automation.html">Pipeline on Autopilot: BD Automation with Apollo.io × Claude</a> for the hands-on workflow.</p>
+
+    <p class="sources">Sources and further reading (December 2026): <a href="https://support.google.com/a/answer/81126" target="_blank" rel="noopener">Google's email sender guidelines</a>, <a href="https://instantly.ai/cold-email-benchmark-report-2026" target="_blank" rel="noopener">Instantly's Cold Email Benchmark Report 2026</a>, <a href="https://www.apollo.io/insights/whats-a-reasonable-benchmark-for-email-bounce-rates-when-using-a-paid-data-provider" target="_blank" rel="noopener">Apollo's bounce rate guidance</a>, <a href="https://www.callrail.com/blog/missed-calls-costing-your-business" target="_blank" rel="noopener">CallRail's missed call data</a>, <a href="https://www.quo.com/blog/why-callers-dont-leave-voicemail/" target="_blank" rel="noopener">Quo's voicemail analysis</a>, <a href="https://www.zoominfo.com/data" target="_blank" rel="noopener">ZoomInfo's description of its research team</a> and <a href="https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/" target="_blank" rel="noopener">Google's Gmail AI Inbox announcement</a>. Industry benchmarks are directional and may use different datasets and measurement methods. A review which mentions an unanswered call is worth looking into and it is not proof that the business has a problem.</p>
+
+  </div>
+</article>
+
+<div class="eo-foot" role="contentinfo"><div class="bar"><span>Emre Ozgurler, Portland, OR</span><span>© 2026</span></div></div>
+
+</body>
+</html>

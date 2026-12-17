@@ -30,6 +30,7 @@ Location: Portland, OR, United States
 
 ## Insights
 
+- [Why Blasting Emails Stopped Working, and What I Do Instead](https://www.emreozgurler.com/insights/cold-outreach-signals-clean-data.html): deliverability, signal-based prospecting, a three-sentence finding email and what outreach may look like in 2027
 - [From Go-to-Market to Go-to-Market Engineering](https://www.emreozgurler.com/insights/go-to-market-engineering.html)
 - [The AI Words People Use Without Explaining Them](https://www.emreozgurler.com/insights/ai-terms-explained.html)
 - [5 AI Automations Any SMB Can Deploy This Quarter](https://www.emreozgurler.com/insights/5-ai-automations-smb.html)
