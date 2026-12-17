@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 57,
+ "updated": "2026-12-17",
+ "count": 59,
  "items": [
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -70,23 +70,6 @@
    "country": "CA",
    "kind": "government",
    "category": "cybersecurity"
-  },
-  {
-   "title": "Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136",
-   "buyer": "Department of Foreign Affairs, Trade and Development (GAC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Dec 24",
-   "summary": "Professional services for Microsoft 365 collaboration and information management solution planning, design, implementation.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2026-12-24",
-   "country": "CA",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "DA10--Bi-Directional Image/Report Exchange",
@@ -172,23 +155,6 @@
    "country": "US",
    "kind": "government",
    "category": "cloud & infrastructure"
-  },
-  {
-   "title": "B--IDIQ Satellite Data Collection and Location Processing",
-   "url": "https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view",
-   "buyer": "INTERIOR, DEPARTMENT OF THE",
-   "region": "",
-   "due": "Dec 24",
-   "summary": "The U.S. Geological Survey (USGS), Reston Science Acquisition Branch, intends to award an indefinite delivery contract to The Woods Hole Group, Inc. (Woods Hole), located in\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-24",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
   },
   {
    "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
@@ -293,6 +259,23 @@
    "category": "CRM & business systems"
   },
   {
+   "title": "U.S. Senate Retail Accounting System",
+   "url": "https://sam.gov/workspace/contract/opp/e0cc5531c1254e6d8bdc409f0c368682/view",
+   "buyer": "SENATE, THE",
+   "region": "DC",
+   "due": "Jan 07",
+   "summary": "The U.S. Senate is seeking information on commercially available retail accounting systems, preferably on-premises, to replace the existing system supporting the Senate Stationery\u2026",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-07",
+   "country": "US",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
    "title": "A.3 ERP Programmer Analyst - Level 3",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-49-34895492",
    "buyer": "Department of Industry (ISED)",
@@ -327,7 +310,24 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "RFP: Salesforce Architect",
+   "title": "RFP 26-06 Salesforce Professional Services",
+   "url": "https://bakerripley.org/app/uploads/2026/04/26-06-Salesforce-Professional-Services-RFP-Main-doc.pdf",
+   "buyer": "BakerRipley",
+   "region": "",
+   "due": "no date listed",
+   "summary": "Salesforce professional services including Nonprofit Cloud and NPSP implementation.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "Request for Proposals: Salesforce Architect",
    "url": "https://apprenticareers.org/request-for-proposals-salesforce-architect/",
    "buyer": "Apprenti",
    "region": "",
@@ -344,12 +344,29 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "Salesforce Support for the National Young Farmers Coalition",
+   "title": "Request for Proposals: Salesforce Support for the National Young Farmers Coalition",
    "url": "https://youngfarmers.org/2026/12/salesforce-rfp/",
    "buyer": "National Young Farmers Coalition",
    "region": "",
    "due": "no date listed",
    "summary": "Maintain, troubleshoot and extend Salesforce instance with Nonprofit Success Pack support.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "Request for Proposals: Salesforce Migration and Implementation",
+   "url": "https://urgentactionfund.org/wp-content/uploads/2025/10/2025-Partnerships-Salesforce-Consultant-RFP_FINAL.pdf",
+   "buyer": "Urgent Action Fund for Feminist Activism",
+   "region": "",
+   "due": "no date listed",
+   "summary": "Migrate fundraising database from CiviCRM to Salesforce Nonprofit Success Pack with implementation and data migration.",
    "tags": [
     "CRM & business systems"
    ],
@@ -527,6 +544,23 @@
    "value": "",
    "scope": "Canada",
    "due_iso": "2027-01-11",
+   "country": "CA",
+   "kind": "government",
+   "category": "data & AI"
+  },
+  {
+   "title": "RFP - AI Services",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6032064477-Doc6032361124",
+   "buyer": "Department of Public Works and Government Services (PSPC)",
+   "region": "*National Capital Region (NCR)",
+   "due": "Jan 24",
+   "summary": "Design, develop, and implement AI, machine learning, and advanced analytics software solutions.",
+   "tags": [
+    "data & AI"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-24",
    "country": "CA",
    "kind": "government",
    "category": "data & AI"

@@ -32,13 +32,6 @@
 <category>cybersecurity</category>
 </item>
 <item>
-<title>Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-129-49066136</guid>
-<description>Canada, Department of Foreign Affairs, Trade and Development (GAC). Due Dec 24. Professional services for Microsoft 365 collaboration and information management solution planning, design, implementation.</description>
-<category>cloud &amp; infrastructure</category>
-</item>
-<item>
 <title>DA10--Bi-Directional Image/Report Exchange</title>
 <link>https://sam.gov/workspace/contract/opp/c96777664e174de3a392a3a16de5bef4/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/c96777664e174de3a392a3a16de5bef4/view</guid>
@@ -72,13 +65,6 @@
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view</guid>
 <description>US federal, COMMERCE, DEPARTMENT OF. Due Jan 08. Please see the attachments for description of this Requiest for Information (RFI).</description>
 <category>cloud &amp; infrastructure</category>
-</item>
-<item>
-<title>B--IDIQ Satellite Data Collection and Location Processing</title>
-<link>https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/561a893832be4f709791a374f74b21a8/view</guid>
-<description>US federal, INTERIOR, DEPARTMENT OF THE. Due Dec 24. The U.S. Geological Survey (USGS), Reston Science Acquisition Branch, intends to award an indefinite delivery contract to The Woods Hole Group, Inc. (Woods Hole), located in…</description>
-<category>telecom &amp; networking</category>
 </item>
 <item>
 <title>RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers Warning Information Network (EMWIN) Services</title>
@@ -123,6 +109,13 @@
 <category>CRM &amp; business systems</category>
 </item>
 <item>
+<title>U.S. Senate Retail Accounting System</title>
+<link>https://sam.gov/workspace/contract/opp/e0cc5531c1254e6d8bdc409f0c368682/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/e0cc5531c1254e6d8bdc409f0c368682/view</guid>
+<description>US federal, SENATE, THE. Due Jan 07. The U.S. Senate is seeking information on commercially available retail accounting systems, preferably on-premises, to replace the existing system supporting the Senate Stationery…</description>
+<category>CRM &amp; business systems</category>
+</item>
+<item>
 <title>A.3 ERP Programmer Analyst - Level 3</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-49-34895492</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-49-34895492</guid>
@@ -137,17 +130,31 @@
 <category>CRM &amp; business systems</category>
 </item>
 <item>
-<title>RFP: Salesforce Architect</title>
+<title>RFP 26-06 Salesforce Professional Services</title>
+<link>https://bakerripley.org/app/uploads/2026/04/26-06-Salesforce-Professional-Services-RFP-Main-doc.pdf</link>
+<guid isPermaLink="false">https://bakerripley.org/app/uploads/2026/04/26-06-Salesforce-Professional-Services-RFP-Main-doc.pdf</guid>
+<description>Nonprofit &amp; foundation, BakerRipley. Due no date listed. Salesforce professional services including Nonprofit Cloud and NPSP implementation.</description>
+<category>CRM &amp; business systems</category>
+</item>
+<item>
+<title>Request for Proposals: Salesforce Architect</title>
 <link>https://apprenticareers.org/request-for-proposals-salesforce-architect/</link>
 <guid isPermaLink="false">https://apprenticareers.org/request-for-proposals-salesforce-architect/</guid>
 <description>Nonprofit &amp; foundation, Apprenti. Due no date listed. Salesforce architect to redesign nonprofit platform with automation and integrations.</description>
 <category>CRM &amp; business systems</category>
 </item>
 <item>
-<title>Salesforce Support for the National Young Farmers Coalition</title>
+<title>Request for Proposals: Salesforce Support for the National Young Farmers Coalition</title>
 <link>https://youngfarmers.org/2026/12/salesforce-rfp/</link>
 <guid isPermaLink="false">https://youngfarmers.org/2026/12/salesforce-rfp/</guid>
 <description>Nonprofit &amp; foundation, National Young Farmers Coalition. Due no date listed. Maintain, troubleshoot and extend Salesforce instance with Nonprofit Success Pack support.</description>
+<category>CRM &amp; business systems</category>
+</item>
+<item>
+<title>Request for Proposals: Salesforce Migration and Implementation</title>
+<link>https://urgentactionfund.org/wp-content/uploads/2025/10/2025-Partnerships-Salesforce-Consultant-RFP_FINAL.pdf</link>
+<guid isPermaLink="false">https://urgentactionfund.org/wp-content/uploads/2025/10/2025-Partnerships-Salesforce-Consultant-RFP_FINAL.pdf</guid>
+<description>Nonprofit &amp; foundation, Urgent Action Fund for Feminist Activism. Due no date listed. Migrate fundraising database from CiviCRM to Salesforce Nonprofit Success Pack with implementation and data migration.</description>
 <category>CRM &amp; business systems</category>
 </item>
 <item>
@@ -218,6 +225,13 @@
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377</guid>
 <description>Canada, Department of Industry (ISED). Due Jan 11. Programmer/analyst for business intelligence, data analytics and reporting solutions.</description>
+<category>data &amp; AI</category>
+</item>
+<item>
+<title>RFP - AI Services</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6032064477-Doc6032361124</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6032064477-Doc6032361124</guid>
+<description>Canada, Department of Public Works and Government Services (PSPC). Due Jan 24. Design, develop, and implement AI, machine learning, and advanced analytics software solutions.</description>
 <category>data &amp; AI</category>
 </item>
 <item>
@@ -337,20 +351,6 @@
 <link>https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</link>
 <guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261124046</guid>
 <description>US state &amp; local, School Construction Authority. Due Jan 05. Internal audit co-sourcing and risk advisory services for School Construction Authority.</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>Application/Software Architect – Level 3</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985</guid>
-<description>Canada, Department of Industry (ISED). Due Jan 08. Application architect to guide cloud adoption and modernization of government digital services.</description>
-<category>IT consulting &amp; strategy</category>
-</item>
-<item>
-<title>PeopleSoft Operations and Maintenance</title>
-<link>https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view</guid>
-<description>US federal, UNITED STATES HOLOCAUST MEMORIAL MUSEUM. Due Jan 08. This is a combined synopsis/solicitation for commercial services prepared in accordance with part 12. This announcement constitutes the only solicitation. Offers are being…</description>
 <category>IT consulting &amp; strategy</category>
 </item>
 </channel></rss>
