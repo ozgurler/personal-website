@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "count": 71,
+ "updated": "2026-12-20",
+ "count": 73,
  "items": [
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -15,6 +15,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-31",
+   "country": "US",
+   "kind": "government",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
+   "url": "https://sam.gov/workspace/contract/opp/dbec74ae29ad4ce8a0d46acb34678e2f/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Jan 08",
+   "summary": "Managed print device services as a service for enterprise operations.",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-08",
    "country": "US",
    "kind": "government",
    "category": "managed IT & support"
@@ -37,6 +54,24 @@
    "category": "managed IT & support"
   },
   {
+   "title": "REQUEST FOR PROPOSAL-IT Support 2026",
+   "url": "https://nysacho.org/news/rfp-for-it-support-services/",
+   "buyer": "NYSACHO",
+   "region": "New York",
+   "due": "no date listed",
+   "summary": "Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.",
+   "tags": [
+    "managed IT & support",
+    "cybersecurity"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "managed IT & support"
+  },
+  {
    "title": "DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI (VA-27-00011677)",
    "url": "https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -51,6 +86,23 @@
    "due_iso": null,
    "country": "US",
    "kind": "government",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "RFP-IT-2027-002 Managed IT Services",
+   "url": "https://static.libnet.info/frontend-images/pdfs/pgcmls/Procurement/RFP-IT-2027-002_MSP.pdf",
+   "buyer": "Prince George's County Memorial Library System",
+   "region": "Prince George's County, Maryland",
+   "due": "no date listed",
+   "summary": "Managed IT services including network monitoring, help desk, computer maintenance, and patch management.",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
    "category": "managed IT & support"
   },
   {
@@ -87,6 +139,40 @@
    "country": "CA",
    "kind": "government",
    "category": "cybersecurity"
+  },
+  {
+   "title": "D--Intent to Award Notice: Internet2",
+   "url": "https://sam.gov/workspace/contract/opp/e52d2a0333bd456f973608a563bf063d/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
+   "region": "",
+   "due": "Dec 28",
+   "summary": "Annual network connection service via Internet2 for satellite data ingest and distribution.",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-28",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
+   "url": "https://sam.gov/workspace/contract/opp/9d1f3f600db1477d89dc07151a9db7ec/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 30",
+   "summary": "Hillrom Voalte nurse call system integration, installation, and staging services.",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-30",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
   },
   {
    "title": "DA10--Bi-Directional Image/Report Exchange",
@@ -208,23 +294,6 @@
    "category": "cloud & infrastructure"
   },
   {
-   "title": "D--Intent to Award Notice: Internet2",
-   "url": "https://sam.gov/workspace/contract/opp/e52d2a0333bd456f973608a563bf063d/view",
-   "buyer": "INTERIOR, DEPARTMENT OF THE",
-   "region": "",
-   "due": "Dec 28",
-   "summary": "The U.S. Geological Survey (USGS), Center for Earth Resources Observation and Science (EROS), intends to award a non-competitive purchase order to Internet2, located in\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-28",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
    "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
    "url": "https://sam.gov/workspace/contract/opp/27210ad6cf9e4c56925de37ba9ba5ca5/view",
    "buyer": "COMMERCE, DEPARTMENT OF",
@@ -322,6 +391,23 @@
    "value": "",
    "scope": "US state & local",
    "due_iso": "2026-12-28",
+   "country": "US",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "RPA IT Planning Solution",
+   "url": "https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view",
+   "buyer": "ADMINISTRATIVE OFFICE OF THE US COURTS",
+   "region": "DC",
+   "due": "Dec 30",
+   "summary": "IT solutions for real property asset, facilities, and portfolio management across judiciary space.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-30",
    "country": "US",
    "kind": "government",
    "category": "CRM & business systems"
@@ -719,23 +805,6 @@
    "category": "software & apps"
   },
   {
-   "title": "N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
-   "url": "https://sam.gov/workspace/contract/opp/9d1f3f600db1477d89dc07151a9db7ec/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 30",
-   "summary": "Brand Name or Equal (BNE) Hillrom Voalte Nurse Call System capable of integrating with existing Hillrom hospital beds without the use of middleware to capture all the required bed\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-30",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "Total Channel Updates",
    "url": "https://sam.gov/workspace/contract/opp/ed1183ea98274fa58b95923fd7058c9f/view",
    "buyer": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY",
@@ -838,6 +907,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Pharmacy Patient Workflow Tracking System",
+   "url": "https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "NM",
+   "due": "Jan 06",
+   "summary": "Pharmacy patient workflow tracking system software solution.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-06",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Etech System Software for Laundry CTX",
    "url": "https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -868,23 +954,6 @@
    "scope": "Canada",
    "due_iso": "2027-01-07",
    "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
-   "url": "https://sam.gov/workspace/contract/opp/dbec74ae29ad4ce8a0d46acb34678e2f/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Jan 08",
-   "summary": "See attached documents.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
    "kind": "government",
    "category": "software & apps"
   },
@@ -1008,23 +1077,6 @@
    "category": "software & apps"
   },
   {
-   "title": "RPA IT Planning Solution",
-   "url": "https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view",
-   "buyer": "ADMINISTRATIVE OFFICE OF THE US COURTS",
-   "region": "DC",
-   "due": "Dec 30",
-   "summary": "MOD 0002 POSTED: THE DEADLINE FOR SUBMISSOIN HAS BEEN EXTENDED TO 12/30/2026. No other changes have been made. The Administrative Offices of the U.S. Courts (AOUSC) seeks to\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-30",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
    "title": "Operations Services in Connection with Internal Audit Co-Source and Risk Advisory",
    "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124046",
    "buyer": "School Construction Authority",
@@ -1037,23 +1089,6 @@
    "value": "",
    "scope": "US state & local",
    "due_iso": "2027-01-05",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
-   "title": "Pharmacy Patient Workflow Tracking System",
-   "url": "https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NM",
-   "due": "Jan 06",
-   "summary": "Refer to 75H71027Q00004 for solicitation details. Amendment No. 1 posted on 11/25/2026. Amendment No. 2 posted on 12/9/2026. Amendment No. 3 posted on 12/17/2026.",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-06",
    "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"
