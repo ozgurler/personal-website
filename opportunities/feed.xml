@@ -60,13 +60,6 @@
 <category>cybersecurity</category>
 </item>
 <item>
-<title>D--Intent to Award Notice: Internet2</title>
-<link>https://sam.gov/workspace/contract/opp/e52d2a0333bd456f973608a563bf063d/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/e52d2a0333bd456f973608a563bf063d/view</guid>
-<description>US federal, INTERIOR, DEPARTMENT OF THE. Due Dec 28. Annual network connection service via Internet2 for satellite data ingest and distribution.</description>
-<category>cloud &amp; infrastructure</category>
-</item>
-<item>
 <title>N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)</title>
 <link>https://sam.gov/workspace/contract/opp/9d1f3f600db1477d89dc07151a9db7ec/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/9d1f3f600db1477d89dc07151a9db7ec/view</guid>
@@ -158,13 +151,6 @@
 <category>telecom &amp; networking</category>
 </item>
 <item>
-<title>Facility Maintenance Information System</title>
-<link>https://a856-cityrecord.nyc.gov/RequestDetail/20261118002</link>
-<guid isPermaLink="false">https://a856-cityrecord.nyc.gov/RequestDetail/20261118002</guid>
-<description>US state &amp; local, NYC Health + Hospitals. Due Dec 28. Facilities Management and Asset Information System for healthcare campuses.</description>
-<category>CRM &amp; business systems</category>
-</item>
-<item>
 <title>RPA IT Planning Solution</title>
 <link>https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view</guid>
@@ -249,7 +235,7 @@
 <category>web &amp; digital</category>
 </item>
 <item>
-<title>Friends of the Saint Paul Public Library Website Redesign RFP</title>
+<title>Request for Proposals: Website Redesign</title>
 <link>https://lootleads.ai/blog/website-rfp-examples</link>
 <guid isPermaLink="false">https://lootleads.ai/blog/website-rfp-examples</guid>
 <description>Nonprofit &amp; foundation, Friends of the Saint Paul Public Library. Due Jan 18. Redesign website with improved user experience and functionality for library foundation.</description>
@@ -275,13 +261,6 @@
 <guid isPermaLink="false">https://rhf-frh.ca/media-releases/rfp-website-consolidation/</guid>
 <description>Nonprofit &amp; foundation, Rideau Hall Foundation. Due no date listed. WordPress website consolidation and redesign with Salesforce integration for nonprofit programs.</description>
 <category>web &amp; digital</category>
-</item>
-<item>
-<title>AI Agent Development and Implementation</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-522-44378806</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-522-44378806</guid>
-<description>Canada, Office of the Auditor General (OAG). Due Dec 28. AI agent development and implementation with practical business use cases.</description>
-<category>data &amp; AI</category>
 </item>
 <item>
 <title>Advancing AI-Enabled Models for Care and Community Transformation</title>
@@ -319,20 +298,6 @@
 <category>data &amp; AI</category>
 </item>
 <item>
-<title>NexoDose/Dose Monitoring</title>
-<link>https://sam.gov/workspace/contract/opp/a9b975dc3ba84f8095840aa246ffe80a/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/a9b975dc3ba84f8095840aa246ffe80a/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Dec 28. NexoDose/Dose Monitoring Licensing and Maintenance and support.</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>Fire Eye Trellix Subscription Maintenance</title>
-<link>https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/f360df7b74e14eb8a76675b76f54a234/view</guid>
-<description>US federal, FEDERAL DEPOSIT INSURANCE CORPORATION. Due Dec 28. The?proposal?due?date?under?this?RFP/Q?is?December?28,?2026,?by?12:00?p.m.,?local?time?of?the?FDIC?office?issuing?this?solicitation.?Proposals?received?after?that?date?and?time?may…</description>
-<category>software &amp; apps</category>
-</item>
-<item>
 <title>Total Channel Updates</title>
 <link>https://sam.gov/workspace/contract/opp/ed1183ea98274fa58b95923fd7058c9f/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/ed1183ea98274fa58b95923fd7058c9f/view</guid>
@@ -351,6 +316,41 @@
 <link>https://sam.gov/workspace/contract/opp/a5e29c7651ee4a0a81941620813ad658/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/a5e29c7651ee4a0a81941620813ad658/view</guid>
 <description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 04. Sources Sought Notice Sources Sought Notice Page 3 of 3 Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 3 DESCRIPTION Department of Veterans Affairs (VA)…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>DA10--Privileged Access Management Tool (NEXT GEN PAM) - RFI via sam.gov (VA-27-00019703)</title>
+<link>https://sam.gov/workspace/contract/opp/1f1fc3abcf194fe88aa33846afd69f80/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/1f1fc3abcf194fe88aa33846afd69f80/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 04. VA NextGen Privileged Access Management (PAM) Solution TAC Number: VA-27-00019703 Page 14 of 33 N/A Please look at attachments.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>FY27 ORACLE PRIMAVERA P6 SOFTWARE-ORACLE CORP PRODUCTS</title>
+<link>https://sam.gov/workspace/contract/opp/980567a6b2164917b02059d429f5980e/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/980567a6b2164917b02059d429f5980e/view</guid>
+<description>US federal, TRANSPORTATION, DEPARTMENT OF. Due Jan 04. THE FEDERAL HIGHWAY ADMINISTRATION, EASTERN FEDERAL LANDS HIGHWAY DIVISION INTENDS TO PROCURE PRIMAVERA P6, ORACLE CORPORATION PRODUCTS. THE ORACLE SOFTWARE IS CURRENTLY IN USE BY…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)</title>
+<link>https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 06. The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0003 is as follows: To extend the Offer Due Date to January 6, 2027 at 10:00am ET. A subsequent amendment will be…</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>Pharmacy Patient Workflow Tracking System</title>
+<link>https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Jan 06. Pharmacy patient workflow tracking system software solution.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>Etech System Software for Laundry CTX</title>
+<link>https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view</guid>
+<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 07. Etech System Software for laundry CTX equipment.</description>
 <category>software &amp; apps</category>
 </item>
 </channel></rss>
