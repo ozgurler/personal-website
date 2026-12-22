@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "count": 68,
+ "updated": "2026-12-22",
+ "count": 71,
  "items": [
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -50,6 +50,23 @@
    "scope": "Canada",
    "due_iso": "2027-01-08",
    "country": "CA",
+   "kind": "government",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "RFI Forest Inventory and Analysis (FIA) Integrated Information Management and Technical Support Services",
+   "url": "https://sam.gov/workspace/contract/opp/caf179d7491b42ce9e3c42e7d39b9d7b/view",
+   "buyer": "AGRICULTURE, DEPARTMENT OF",
+   "region": "CO",
+   "due": "Jan 22",
+   "summary": "THIS IS A REQUEST FOR INFORMATION (RFI) ONLY. The United States Department of Agriculture is issuing this notice as a means of conducting market research for the Forest Inventory\u2026",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-22",
+   "country": "US",
    "kind": "government",
    "category": "managed IT & support"
   },
@@ -277,23 +294,6 @@
    "category": "cloud & infrastructure"
   },
   {
-   "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
-   "url": "https://sam.gov/workspace/contract/opp/27210ad6cf9e4c56925de37ba9ba5ca5/view",
-   "buyer": "COMMERCE, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Dec 29",
-   "summary": "The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-29",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
    "title": "Request for Information for Telecom Voice Services",
    "url": "https://sam.gov/workspace/contract/opp/a1a1af93a55e4e26a1dcf600dc66f982/view",
    "buyer": "SOCIAL SECURITY ADMINISTRATION",
@@ -340,6 +340,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "Request for Information for Telecom Voice Services",
+   "url": "https://sam.gov/workspace/contract/opp/eba82edd859d4ddba466960553ba2b76/view",
+   "buyer": "SOCIAL SECURITY ADMINISTRATION",
+   "region": "",
+   "due": "Jan 15",
+   "summary": "Request for Information (RFI) for Telecom Voice Services. Amd 0001: Amendment to answer questions, update attachments and extend the response due date.",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-15",
    "country": "US",
    "kind": "government",
    "category": "telecom & networking"
@@ -822,6 +839,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Program/Project Title Part D Transaction Facilitator Bridge",
+   "url": "https://sam.gov/workspace/contract/opp/3a7799536d6c49198af0bf437ba9d0a8/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Jan 06",
+   "summary": "The purpose of this pre-solicitation notice is to communicate the Government\u0092s intent to sole source a bridge contract to NDC Health. An approved Justification and Approval for\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-06",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Pharmacy Patient Workflow Tracking System",
    "url": "https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view",
    "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
@@ -1125,6 +1159,23 @@
    "scope": "Canada",
    "due_iso": "2027-01-13",
    "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "PeopleSoft Operations and Maintenance",
+   "url": "https://sam.gov/workspace/contract/opp/0228784a879e48b58daa5887c40ecfe7/view",
+   "buyer": "UNITED STATES HOLOCAUST MEMORIAL MUSEUM",
+   "region": "DC",
+   "due": "Jan 22",
+   "summary": "This is a combined synopsis/solicitation for commercial services prepared in accordance with part 12. This announcement constitutes the only solicitation. Offers are being\u2026",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-22",
+   "country": "US",
    "kind": "government",
    "category": "IT consulting & strategy"
   },
