@@ -43,4 +43,5 @@ Location: Portland, OR, United States
 
 ## Contact
 
-- Contact form: https://www.emreozgurler.com/#contact
+- Contact page with enquiry form: https://www.emreozgurler.com/contact.html
+- For agents: an OpenAPI description of the enquiry form and the two free checks is at https://www.emreozgurler.com/openapi.json

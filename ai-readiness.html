@@ -16,8 +16,6 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6620711eeb8e4f23ac8d801ad4790456"}'></script><!-- End Cloudflare Web Analytics -->
-<!-- Optional: Cloudflare Turnstile. Set data-sitekey below and TURNSTILE_SECRET_KEY on Vercel to enable. -->
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <style>
   :root{
     --ink:#000000; --ink-soft:#1E1E1C; --paper:#FFFFFF; --card:#FFFFFF;
@@ -207,9 +205,6 @@
 
       <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-      <!-- Turnstile widget: replace YOUR_TURNSTILE_SITE_KEY to enable, or delete this div to run without it -->
-      <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY" data-size="flexible"></div>
-
       <div class="actions">
         <button class="btn" type="submit" id="go">Write my brief</button>
         <span class="note">About ten seconds, or thirty with a website check. A copy comes to me.</span>
@@ -247,9 +242,6 @@
   const status = document.getElementById('status');
   const result = document.getElementById('result');
   const briefEl = document.getElementById('brief');
-  const tsDiv = document.querySelector('.cf-turnstile');
-  // Hide the Turnstile container if the site key was never set
-  if (tsDiv && tsDiv.dataset.sitekey === 'YOUR_TURNSTILE_SITE_KEY') tsDiv.remove();
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -262,8 +254,7 @@
       hours: fd.getAll('hours'), tools: fd.get('tools'), data: fd.get('data'),
       ai_use: fd.get('ai_use'), goal: fd.get('goal'),
       name: fd.get('name'), email: fd.get('email'),
-      business: fd.get('business'), city: fd.get('city'), website: fd.get('website'), website_hp: fd.get('website_hp'),
-      turnstile_token: fd.get('cf-turnstile-response') || ''
+      business: fd.get('business'), city: fd.get('city'), website: fd.get('website'), website_hp: fd.get('website_hp')
     };
 
     btn.disabled = true; btn.textContent = (fd.get('website') || '').trim() ? 'Checking your site…' : 'Writing…';
@@ -295,7 +286,6 @@
       status.className = 'status err';
     } finally {
       btn.disabled = false; btn.textContent = 'Write my brief';
-      if (window.turnstile && tsDiv && document.body.contains(tsDiv)) window.turnstile.reset();
     }
   });
 </script>

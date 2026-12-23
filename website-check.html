@@ -16,7 +16,6 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6620711eeb8e4f23ac8d801ad4790456"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <style>
   :root{
     --ink:#000000; --ink-soft:#1E1E1C; --paper:#FFFFFF; --card:#FFFFFF;
@@ -131,7 +130,6 @@
         </div>
       </div>
       <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY" data-size="flexible"></div>
       <div class="actions">
         <button class="btn" type="submit" id="go">Run the check</button>
         <span class="note">About 30 to 60 seconds. Nothing is sold or shared.</span>
@@ -180,7 +178,6 @@
 
 <script>
   const form=document.getElementById('f'), btn=document.getElementById('go'), status=document.getElementById('status'), prog=document.getElementById('progress'), result=document.getElementById('result');
-  const ts=document.querySelector('.cf-turnstile'); if(ts && ts.dataset.sitekey==='YOUR_TURNSTILE_SITE_KEY') ts.remove();
   const esc=t=>String(t??'').replace(/</g,'&lt;');
   const cls=n=>n==null?'':n>=80?'good':n>=50?'warn':'bad';
   const setScore=(id,n,sub)=>{const el=document.getElementById(id); el.className='n '+cls(n); el.innerHTML=(n==null?'–':n)+'<small>/100</small>'; if(sub){document.getElementById(id+'-sub').textContent=sub;}};
@@ -191,7 +188,7 @@
     e.preventDefault(); status.className='status'; status.textContent='';
     if(!form.checkValidity()){form.reportValidity();return;}
     const fd=new FormData(form);
-    const payload={website:fd.get('website'),business:fd.get('business'),city:fd.get('city'),name:fd.get('name'),email:fd.get('email'),website_hp:fd.get('website_hp'),turnstile_token:fd.get('cf-turnstile-response')||''};
+    const payload={website:fd.get('website'),business:fd.get('business'),city:fd.get('city'),name:fd.get('name'),email:fd.get('email'),website_hp:fd.get('website_hp')};
     btn.disabled=true; btn.textContent='Checking…'; let i=0; prog.style.display='block'; prog.textContent=steps[0]; tick=setInterval(()=>{i=Math.min(i+1,steps.length-1); prog.textContent=steps[i];},9000);
     try{
       const r=await fetch('/api/sitecheck',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
@@ -227,7 +224,7 @@
       document.getElementById('report').innerHTML=d.report.split(/\n\s*\n/).map(x=>'<p>'+esc(x).replace(/\n/g,' ')+'</p>').join('');
       result.style.display='block'; result.scrollIntoView({behavior:'smooth',block:'start'});
     }catch(err){ status.textContent=err.message+' If this keeps happening, use the contact form on the main page.'; status.className='status err'; }
-    finally{ clearInterval(tick); prog.style.display='none'; btn.disabled=false; btn.textContent='Run the check'; if(window.turnstile&&ts&&document.body.contains(ts)) window.turnstile.reset(); }
+    finally{ clearInterval(tick); prog.style.display='none'; btn.disabled=false; btn.textContent='Run the check'; }
   });
 </script>
 </body>

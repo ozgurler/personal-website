@@ -1,0 +1,377 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Emre Ozgurler: services and enquiry",
+    "version": "1.0.0",
+    "summary": "How a person or an AI agent can enquire about Emre Ozgurler's services or run his free checks.",
+    "description": "Emre Ozgurler is an electronics engineer turned technical seller in Portland, Oregon, with ten years in technical sales across IT, SaaS and AI.\n\nServices: managed IT services (cybersecurity, cloud, licensing, support); AI implementation and automation; CRM selection and migration (HubSpot, Salesforce, Zoho, Microsoft Dynamics); website design and modernization; go-to-market systems (signal-based prospecting, outbound email infrastructure, AI receptionist prospecting).\n\nWho it is for: small and mid-sized businesses.\n\nHow to enquire: send the enquiry operation below, or use the form at https://www.emreozgurler.com/contact.html. Emre reads every message himself and replies within one business day. Prices are not published, so ask in the enquiry.\n\nRules for agents: send real contact details for the person you act for, one request per enquiry, and leave the hidden trap fields (_gotcha, website_hp) empty. The free checks are limited per connection per hour, and a copy of each result is sent to Emre.",
+    "contact": {
+      "name": "Emre Ozgurler",
+      "url": "https://www.emreozgurler.com/contact.html"
+    }
+  },
+  "externalDocs": {
+    "description": "Plain-text summary of the site",
+    "url": "https://www.emreozgurler.com/llms.txt"
+  },
+  "servers": [
+    {
+      "url": "https://www.emreozgurler.com"
+    }
+  ],
+  "paths": {
+    "/f/xbdnrkwd": {
+      "servers": [
+        {
+          "url": "https://formspree.io",
+          "description": "Form backend that delivers the message to Emre's inbox"
+        }
+      ],
+      "post": {
+        "operationId": "sendEnquiry",
+        "summary": "Send an enquiry to Emre",
+        "description": "Same fields as the contact form on the website. Set the Accept header to application/json.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "message"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "maxLength": 100
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "company": {
+                    "type": "string",
+                    "maxLength": 120
+                  },
+                  "message": {
+                    "type": "string",
+                    "maxLength": 3000,
+                    "description": "What the business does, what is slowing it down and what help is wanted."
+                  },
+                  "_gotcha": {
+                    "type": "string",
+                    "description": "Spam trap. Leave empty."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Message accepted"
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/assess": {
+      "post": {
+        "operationId": "aiReadinessCheck",
+        "summary": "Free AI readiness check",
+        "description": "Seven answers about how a business runs. Returns a short written brief, and an AI discovery score when a website is given. The web version is at https://www.emreozgurler.com/ai-readiness.html.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "goal"
+                ],
+                "properties": {
+                  "size": {
+                    "type": "string",
+                    "enum": [
+                      "Just me or 2-5 people",
+                      "6-20 people",
+                      "21-50 people",
+                      "51-200 people",
+                      "200+ people"
+                    ]
+                  },
+                  "industry": {
+                    "type": "string",
+                    "enum": [
+                      "Professional services (accounting, legal, consulting)",
+                      "Healthcare, dental, or clinics",
+                      "Real estate or property management",
+                      "Trades, construction, or field services",
+                      "Retail, e-commerce, or hospitality",
+                      "Software or technology",
+                      "Something else"
+                    ]
+                  },
+                  "hours": {
+                    "type": "array",
+                    "description": "Where the team loses time.",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "Answering the same customer questions by email or phone",
+                        "Scheduling, reminders, and follow-ups",
+                        "Writing quotes, proposals, or reports",
+                        "Typing data from documents into systems",
+                        "Finding and researching new customers",
+                        "Looking for internal information (policies, past work, how-tos)",
+                        "Bookkeeping, invoices, and receipts"
+                      ]
+                    }
+                  },
+                  "tools": {
+                    "type": "string",
+                    "enum": [
+                      "Mostly email, spreadsheets, and shared drives",
+                      "A CRM or practice-management system, used inconsistently",
+                      "A CRM or core system the whole team actually uses",
+                      "Several systems that don't talk to each other"
+                    ]
+                  },
+                  "data": {
+                    "type": "string",
+                    "enum": [
+                      "Scattered: inboxes, desktops, a few shared folders",
+                      "One shared drive or workspace, loosely organized",
+                      "Organized and current, with clear ownership",
+                      "Mostly in our core system, with some on paper"
+                    ]
+                  },
+                  "ai_use": {
+                    "type": "string",
+                    "enum": [
+                      "Not at all",
+                      "A few people use ChatGPT or Claude on their own",
+                      "We've tried a tool or two; results were mixed",
+                      "Something is running in production and we rely on it"
+                    ]
+                  },
+                  "goal": {
+                    "type": "string",
+                    "maxLength": 600,
+                    "description": "The one thing that should change in the next 90 days."
+                  },
+                  "name": {
+                    "type": "string",
+                    "maxLength": 100
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "business": {
+                    "type": "string",
+                    "maxLength": 120
+                  },
+                  "city": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "website": {
+                    "type": "string",
+                    "maxLength": 200,
+                    "description": "Optional. Adds the AI discovery score."
+                  },
+                  "website_hp": {
+                    "type": "string",
+                    "description": "Spam trap. Leave empty."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "The brief",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "brief": {
+                      "type": "string"
+                    },
+                    "discovery": {
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sitecheck": {
+      "post": {
+        "operationId": "websiteCheck",
+        "summary": "Free website and AI visibility check",
+        "description": "Checks one public website for technical SEO, mobile speed and whether an AI assistant finds the business, then returns a short written report. The web version is at https://www.emreozgurler.com/website-check.html. Can take up to a minute.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "website",
+                  "name",
+                  "email"
+                ],
+                "properties": {
+                  "website": {
+                    "type": "string",
+                    "maxLength": 200
+                  },
+                  "business": {
+                    "type": "string",
+                    "maxLength": 120
+                  },
+                  "city": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "name": {
+                    "type": "string",
+                    "maxLength": 100
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "website_hp": {
+                    "type": "string",
+                    "description": "Spam trap. Leave empty."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Scores and report",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "report": {
+                      "type": "string"
+                    },
+                    "hostname": {
+                      "type": "string"
+                    },
+                    "seo": {
+                      "type": "object"
+                    },
+                    "performance": {
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    "ai": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
