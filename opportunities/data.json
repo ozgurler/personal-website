@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22",
- "count": 71,
+ "updated": "2026-12-23",
+ "count": 74,
  "items": [
   {
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -50,6 +50,23 @@
    "scope": "Canada",
    "due_iso": "2027-01-08",
    "country": "CA",
+   "kind": "government",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "H--Five (5) year award for IRC Controlled Cleaning",
+   "url": "https://sam.gov/workspace/contract/opp/852ddac76c504fbcbafa50bc0d0a8898/view",
+   "buyer": "COMMERCE, DEPARTMENT OF",
+   "region": "",
+   "due": "Jan 11",
+   "summary": "Amend IRC Control Cleaning Solicitation, RFQ No. 1305M426Q00073, to incorporate the updated Questions and Answers list from site visit, revised Performance Work Statement and add\u2026",
+   "tags": [
+    "managed IT & support"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-11",
+   "country": "US",
    "kind": "government",
    "category": "managed IT & support"
   },
@@ -158,23 +175,6 @@
    "category": "cybersecurity"
   },
   {
-   "title": "N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
-   "url": "https://sam.gov/workspace/contract/opp/9d1f3f600db1477d89dc07151a9db7ec/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 30",
-   "summary": "Hillrom Voalte nurse call system integration, installation, and staging services.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-30",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
    "title": "DA10--Bi-Directional Image/Report Exchange",
    "url": "https://sam.gov/workspace/contract/opp/c96777664e174de3a392a3a16de5bef4/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -272,6 +272,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "ISBEE/IEE Set Aside FPSU Medicare Claims Management",
+   "url": "https://sam.gov/workspace/contract/opp/575c90674bfd4373aacb3d9b24c285ab/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "MT",
+   "due": "Jan 12",
+   "summary": "1. DESCRIPTIONThis is a combined synopsis/solicitation for commercial products or commercial services prepared in accordance with FAR part 12. This announcement constitutes the\u2026",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-12",
    "country": "US",
    "kind": "government",
    "category": "cloud & infrastructure"
@@ -379,23 +396,6 @@
    "category": "telecom & networking"
   },
   {
-   "title": "RPA IT Planning Solution",
-   "url": "https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view",
-   "buyer": "ADMINISTRATIVE OFFICE OF THE US COURTS",
-   "region": "DC",
-   "due": "Dec 30",
-   "summary": "IT solutions for real property asset, facilities, and portfolio management across judiciary space.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-30",
-   "country": "US",
-   "kind": "government",
-   "category": "CRM & business systems"
-  },
-  {
    "title": "U.S. Senate Retail Accounting System",
    "url": "https://sam.gov/workspace/contract/opp/e0cc5531c1254e6d8bdc409f0c368682/view",
    "buyer": "SENATE, THE",
@@ -459,6 +459,23 @@
    "value": "",
    "scope": "Canada",
    "due_iso": "2027-01-11",
+   "country": "CA",
+   "kind": "government",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "2026-0070 - RP - Microsoft Dynamics 365 Business Central",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-248-80940319",
+   "buyer": "Workers Safety and Compensation Commission (WSCC)",
+   "region": "*Northwest Territories *Nunavut Territory",
+   "due": "Jan 31",
+   "summary": "Implement Microsoft Dynamics 365 Business Central with integration, migration, training services.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-31",
    "country": "CA",
    "kind": "government",
    "category": "CRM & business systems"
@@ -584,29 +601,12 @@
    "category": "web & digital"
   },
   {
-   "title": "Request for Proposals: Website Redesign",
+   "title": "Website Redesign RFP",
    "url": "https://lootleads.ai/blog/website-rfp-examples",
    "buyer": "Friends of the Saint Paul Public Library",
    "region": "Saint Paul, Minnesota",
    "due": "Jan 18",
    "summary": "Redesign website with improved user experience and functionality for library foundation.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2027-01-18",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
-   "title": "Website Redesign RFP",
-   "url": "https://www.lootleads.ai/blog/website-rfp-examples",
-   "buyer": "Friends of the Saint Paul Public Library",
-   "region": "Saint Paul, Minnesota",
-   "due": "Jan 18",
-   "summary": "Library foundation needs website redesign.",
    "tags": [
     "web & digital"
    ],
@@ -749,6 +749,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2026-12-30",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "DA10--Jan 10 Prudentia Medcodr (VA-27-00008697)",
+   "url": "https://sam.gov/workspace/contract/opp/ef080f3111f84c7a988d4dc53d33e4f2/view",
+   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "region": "",
+   "due": "Dec 31",
+   "summary": "Adding J&A",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2026-12-31",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -958,6 +975,23 @@
    "category": "software & apps"
   },
   {
+   "title": "Attachmate Reflections Software Maintenance",
+   "url": "https://sam.gov/workspace/contract/opp/b388845543ed43c9adb564126c15f310/view",
+   "buyer": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "region": "VA",
+   "due": "Jan 12",
+   "summary": "Offerors?must?demonstrate?technical?acceptability?by?providing?a?response?that?addresses?the?following?minimum?technical?requirements:?\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-12",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Forensic Toxicology Laboratory Information Management System",
    "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
    "buyer": "TRANSPORTATION, DEPARTMENT OF",
@@ -970,6 +1004,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-14",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "USAC RFQ: Enterprise Geocoder Solution",
+   "url": "https://sam.gov/workspace/contract/opp/f5422f5f5a3b47f29966b13dd11fded9/view",
+   "buyer": "FEDERAL COMMUNICATIONS COMMISSION",
+   "region": "DC",
+   "due": "Jan 22",
+   "summary": "At the request of the Federal Communications Commission (FCC) Office of Managing Director (OMD), and to ensure wide exposure of the Universal Service Administrative Company's\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-22",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
