@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-23",
- "count": 74,
+ "updated": "2026-12-24",
+ "count": 71,
  "items": [
-  {
-   "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
-   "url": "https://sam.gov/workspace/contract/opp/d552e20c9c1743c08df2136ba3f9a7b9/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 31",
-   "summary": "Request for Information # 36C10B27Q0168 Department of Veterans Affairs Title: National Cemetery Administration Device-as-a-Service See attachments Request for Information\u2026",
-   "tags": [
-    "managed IT & support"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-31",
-   "country": "US",
-   "kind": "government",
-   "category": "managed IT & support"
-  },
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
    "url": "https://sam.gov/workspace/contract/opp/dbec74ae29ad4ce8a0d46acb34678e2f/view",
@@ -173,40 +156,6 @@
    "country": "CA",
    "kind": "government",
    "category": "cybersecurity"
-  },
-  {
-   "title": "DA10--Bi-Directional Image/Report Exchange",
-   "url": "https://sam.gov/workspace/contract/opp/c96777664e174de3a392a3a16de5bef4/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 31",
-   "summary": "Bi-directional medical image and report exchange system for VA.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-31",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
-   "title": "18690 MORU PROVIDE LENEL SECURITY SRVC",
-   "url": "https://sam.gov/workspace/contract/opp/192c105687b44582a21d211c56a3cdac/view",
-   "buyer": "INTERIOR, DEPARTMENT OF THE",
-   "region": "",
-   "due": "Dec 31",
-   "summary": "18690 MORU PROVIDE LENEL SECURITY SRVC",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-31",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "Enterprise Architect (System Migration Specialist) \u2013 Level 3",
@@ -737,52 +686,18 @@
    "category": "data & AI"
   },
   {
-   "title": "Total Channel Updates",
-   "url": "https://sam.gov/workspace/contract/opp/ed1183ea98274fa58b95923fd7058c9f/view",
-   "buyer": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY",
-   "region": "DC",
-   "due": "Dec 30",
-   "summary": "This is a request for quote for the brand name Total Channel software updates. Only quotes furnishing the brand name items identified in the solicitation are acceptable. All\u2026",
+   "title": "Page Vault Subscription",
+   "url": "https://sam.gov/workspace/contract/opp/b3783cda66e7409ba7c76dd599832c54/view",
+   "buyer": "COMMODITY FUTURES TRADING COMMISSION",
+   "region": "FL",
+   "due": "Jan 04",
+   "summary": "Renew Page Vault software subscription for web collection and legal research.",
    "tags": [
     "software & apps"
    ],
    "value": "",
    "scope": "US federal",
-   "due_iso": "2026-12-30",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA10--Jan 10 Prudentia Medcodr (VA-27-00008697)",
-   "url": "https://sam.gov/workspace/contract/opp/ef080f3111f84c7a988d4dc53d33e4f2/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Dec 31",
-   "summary": "Adding J&A",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-31",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "7E20--Workstations PCs and Microsoft Office LTSC Standard 2024 License",
-   "url": "https://sam.gov/workspace/contract/opp/2cae12c029b74a929796d3fa1830122d/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "CA",
-   "due": "Dec 31",
-   "summary": "Pre-solicitation for Commercial Products and Commercial Services at or under the SAT IAW FAR 12.201-1 (c)(1)(2) Notice Type: Request for Information (RFI)/ Sources Sought Point of\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2026-12-31",
+   "due_iso": "2027-01-04",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -992,6 +907,23 @@
    "category": "software & apps"
   },
   {
+   "title": "D--RFI for the Modernization and Replacement of EDMS",
+   "url": "https://sam.gov/workspace/contract/opp/721c029f91ac4cd69a119b2f613db536/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
+   "region": "",
+   "due": "Jan 13",
+   "summary": "This is a Request for Information (RFI) for the Department of the Interior (DOI), Office of the Chief Information Officer (OCIO) Modernization and Replacement of Electronic\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-13",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
    "title": "Forensic Toxicology Laboratory Information Management System",
    "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
    "buyer": "TRANSPORTATION, DEPARTMENT OF",
@@ -1021,6 +953,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-22",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "Solutions for In-Person Payments",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261217024",
+   "buyer": "Finance",
+   "region": "New York, NY",
+   "due": "Jan 25",
+   "summary": "Provide in-person payment solutions integrating with City's backend system.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US state & local",
+   "due_iso": "2027-01-25",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
