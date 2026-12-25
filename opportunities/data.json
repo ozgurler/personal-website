@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "count": 71,
+ "updated": "2026-12-25",
+ "count": 72,
  "items": [
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
@@ -68,24 +68,6 @@
    "due_iso": "2027-01-22",
    "country": "US",
    "kind": "government",
-   "category": "managed IT & support"
-  },
-  {
-   "title": "REQUEST FOR PROPOSAL-IT Support 2026",
-   "url": "https://nysacho.org/news/rfp-for-it-support-services/",
-   "buyer": "NYSACHO",
-   "region": "New York",
-   "due": "no date listed",
-   "summary": "Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.",
-   "tags": [
-    "managed IT & support",
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
-   "kind": "nonprofit",
    "category": "managed IT & support"
   },
   {
@@ -238,6 +220,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-12",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
+   "title": "D--RFI for the Modernization and Replacement of EDMS",
+   "url": "https://sam.gov/workspace/contract/opp/721c029f91ac4cd69a119b2f613db536/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
+   "region": "",
+   "due": "Jan 13",
+   "summary": "Replace electronic document management system for Marine Minerals Administration.",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-13",
    "country": "US",
    "kind": "government",
    "category": "cloud & infrastructure"
@@ -907,23 +906,6 @@
    "category": "software & apps"
   },
   {
-   "title": "D--RFI for the Modernization and Replacement of EDMS",
-   "url": "https://sam.gov/workspace/contract/opp/721c029f91ac4cd69a119b2f613db536/view",
-   "buyer": "INTERIOR, DEPARTMENT OF THE",
-   "region": "",
-   "due": "Jan 13",
-   "summary": "This is a Request for Information (RFI) for the Department of the Interior (DOI), Office of the Chief Information Officer (OCIO) Modernization and Replacement of Electronic\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-13",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "Forensic Toxicology Laboratory Information Management System",
    "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
    "buyer": "TRANSPORTATION, DEPARTMENT OF",
@@ -969,6 +951,23 @@
    ],
    "value": "",
    "scope": "US state & local",
+   "due_iso": "2027-01-25",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "HRD ALLTAX software",
+   "url": "https://sam.gov/workspace/contract/opp/03fe5362075e4a9dbdc2a2b90f547028/view",
+   "buyer": "INTERIOR, DEPARTMENT OF THE",
+   "region": "",
+   "due": "Jan 25",
+   "summary": "HRD ALLTAX software.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
    "due_iso": "2027-01-25",
    "country": "US",
    "kind": "government",
@@ -1158,6 +1157,23 @@
    "value": "",
    "scope": "Canada",
    "due_iso": "2027-01-13",
+   "country": "CA",
+   "kind": "government",
+   "category": "IT consulting & strategy"
+  },
+  {
+   "title": "TBIPS 26-58182 - Professional Services for NRC-CIOB/OFRM",
+   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-43-20893476",
+   "buyer": "National Research Council of Canada (NRC)",
+   "region": "*Canada",
+   "due": "Jan 18",
+   "summary": "IT consulting for facility digital infrastructure, IoT, and research technology initiatives.",
+   "tags": [
+    "IT consulting & strategy"
+   ],
+   "value": "",
+   "scope": "Canada",
+   "due_iso": "2027-01-18",
    "country": "CA",
    "kind": "government",
    "category": "IT consulting & strategy"
