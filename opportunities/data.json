@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "count": 72,
+ "updated": "2026-12-26",
+ "count": 75,
  "items": [
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
@@ -480,6 +480,23 @@
    "category": "CRM & business systems"
   },
   {
+   "title": "Website Redesign, Development, Hosting, and Support",
+   "url": "https://lundvt.org/wordpress/wp-content/uploads/2026/11/Lund-Website-Redesign-RFP.pdf",
+   "buyer": "Lund",
+   "region": "Burlington, Vermont",
+   "due": "Jan 04",
+   "summary": "Website redesign, rebuild, hosting, and support with improved findability and staff management.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-04",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
    "title": "Redesign and rebuild of a nonprofit foundation's website, merging two existing sites",
    "url": "https://rfp.task4it.pt/oportunidade/web-rfp-in-the-united-states-nonprofit/",
    "buyer": "Nonprofit foundation",
@@ -512,6 +529,23 @@
    "due_iso": "2027-01-08",
    "country": "CA",
    "kind": "government",
+   "category": "web & digital"
+  },
+  {
+   "title": "Request for Proposal: Website Redesign",
+   "url": "https://deeprfp.com/opportunities/us-website-design-rfps/",
+   "buyer": "Shawnee Health Service and Development Corporation",
+   "region": "Carterville, Illinois",
+   "due": "Jan 11",
+   "summary": "WordPress website redesign with WCAG 2.2 AA accessibility standards and testing.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-11",
+   "country": "US",
+   "kind": "nonprofit",
    "category": "web & digital"
   },
   {
@@ -555,6 +589,23 @@
    "region": "Saint Paul, Minnesota",
    "due": "Jan 18",
    "summary": "Redesign website with improved user experience and functionality for library foundation.",
+   "tags": [
+    "web & digital"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": "2027-01-18",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "web & digital"
+  },
+  {
+   "title": "Request for Proposals: Website Redesign",
+   "url": "https://nonprofit-jobs.org/RFP-Work-Hub/",
+   "buyer": "The Friends of the Saint Paul Public Library",
+   "region": "Saint Paul, Minnesota",
+   "due": "Jan 18",
+   "summary": "Website redesign with responsive design, copywriting, and staff-friendly content management.",
    "tags": [
     "web & digital"
    ],
