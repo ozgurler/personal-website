@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "count": 75,
+ "updated": "2026-12-27",
+ "count": 74,
  "items": [
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
@@ -483,7 +483,7 @@
    "title": "Website Redesign, Development, Hosting, and Support",
    "url": "https://lundvt.org/wordpress/wp-content/uploads/2026/11/Lund-Website-Redesign-RFP.pdf",
    "buyer": "Lund",
-   "region": "Burlington, Vermont",
+   "region": "Vermont",
    "due": "Jan 04",
    "summary": "Website redesign, rebuild, hosting, and support with improved findability and staff management.",
    "tags": [
@@ -583,29 +583,12 @@
    "category": "web & digital"
   },
   {
-   "title": "Website Redesign RFP",
+   "title": "Request for Proposals: Website Redesign",
    "url": "https://lootleads.ai/blog/website-rfp-examples",
    "buyer": "Friends of the Saint Paul Public Library",
-   "region": "Saint Paul, Minnesota",
+   "region": "Saint Paul, MN",
    "due": "Jan 18",
    "summary": "Redesign website with improved user experience and functionality for library foundation.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2027-01-18",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
-   "title": "Request for Proposals: Website Redesign",
-   "url": "https://nonprofit-jobs.org/RFP-Work-Hub/",
-   "buyer": "The Friends of the Saint Paul Public Library",
-   "region": "Saint Paul, Minnesota",
-   "due": "Jan 18",
-   "summary": "Website redesign with responsive design, copywriting, and staff-friendly content management.",
    "tags": [
     "web & digital"
    ],
