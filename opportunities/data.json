@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "count": 74,
+ "updated": "2026-12-28",
+ "count": 70,
  "items": [
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
@@ -138,23 +138,6 @@
    "country": "CA",
    "kind": "government",
    "category": "cybersecurity"
-  },
-  {
-   "title": "Enterprise Architect (System Migration Specialist) \u2013 Level 3",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-291-15585356",
-   "buyer": "Department of Industry (ISED)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 04",
-   "summary": "Level 3 Enterprise Architect for cloud migration, governance, and system modernization support.",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-04",
-   "country": "CA",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "R499--Pension Optimization Initiative (POI) Request for Information (RFI)",
@@ -344,6 +327,40 @@
    "category": "telecom & networking"
   },
   {
+   "title": "RFP 2026-03 \u2013 Voice Over IP Phone System",
+   "url": "https://elcoforangecounty.org/wp-content/uploads/2026/08/RFP-2026-03-VoIP-Phone-System-with-Exhibit-A.pdf",
+   "buyer": "Early Learning Coalition of Orange County",
+   "region": "Orange County, Florida",
+   "due": "no date listed",
+   "summary": "Nonprofit seeks Voice Over IP phone system vendor with software and services compatible with existing infrastructure.",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "telecom & networking"
+  },
+  {
+   "title": "Cloud Hosted VoIP Telephone System and Related Services",
+   "url": "https://www.stcplanning.org/wp-content/uploads/2026/10/Request-for-Proposals_Phones.pdf",
+   "buyer": "Southern Tier Central Regional Planning & Development Board (STC)",
+   "region": "New York",
+   "due": "no date listed",
+   "summary": "Cloud-hosted VoIP telephone system to replace existing service for office, hybrid, and remote operations.",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "telecom & networking"
+  },
+  {
    "title": "U.S. Senate Retail Accounting System",
    "url": "https://sam.gov/workspace/contract/opp/e0cc5531c1254e6d8bdc409f0c368682/view",
    "buyer": "SENATE, THE",
@@ -478,23 +495,6 @@
    "country": "US",
    "kind": "nonprofit",
    "category": "CRM & business systems"
-  },
-  {
-   "title": "Website Redesign, Development, Hosting, and Support",
-   "url": "https://lundvt.org/wordpress/wp-content/uploads/2026/11/Lund-Website-Redesign-RFP.pdf",
-   "buyer": "Lund",
-   "region": "Vermont",
-   "due": "Jan 04",
-   "summary": "Website redesign, rebuild, hosting, and support with improved findability and staff management.",
-   "tags": [
-    "web & digital"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2027-01-04",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "web & digital"
   },
   {
    "title": "Redesign and rebuild of a nonprofit foundation's website, merging two existing sites",
@@ -719,74 +719,6 @@
    "category": "data & AI"
   },
   {
-   "title": "Page Vault Subscription",
-   "url": "https://sam.gov/workspace/contract/opp/b3783cda66e7409ba7c76dd599832c54/view",
-   "buyer": "COMMODITY FUTURES TRADING COMMISSION",
-   "region": "FL",
-   "due": "Jan 04",
-   "summary": "Renew Page Vault software subscription for web collection and legal research.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-04",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "R410--Request for Information for Comprehensive Outcomes through Modernization, Performance, Analysis, Solutions & Services Indefinite Delivery/Indefinite Quantity",
-   "url": "https://sam.gov/workspace/contract/opp/a5e29c7651ee4a0a81941620813ad658/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Jan 04",
-   "summary": "Sources Sought Notice Sources Sought Notice Page 3 of 3 Sources Sought Notice *= Required Field Sources Sought Notice Page 1 of 3 DESCRIPTION Department of Veterans Affairs (VA)\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-04",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "DA10--Privileged Access Management Tool (NEXT GEN PAM) - RFI via sam.gov (VA-27-00019703)",
-   "url": "https://sam.gov/workspace/contract/opp/1f1fc3abcf194fe88aa33846afd69f80/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "TX",
-   "due": "Jan 04",
-   "summary": "VA NextGen Privileged Access Management (PAM) Solution TAC Number: VA-27-00019703 Page 14 of 33 N/A Please look at attachments.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-04",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "FY27 ORACLE PRIMAVERA P6 SOFTWARE-ORACLE CORP PRODUCTS",
-   "url": "https://sam.gov/workspace/contract/opp/980567a6b2164917b02059d429f5980e/view",
-   "buyer": "TRANSPORTATION, DEPARTMENT OF",
-   "region": "VA",
-   "due": "Jan 04",
-   "summary": "THE FEDERAL HIGHWAY ADMINISTRATION, EASTERN FEDERAL LANDS HIGHWAY DIVISION INTENDS TO PROCURE PRIMAVERA P6, ORACLE CORPORATION PRODUCTS. THE ORACLE SOFTWARE IS CURRENTLY IN USE BY\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-04",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
    "url": "https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view",
    "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
@@ -928,7 +860,7 @@
    "buyer": "FEDERAL DEPOSIT INSURANCE CORPORATION",
    "region": "VA",
    "due": "Jan 12",
-   "summary": "Offerors?must?demonstrate?technical?acceptability?by?providing?a?response?that?addresses?the?following?minimum?technical?requirements:?\u2026",
+   "summary": "Attachmate Reflections software maintenance and support services.",
    "tags": [
     "software & apps"
    ],
@@ -962,7 +894,7 @@
    "buyer": "FEDERAL COMMUNICATIONS COMMISSION",
    "region": "DC",
    "due": "Jan 22",
-   "summary": "At the request of the Federal Communications Commission (FCC) Office of Managing Director (OMD), and to ensure wide exposure of the Universal Service Administrative Company's\u2026",
+   "summary": "FCC/USAC seeks enterprise geocoder solution software.",
    "tags": [
     "software & apps"
    ],
