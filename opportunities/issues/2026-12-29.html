@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RFP Digest, December 29, 2026 | Emre Ozgurler</title>
+<meta name="description" content="Weekly RFP Digest issue of December 29, 2026: 16 opportunities.">
+<link rel="canonical" href="https://www.emreozgurler.com/opportunities/issues/2026-12-29.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RFP Digest, December 29, 2026">
+<meta property="og:description" content="Weekly RFP Digest issue of December 29, 2026: 16 opportunities.">
+<meta property="og:url" content="https://www.emreozgurler.com/opportunities/issues/2026-12-29.html">
+<meta property="og:image" content="https://www.emreozgurler.com/og-image.png">
+<link rel="alternate" type="application/rss+xml" title="RFP Digest" href="/opportunities/feed.xml">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="preload" href="/fonts/BarlowCondensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Page layout only. Colours, fonts, top bar, header band and footer come from the
+     site's shared /theme.css so this page follows the rest of emreozgurler.com. */
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{line-height:1.55;font-size:17px;-webkit-text-size-adjust:100%}
+  .wrap{max-width:960px;margin:0 auto}
+  .eo-nav .links{display:flex;align-items:center;gap:.2rem}
+  .eo-nav .links a:not(.back){font-weight:500;font-size:.95rem;color:#000;text-decoration:none;padding:.5rem .8rem;border-radius:8px}
+  .eo-nav .links a:not(.back):hover,.eo-nav .links a.on{background:var(--mint)}
+  .eo-nav .links .back{margin-left:.5rem}
+  header{padding:clamp(2.2rem,6vh,3.6rem) clamp(1.1rem,4vw,3rem) clamp(2.2rem,6vh,3.4rem)}
+  header h1{margin:.5rem 0 .9rem}
+  header p{max-width:40em;font-size:1.08rem}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,11rem));gap:.8rem;margin-top:1.6rem}
+  .stats div{background:#fff;color:var(--text);border-radius:12px;padding:.8rem 1rem .9rem;font-size:.9rem}
+  .stats b{display:block;font-family:var(--display);font-weight:700;font-size:2.1rem;line-height:1;color:var(--green);margin-bottom:.25rem}
+  main{padding:clamp(2rem,6vh,3.5rem) clamp(1.1rem,4vw,3rem) clamp(2.5rem,7vh,4rem)}
+  .tools{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .pills a,.pills button{font:500 .9rem var(--body);color:var(--green);background:#fff;border:1px solid var(--mint-2);border-radius:999px;padding:.35rem .85rem;text-decoration:none;cursor:pointer}
+  .pills a:hover,.pills button:hover{background:var(--mint)}
+  .pills button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  .pills a{display:inline-block}
+  .pills a::first-letter{text-transform:uppercase}
+  .pills span{color:var(--mute);margin-left:.25rem}
+  h2.section{font-size:1.8rem;line-height:1.05;margin:2.4rem 0 1rem;padding-top:1rem;text-transform:none;
+     background:linear-gradient(var(--mark),var(--mark)) 0 0/3.2rem 6px no-repeat}
+  h2.section::first-letter{text-transform:uppercase}
+  h2.section span{font:500 .9rem var(--body);color:var(--mute);margin-left:.7rem}
+  .list{display:grid;gap:.9rem}
+  .list .entry,.issue{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--mint-2);
+     border-top:1px solid var(--mint-2);border-left:4px solid var(--green-mid);border-radius:12px;padding:1.1rem 1.3rem 1.2rem}
+  .list .entry.np{border-left-color:var(--mark)}
+  .meta{display:flex;gap:.5rem .9rem;flex-wrap:wrap;align-items:center;font-size:.86rem;font-weight:500;color:var(--mute);margin-bottom:.5rem}
+  .meta .cat{background:var(--mint);color:var(--green);border-radius:999px;padding:.1rem .7rem;font-weight:600}
+  .list .entry.np .meta .cat{background:#FFF3B8;color:#5A4A00}
+  .meta .due{color:#9A2B17;font-weight:600}
+  .entry h3,.issue h3{font-size:1.3rem;line-height:1.15;margin-bottom:.35rem}
+  .entry p{font-size:.97rem;max-width:52em;color:var(--text)}
+  .entry .buyer{font-size:.9rem;color:var(--mute);margin-top:.4rem}
+  .entry.closed{opacity:.55;border-left-color:var(--mint-2)}
+  .entry.closed .meta .due{color:var(--mute)}
+  .entry.closed .meta .due::after{content:" (closed)"}
+  .public{background:var(--mint);border-left:4px solid var(--mark);border-radius:8px;padding:.8rem 1rem;margin-bottom:1.4rem;font-size:.97rem}
+  .empty{background:var(--mint);border-radius:12px;padding:1.2rem 1.4rem}
+  .note{font-size:.9rem;color:var(--mute);margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--mint-2)}
+  .subscribe{margin:1.6rem 0 0;padding:1.2rem 1.4rem;background:var(--mint);border:1px solid var(--mint-2);border-radius:12px}
+  .subscribe a{color:var(--green);font-weight:600}
+  [hidden]{display:none!important}
+  @media(max-width:480px){.eo-nav .logo span{display:none}}
+  @media(max-width:720px){
+    .eo-nav .links a:not(.back):not(.keep){display:none}
+    .eo-nav .links a{white-space:nowrap;padding:.45rem .6rem!important;font-size:.9rem!important}
+    .eo-nav .links .back{display:none}
+    .stats{grid-template-columns:1fr 1fr}
+  }
+</style>
+<link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+<div class="eo-nav" role="navigation" aria-label="Site"><div class="bar">
+  <a class="logo" href="/index.html"><b>EO</b><span>Emre Ozgurler</span></a>
+  <div class="links">
+    <a href="/opportunities/index.html" class="keep">Public RFPs</a>
+    <a href="/opportunities/issues/index.html" class="keep on">Weekly issues</a>
+    <a href="/insights/index.html">Insights</a>
+    <a class="back" href="/index.html">Back to site</a>
+  </div>
+</div></div>
+<header>
+  <div class="wrap">
+    <span class="mono-label">Weekly issue</span>
+    <h1>December 29, 2026</h1>
+    <p>16 opportunities in this issue. Closed ones are greyed out.</p>
+    
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    
+
+<p class="public">These are public notices. Each buyer has published its RFP openly so that any qualified vendor can respond, and every card links to the buyer's own posting.</p>
+<div class="tools">
+  <div class="pills" id="kind" role="group" aria-label="Filter by buyer">
+    <button type="button" data-kind="all" aria-pressed="true">All buyers</button>
+    <button type="button" data-kind="nonprofit" aria-pressed="false">Nonprofit</button>
+    <button type="button" data-kind="government" aria-pressed="false">Government</button>
+  </div>
+  <div class="pills"><a href="#managed-it-support">managed IT &amp; support<span>2</span></a><a href="#cloud-infrastructure">cloud &amp; infrastructure<span>3</span></a><a href="#telecom-networking">telecom &amp; networking<span>3</span></a><a href="#crm-business-systems">CRM &amp; business systems<span>1</span></a><a href="#web-digital">web &amp; digital<span>1</span></a><a href="#software-apps">software &amp; apps<span>4</span></a><a href="#it-consulting-strategy">IT consulting &amp; strategy<span>2</span></a></div>
+</div>
+
+<section data-group>
+<h2 class="section" id="managed-it-support">managed IT &amp; support<span>2 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/852ddac76c504fbcbafa50bc0d0a8898/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 11</span></div>
+    <h3>H--Five (5) year award for IRC Controlled Cleaning</h3>
+    <p>Amend IRC Control Cleaning Solicitation, RFQ No. 1305M426Q00073, to incorporate the updated Questions and Answers list from site visit, revised Performance Work Statement and add…</p>
+    <div class="buyer">COMMERCE, DEPARTMENT OF</div>
+  </a>
+
+  <a class="entry np" data-kind="nonprofit" href="https://www.cleat.ai/government/contracts/rfp-for-on-call-information-technology-support-services-eafg" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Nonprofit &amp; foundation</span><span class="due">Due Feb 11</span></div>
+    <h3>RFP for On-Call Information Technology Support Services</h3>
+    <p>On-call IT support including help desk, security, device management, and network troubleshooting for Microsoft 365.</p>
+    <div class="buyer">San Antonio Housing Trust Foundation, San Antonio, TX</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="cloud-infrastructure">cloud &amp; infrastructure<span>3 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/575c90674bfd4373aacb3d9b24c285ab/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 12</span></div>
+    <h3>ISBEE/IEE Set Aside FPSU Medicare Claims Management</h3>
+    <p>1. DESCRIPTIONThis is a combined synopsis/solicitation for commercial products or commercial services prepared in accordance with FAR part 12. This announcement constitutes the…</p>
+    <div class="buyer">HEALTH AND HUMAN SERVICES, DEPARTMENT OF, MT</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/721c029f91ac4cd69a119b2f613db536/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 13</span></div>
+    <h3>D--RFI for the Modernization and Replacement of EDMS</h3>
+    <p>Replace electronic document management system for Marine Minerals Administration.</p>
+    <div class="buyer">INTERIOR, DEPARTMENT OF THE</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/6492ce47d4874c65bc3f41bb6e385e6e/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 15</span></div>
+    <h3>7A--18690 MORU PROVIDE LENEL SECURITY SRVC</h3>
+    <p>18690 MORU PROVIDE LENEL SECURITY SRVC</p>
+    <div class="buyer">INTERIOR, DEPARTMENT OF THE</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="telecom-networking">telecom &amp; networking<span>3 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/969e413821ac4e3fa10f644f46f71b0c/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 08</span></div>
+    <h3>Phoenix Indian Medical Center Cable Television Services</h3>
+    <p>The Health and Human Services (HHS), Indian Health Service (IHS), Phoenix Indian Medical Center (PIMC) has a requirement to provide Television and Music Programming services for…</p>
+    <div class="buyer">HEALTH AND HUMAN SERVICES, DEPARTMENT OF, AZ</div>
+  </a>
+
+  <a class="entry np" data-kind="nonprofit" href="https://elcoforangecounty.org/wp-content/uploads/2026/08/RFP-2026-03-VoIP-Phone-System-with-Exhibit-A.pdf" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Nonprofit &amp; foundation</span><span class="due">No deadline listed</span></div>
+    <h3>RFP 2026-03 – Voice Over IP Phone System</h3>
+    <p>Nonprofit seeks Voice Over IP phone system vendor with software and services compatible with existing infrastructure.</p>
+    <div class="buyer">Early Learning Coalition of Orange County, Orange County, Florida</div>
+  </a>
+
+  <a class="entry np" data-kind="nonprofit" href="https://www.stcplanning.org/wp-content/uploads/2026/10/Request-for-Proposals_Phones.pdf" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Nonprofit &amp; foundation</span><span class="due">No deadline listed</span></div>
+    <h3>Cloud Hosted VoIP Telephone System and Related Services</h3>
+    <p>Cloud-hosted VoIP telephone system to replace existing service for office, hybrid, and remote operations.</p>
+    <div class="buyer">Southern Tier Central Regional Planning &amp; Development Board (STC), New York</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="crm-business-systems">CRM &amp; business systems<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-248-80940319" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Jan 31</span></div>
+    <h3>2026-0070 - RP - Microsoft Dynamics 365 Business Central</h3>
+    <p>Implement Microsoft Dynamics 365 Business Central with integration, migration, training services.</p>
+    <div class="buyer">Workers Safety and Compensation Commission (WSCC), *Northwest Territories *Nunavut Territory</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="web-digital">web &amp; digital<span>1 open</span></h2>
+<div class="list">
+
+  <a class="entry np" data-kind="nonprofit" href="https://deeprfp.com/opportunities/us-website-design-rfps/" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Nonprofit &amp; foundation</span><span class="due">Due Jan 11</span></div>
+    <h3>Request for Proposal: Website Redesign</h3>
+    <p>WordPress website redesign with WCAG 2.2 AA accessibility standards and testing.</p>
+    <div class="buyer">Shawnee Health Service and Development Corporation, Carterville, Illinois</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="software-apps">software &amp; apps<span>4 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/b388845543ed43c9adb564126c15f310/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 12</span></div>
+    <h3>Attachmate Reflections Software Maintenance</h3>
+    <p>Attachmate Reflections software maintenance and support services.</p>
+    <div class="buyer">FEDERAL DEPOSIT INSURANCE CORPORATION, VA</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/f5422f5f5a3b47f29966b13dd11fded9/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 22</span></div>
+    <h3>USAC RFQ: Enterprise Geocoder Solution</h3>
+    <p>FCC/USAC seeks enterprise geocoder solution software.</p>
+    <div class="buyer">FEDERAL COMMUNICATIONS COMMISSION, DC</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://a856-cityrecord.nyc.gov/RequestDetail/20261217024" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US state &amp; local</span><span class="due">Due Jan 25</span></div>
+    <h3>Solutions for In-Person Payments</h3>
+    <p>Provide in-person payment solutions integrating with City&#39;s backend system.</p>
+    <div class="buyer">Finance, New York, NY</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/03fe5362075e4a9dbdc2a2b90f547028/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 25</span></div>
+    <h3>HRD ALLTAX software</h3>
+    <p>HRD ALLTAX software.</p>
+    <div class="buyer">INTERIOR, DEPARTMENT OF THE</div>
+  </a>
+
+</div>
+</section>
+
+<section data-group>
+<h2 class="section" id="it-consulting-strategy">IT consulting &amp; strategy<span>2 open</span></h2>
+<div class="list">
+
+  <a class="entry" data-kind="government" href="https://sam.gov/workspace/contract/opp/d10c3b8dd6d945f78d49227d024bd023/view" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">US federal</span><span class="due">Due Jan 14</span></div>
+    <h3>Request for Information and Capabilities (RFI) for Identity Resolution and a Persistent Unique Identifier</h3>
+    <p>Please see attached RFI document for full details. The RRB seeks to obtain the services of a SAM registered vendor that can and has provided the services the same or similar as…</p>
+    <div class="buyer">RAILROAD RETIREMENT BOARD, IL</div>
+  </a>
+
+  <a class="entry" data-kind="government" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-43-20893476" target="_blank" rel="noopener">
+    <div class="meta"><span class="cat">Canada</span><span class="due">Due Jan 18</span></div>
+    <h3>TBIPS 26-58182 - Professional Services for NRC-CIOB/OFRM</h3>
+    <p>IT consulting for facility digital infrastructure, IoT, and research technology initiatives.</p>
+    <div class="buyer">National Research Council of Canada (NRC), *Canada</div>
+  </a>
+
+</div>
+</section>
+
+<p class="empty" id="none" hidden>Nothing open from this kind of buyer today. The list refreshes every morning.</p>
+<script>
+(function(){
+  var bar=document.getElementById('kind'); if(!bar) return;
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return; var k=b.dataset.kind, shown=0;
+    bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('[data-group]').forEach(function(g){
+      var n=0; g.querySelectorAll('.entry').forEach(function(a){var on=k==='all'||a.dataset.kind===k; a.hidden=!on; if(on)n++;});
+      g.hidden=!n; shown+=n;
+    });
+    document.getElementById('none').hidden=shown>0;
+  });
+})();
+</script>
+
+
+    
+    <p class="note"><b>Everything listed here is public information.</b> Each notice was published openly by the buyer for any vendor to read and respond to; nothing here is confidential or restricted. Government notices come from official open-data feeds (SAM.gov, CanadaBuys, city open-data portals). Nonprofit postings are found by a daily web search and link to the organization's own page. Confirm details and deadlines at the source before you bid. Updated December 29, 2026.</p>
+  </div>
+</main>
+<div class="eo-foot" role="contentinfo"><div class="bar"><span>Emre Ozgurler, Portland, OR</span><span>© 2026</span></div></div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6620711eeb8e4f23ac8d801ad4790456"}'></script>
+</body>
+</html>
