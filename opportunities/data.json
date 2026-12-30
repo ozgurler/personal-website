@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "count": 72,
+ "updated": "2026-12-30",
+ "count": 70,
  "items": [
   {
    "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
@@ -175,6 +175,23 @@
    "category": "cloud & infrastructure"
   },
   {
+   "title": "National Cancer Institute (NCI) Information Technology Resource Center (ITRC)",
+   "url": "https://sam.gov/workspace/contract/opp/714ce1bac22e461d9ad5be58fec3706e/view",
+   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Jan 08",
+   "summary": "SOURCES SOUGHT NOTICE Solicitation Number: 75N98027Q00192 Title: National Cancer Institute (NCI) Information Technology Resource Center (ITRC) NAICS Code: 518210 Description: The\u2026",
+   "tags": [
+    "cloud & infrastructure"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-08",
+   "country": "US",
+   "kind": "government",
+   "category": "cloud & infrastructure"
+  },
+  {
    "title": "Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
    "url": "https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view",
    "buyer": "COMMERCE, DEPARTMENT OF",
@@ -275,6 +292,23 @@
    "country": "CA",
    "kind": "government",
    "category": "cloud & infrastructure"
+  },
+  {
+   "title": "RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers\u0092 Warning Information Network (EMWIN) Services",
+   "url": "https://sam.gov/workspace/contract/opp/6e591bc1c43642f293a841fbb0743d52/view",
+   "buyer": "COMMERCE, DEPARTMENT OF",
+   "region": "MD",
+   "due": "Jan 07",
+   "summary": "The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and\u2026",
+   "tags": [
+    "telecom & networking"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-07",
+   "country": "US",
+   "kind": "government",
+   "category": "telecom & networking"
   },
   {
    "title": "University Lunar Tracking and Communication Services",
@@ -669,40 +703,6 @@
    "category": "web & digital"
   },
   {
-   "title": "Advancing AI-Enabled Models for Care and Community Transformation",
-   "url": "https://www.caresource.com/about-us/caresource-foundation/advancing-care-transformation-rfp/",
-   "buyer": "CareSource Foundation",
-   "region": "",
-   "due": "Jan 06",
-   "summary": "AI-enabled solutions to improve care delivery and community engagement for Medicaid populations.",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": "2027-01-06",
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "data & AI"
-  },
-  {
-   "title": "Digital Twin Workplace Inventory and Asset Management Solution",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963",
-   "buyer": "Canada Revenue Agency (CRA)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 06",
-   "summary": "Digital Twin and AI-powered inventory asset management solution information.",
-   "tags": [
-    "data & AI"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-06",
-   "country": "CA",
-   "kind": "government",
-   "category": "data & AI"
-  },
-  {
    "title": "A.7 Programmer/Analyst - Level 3",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377",
    "buyer": "Department of Industry (ISED)",
@@ -752,57 +752,6 @@
    "country": "CA",
    "kind": "government",
    "category": "data & AI"
-  },
-  {
-   "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
-   "url": "https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Jan 06",
-   "summary": "The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0003 is as follows: To extend the Offer Due Date to January 6, 2027 at 10:00am ET. A subsequent amendment will be\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-06",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Program/Project Title Part D Transaction Facilitator Bridge",
-   "url": "https://sam.gov/workspace/contract/opp/3a7799536d6c49198af0bf437ba9d0a8/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Jan 06",
-   "summary": "The purpose of this pre-solicitation notice is to communicate the Government\u0092s intent to sole source a bridge contract to NDC Health. An approved Justification and Approval for\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-06",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "Pharmacy Patient Workflow Tracking System",
-   "url": "https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "NM",
-   "due": "Jan 06",
-   "summary": "Pharmacy patient workflow tracking system software solution.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-06",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
   },
   {
    "title": "Etech System Software for Laundry CTX",
@@ -970,6 +919,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-25",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "@Risk software",
+   "url": "https://sam.gov/workspace/contract/opp/8363ee341ec24613a1bbd785a3bd5d51/view",
+   "buyer": "EXPORT-IMPORT BANK OF THE US",
+   "region": "",
+   "due": "Jan 29",
+   "summary": "***SUBJECT TO THE AVAILABILITY OF FUNDS*** COMBINED SYNOPSIS/SOLICITATION # 83310127Q0020 NAICS Code 519290 Software Publishers PSC 7A21 IT AND TELECOM - BUSINESS APPLICATION\u2026",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-29",
    "country": "US",
    "kind": "government",
    "category": "software & apps"

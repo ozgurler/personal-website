@@ -74,6 +74,13 @@
 <category>cloud &amp; infrastructure</category>
 </item>
 <item>
+<title>National Cancer Institute (NCI) Information Technology Resource Center (ITRC)</title>
+<link>https://sam.gov/workspace/contract/opp/714ce1bac22e461d9ad5be58fec3706e/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/714ce1bac22e461d9ad5be58fec3706e/view</guid>
+<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Jan 08. SOURCES SOUGHT NOTICE Solicitation Number: 75N98027Q00192 Title: National Cancer Institute (NCI) Information Technology Resource Center (ITRC) NAICS Code: 518210 Description: The…</description>
+<category>cloud &amp; infrastructure</category>
+</item>
+<item>
 <title>Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process</title>
 <link>https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view</guid>
@@ -114,6 +121,13 @@
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-150-32854205</guid>
 <description>Canada, Shared Services Canada (SSC). Due Jan 25. OpenStack technology architect level 3 for Shared Services Canada cloud infrastructure.</description>
 <category>cloud &amp; infrastructure</category>
+</item>
+<item>
+<title>RFI - Commercial Alternatives for GOES Rebroadcast (GRB) and High-Rate Information Transmission (HRIT) / Emergency Managers Warning Information Network (EMWIN) Services</title>
+<link>https://sam.gov/workspace/contract/opp/6e591bc1c43642f293a841fbb0743d52/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/6e591bc1c43642f293a841fbb0743d52/view</guid>
+<description>US federal, COMMERCE, DEPARTMENT OF. Due Jan 07. The National Oceanic and Atmospheric Administration (NOAA) is seeking information from commercial industry partners regarding the feasibility, technical approach, and…</description>
+<category>telecom &amp; networking</category>
 </item>
 <item>
 <title>University Lunar Tracking and Communication Services</title>
@@ -277,20 +291,6 @@
 <category>web &amp; digital</category>
 </item>
 <item>
-<title>Advancing AI-Enabled Models for Care and Community Transformation</title>
-<link>https://www.caresource.com/about-us/caresource-foundation/advancing-care-transformation-rfp/</link>
-<guid isPermaLink="false">https://www.caresource.com/about-us/caresource-foundation/advancing-care-transformation-rfp/</guid>
-<description>Nonprofit &amp; foundation, CareSource Foundation. Due Jan 06. AI-enabled solutions to improve care delivery and community engagement for Medicaid populations.</description>
-<category>data &amp; AI</category>
-</item>
-<item>
-<title>Digital Twin Workplace Inventory and Asset Management Solution</title>
-<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963</link>
-<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-156-78591963</guid>
-<description>Canada, Canada Revenue Agency (CRA). Due Jan 06. Digital Twin and AI-powered inventory asset management solution information.</description>
-<category>data &amp; AI</category>
-</item>
-<item>
 <title>A.7 Programmer/Analyst - Level 3</title>
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-460-30788377</guid>
@@ -312,27 +312,6 @@
 <category>data &amp; AI</category>
 </item>
 <item>
-<title>DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)</title>
-<link>https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/24eb03e16d084f5a87ff540ab63d9abe/view</guid>
-<description>US federal, VETERANS AFFAIRS, DEPARTMENT OF. Due Jan 06. The purpose of this amendment, 0001 to Solicitation No. 36C10B27R0003 is as follows: To extend the Offer Due Date to January 6, 2027 at 10:00am ET. A subsequent amendment will be…</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>Program/Project Title Part D Transaction Facilitator Bridge</title>
-<link>https://sam.gov/workspace/contract/opp/3a7799536d6c49198af0bf437ba9d0a8/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/3a7799536d6c49198af0bf437ba9d0a8/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Jan 06. The purpose of this pre-solicitation notice is to communicate the Governments intent to sole source a bridge contract to NDC Health. An approved Justification and Approval for…</description>
-<category>software &amp; apps</category>
-</item>
-<item>
-<title>Pharmacy Patient Workflow Tracking System</title>
-<link>https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view</link>
-<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view</guid>
-<description>US federal, HEALTH AND HUMAN SERVICES, DEPARTMENT OF. Due Jan 06. Pharmacy patient workflow tracking system software solution.</description>
-<category>software &amp; apps</category>
-</item>
-<item>
 <title>Etech System Software for Laundry CTX</title>
 <link>https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view</link>
 <guid isPermaLink="false">https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view</guid>
@@ -351,6 +330,27 @@
 <link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-157-36400167</link>
 <guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-157-36400167</guid>
 <description>Canada, Department of Health (HC). Due Jan 08. Replace Health Canada's DTB submission gateway system.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>9F008-260063 - C2M2 ISS Payload</title>
+<link>https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032437?anId=ANONYMOUS</link>
+<guid isPermaLink="false">https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032437?anId=ANONYMOUS</guid>
+<description>Canada, Department of Public Works and Government Services (PSPC). Due Jan 08. C2M2 ISS payload software development.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>re-tender - IT Programmer/Analyst</title>
+<link>https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006</link>
+<guid isPermaLink="false">https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006</guid>
+<description>Canada, Canadian Institutes of Health Research (CIHR). Due Jan 11. Level 3 Programmer Analyst for IM/IT projects, system enhancements, and custom application development.</description>
+<category>software &amp; apps</category>
+</item>
+<item>
+<title>Attachmate Reflections Software Maintenance</title>
+<link>https://sam.gov/workspace/contract/opp/b388845543ed43c9adb564126c15f310/view</link>
+<guid isPermaLink="false">https://sam.gov/workspace/contract/opp/b388845543ed43c9adb564126c15f310/view</guid>
+<description>US federal, FEDERAL DEPOSIT INSURANCE CORPORATION. Due Jan 12. Attachmate Reflections software maintenance and support services.</description>
 <category>software &amp; apps</category>
 </item>
 </channel></rss>
