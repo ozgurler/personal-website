@@ -1,41 +1,7 @@
 {
- "updated": "2026-12-31",
- "count": 67,
+ "updated": "2027-01-01",
+ "count": 52,
  "items": [
-  {
-   "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
-   "url": "https://sam.gov/workspace/contract/opp/dbec74ae29ad4ce8a0d46acb34678e2f/view",
-   "buyer": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "region": "",
-   "due": "Jan 08",
-   "summary": "Managed print device services as a service for enterprise operations.",
-   "tags": [
-    "managed IT & support"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "managed IT & support"
-  },
-  {
-   "title": "Hosting, Support and Maintenance of the Recalls and Safety Alerts (RSA) System",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-752-79369895",
-   "buyer": "Department of Health (HC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 08",
-   "summary": "Hosting, support and maintenance of Drupal-based recalls and safety alerts system.",
-   "tags": [
-    "managed IT & support"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "managed IT & support"
-  },
   {
    "title": "H--Five (5) year award for IRC Controlled Cleaning",
    "url": "https://sam.gov/workspace/contract/opp/852ddac76c504fbcbafa50bc0d0a8898/view",
@@ -91,7 +57,7 @@
    "title": "RFP for On-Call Information Technology Support Services",
    "url": "https://www.cleat.ai/government/contracts/rfp-for-on-call-information-technology-support-services-eafg",
    "buyer": "San Antonio Housing Trust Foundation",
-   "region": "San Antonio, TX",
+   "region": "San Antonio, Texas",
    "due": "Feb 11",
    "summary": "On-call IT support including help desk, security, device management, and network troubleshooting for Microsoft 365.",
    "tags": [
@@ -140,23 +106,6 @@
    "category": "managed IT & support"
   },
   {
-   "title": "NPP-TBIPS C.3. Information technology security threat and risk assessment and certification and accreditation analyst.",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-374-11105376",
-   "buyer": "Natural Sciences and Engineering Research Council (NSERC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 08",
-   "summary": "Assess security and certify Microsoft Dynamics 365 grants management solution.",
-   "tags": [
-    "cybersecurity"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "cybersecurity"
-  },
-  {
    "title": "RFI - Canadian Forces Land Electronic Warfare Modernization (CFLEWM) Project",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6009047011-Doc6013977274",
    "buyer": "Department of Public Works and Government Services (PSPC)",
@@ -173,57 +122,6 @@
    "country": "CA",
    "kind": "government",
    "category": "cybersecurity"
-  },
-  {
-   "title": "National Cancer Institute (NCI) Information Technology Resource Center (ITRC)",
-   "url": "https://sam.gov/workspace/contract/opp/714ce1bac22e461d9ad5be58fec3706e/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "MD",
-   "due": "Jan 08",
-   "summary": "SOURCES SOUGHT NOTICE Solicitation Number: 75N98027Q00192 Title: National Cancer Institute (NCI) Information Technology Resource Center (ITRC) NAICS Code: 518210 Description: The\u2026",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
-   "title": "Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
-   "url": "https://sam.gov/workspace/contract/opp/86ed030d19e24f29bee9d85461194284/view",
-   "buyer": "COMMERCE, DEPARTMENT OF",
-   "region": "VA",
-   "due": "Jan 08",
-   "summary": "Please see the attachments for description of this Requiest for Information (RFI).",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
-  },
-  {
-   "title": "Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
-   "url": "https://sam.gov/workspace/contract/opp/6e4b1412a84642a2ae89c643b779eb2c/view",
-   "buyer": "COMMERCE, DEPARTMENT OF",
-   "region": "VA",
-   "due": "Jan 08",
-   "summary": "Please see the attachments for description of this Requiest for Information (RFI). Amendment 0001 - Notice Regarding Responses to Submitted Questions Due to the high number of\u2026",
-   "tags": [
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "cloud & infrastructure"
   },
   {
    "title": "ISBEE/IEE Set Aside FPSU Medicare Claims Management",
@@ -294,57 +192,6 @@
    "category": "cloud & infrastructure"
   },
   {
-   "title": "University Lunar Tracking and Communication Services",
-   "url": "https://sam.gov/workspace/contract/opp/7ae8310493bb484fb93e15ad4fee52cb/view",
-   "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-   "region": "",
-   "due": "Jan 08",
-   "summary": "This is a combined synopsis/solicitation for commercial products or commercial services prepared in accordance with part 12. This announcement constitutes the only solicitation.\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
-   "title": "University Lunar Tracking and Communication Services",
-   "url": "https://sam.gov/workspace/contract/opp/035add69701444c2816fa36f652b5e20/view",
-   "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-   "region": "",
-   "due": "Jan 08",
-   "summary": "The purpose of Amendment 002 is as follows: To provide answers to questions submitted. To revise the RFQ Solicitation Section \"Supplies or Services and Prices/Cost \" to reflect a\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
-   "title": "Phoenix Indian Medical Center Cable Television Services",
-   "url": "https://sam.gov/workspace/contract/opp/969e413821ac4e3fa10f644f46f71b0c/view",
-   "buyer": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "region": "AZ",
-   "due": "Jan 08",
-   "summary": "The Health and Human Services (HHS), Indian Health Service (IHS), Phoenix Indian Medical Center (PIMC) has a requirement to provide Television and Music Programming services for\u2026",
-   "tags": [
-    "telecom & networking"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "telecom & networking"
-  },
-  {
    "title": "Request for Information for Telecom Voice Services",
    "url": "https://sam.gov/workspace/contract/opp/eba82edd859d4ddba466960553ba2b76/view",
    "buyer": "SOCIAL SECURITY ADMINISTRATION",
@@ -411,23 +258,6 @@
    "country": "US",
    "kind": "nonprofit",
    "category": "telecom & networking"
-  },
-  {
-   "title": "RFI for Candidate Management Platforms for Public Service Commission",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6029042075-Doc6029078888",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Canada",
-   "due": "Jan 08",
-   "summary": "Candidate management platform for Public Service Commission hiring operations.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "CRM & business systems"
   },
   {
    "title": "A.3 ERP Programmer Analyst - Level 3",
@@ -532,39 +362,21 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "Redesign and rebuild of a nonprofit foundation's website, merging two existing sites",
-   "url": "https://rfp.task4it.pt/oportunidade/web-rfp-in-the-united-states-nonprofit/",
-   "buyer": "Nonprofit foundation",
-   "region": "",
-   "due": "Jan 08",
-   "summary": "Redesign and rebuild nonprofit foundation website merging two existing sites with improved navigation and mobile-friendly design.",
+   "title": "REQUEST FOR PROPOSAL - PAYROLL AND HR SYSTEM",
+   "url": "https://www.yeled.org/request%20for%20proposal%20payroll_1.pdf",
+   "buyer": "Yeled.org",
+   "region": "Brooklyn, NY",
+   "due": "no date listed",
+   "summary": "Nonprofit seeks payroll and HR system for 3,000+ staff with employee data and multi-department tracking.",
    "tags": [
-    "web & digital"
+    "CRM & business systems"
    ],
    "value": "",
    "scope": "Nonprofit & foundation",
-   "due_iso": "2027-01-08",
+   "due_iso": null,
    "country": "US",
    "kind": "nonprofit",
-   "category": "web & digital"
-  },
-  {
-   "title": "TBIPS: A.16 Web Multi-media Content and B.5. Business Process Re-engineering Consultant",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-23-55272998",
-   "buyer": "Department of the Environment (ECCC )",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 08",
-   "summary": "Web multimedia content and business process re-engineering consultants.",
-   "tags": [
-    "web & digital",
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "web & digital"
+   "category": "CRM & business systems"
   },
   {
    "title": "Request for Proposal: Website Redesign",
@@ -720,57 +532,6 @@
    "category": "data & AI"
   },
   {
-   "title": "DTB - Submission Gateway Replacement",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-157-36400167",
-   "buyer": "Department of Health (HC)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 08",
-   "summary": "Replace Health Canada's DTB submission gateway system.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "9F008-260063 - C2M2 ISS Payload",
-   "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032437?anId=ANONYMOUS",
-   "buyer": "Department of Public Works and Government Services (PSPC)",
-   "region": "*Quebec (except NCR) *Canada",
-   "due": "Jan 08",
-   "summary": "C2M2 ISS payload software development.",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
-   "title": "FMCS Microsoft Unified Support Services",
-   "url": "https://sam.gov/workspace/contract/opp/02e2f25cb2a741eabc15e95c71413400/view",
-   "buyer": "FEDERAL MEDIATION AND CONCILIATION SERVICE",
-   "region": "DC",
-   "due": "Jan 08",
-   "summary": "The Federal Mediation and Conciliation Service (FMCS) is soliciting quotations from authorized Microsoft resellers for the annual renewal of Microsoft Unified Support Services.\u2026",
-   "tags": [
-    "software & apps"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "software & apps"
-  },
-  {
    "title": "re-tender - IT Programmer/Analyst",
    "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-423-14424006",
    "buyer": "Canadian Institutes of Health Research (CIHR)",
@@ -834,6 +595,23 @@
    "value": "",
    "scope": "US federal",
    "due_iso": "2027-01-14",
+   "country": "US",
+   "kind": "government",
+   "category": "software & apps"
+  },
+  {
+   "title": "@Risk software",
+   "url": "https://sam.gov/workspace/contract/opp/dcb464ecbfd340bfac74eeddadc8f03d/view",
+   "buyer": "EXPORT-IMPORT BANK OF THE US",
+   "region": "",
+   "due": "Jan 15",
+   "summary": "Export-Import Bank seeks @RISK Industrial software for risk analysis.",
+   "tags": [
+    "software & apps"
+   ],
+   "value": "",
+   "scope": "US federal",
+   "due_iso": "2027-01-15",
    "country": "US",
    "kind": "government",
    "category": "software & apps"
@@ -939,41 +717,6 @@
    "country": "US",
    "kind": "government",
    "category": "software & apps"
-  },
-  {
-   "title": "Application/Software Architect \u2013 Level 3",
-   "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-596-97785985",
-   "buyer": "Department of Industry (ISED)",
-   "region": "*National Capital Region (NCR)",
-   "due": "Jan 08",
-   "summary": "Application architect to guide cloud adoption and modernization of government digital services.",
-   "tags": [
-    "IT consulting & strategy",
-    "cloud & infrastructure"
-   ],
-   "value": "",
-   "scope": "Canada",
-   "due_iso": "2027-01-08",
-   "country": "CA",
-   "kind": "government",
-   "category": "IT consulting & strategy"
-  },
-  {
-   "title": "PeopleSoft Operations and Maintenance",
-   "url": "https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view",
-   "buyer": "UNITED STATES HOLOCAUST MEMORIAL MUSEUM",
-   "region": "DC",
-   "due": "Jan 08",
-   "summary": "This is a combined synopsis/solicitation for commercial services prepared in accordance with part 12. This announcement constitutes the only solicitation. Offers are being\u2026",
-   "tags": [
-    "IT consulting & strategy"
-   ],
-   "value": "",
-   "scope": "US federal",
-   "due_iso": "2027-01-08",
-   "country": "US",
-   "kind": "government",
-   "category": "IT consulting & strategy"
   },
   {
    "title": "REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)",
