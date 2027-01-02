@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01",
- "count": 52,
+ "updated": "2027-01-02",
+ "count": 53,
  "items": [
   {
    "title": "H--Five (5) year award for IRC Controlled Cleaning",
@@ -67,6 +67,24 @@
    "value": "",
    "scope": "Nonprofit & foundation",
    "due_iso": "2027-02-11",
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "managed IT & support"
+  },
+  {
+   "title": "RFP for IT Support Services",
+   "url": "https://nysacho.org/news/rfp-for-it-support-services/",
+   "buyer": "NYSACHO",
+   "region": "New York",
+   "due": "no date listed",
+   "summary": "Managed IT, Microsoft 365, cybersecurity services, and strategic planning for nonprofit health departments.",
+   "tags": [
+    "managed IT & support",
+    "cybersecurity"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
    "country": "US",
    "kind": "nonprofit",
    "category": "managed IT & support"
@@ -226,9 +244,9 @@
    "category": "telecom & networking"
   },
   {
-   "title": "RFP 2026-03 \u2013 Voice Over IP Phone System",
+   "title": "RFP 2026-03 Voice Over IP Phone System",
    "url": "https://elcoforangecounty.org/wp-content/uploads/2026/08/RFP-2026-03-VoIP-Phone-System-with-Exhibit-A.pdf",
-   "buyer": "Early Learning Coalition of Orange County",
+   "buyer": "Early Learning Coalition of Orange County and Foundation for Early Childhood",
    "region": "Orange County, Florida",
    "due": "no date listed",
    "summary": "Nonprofit seeks Voice Over IP phone system vendor with software and services compatible with existing infrastructure.",
@@ -328,23 +346,6 @@
    "category": "CRM & business systems"
   },
   {
-   "title": "Request for Proposals: Salesforce Support for the National Young Farmers Coalition",
-   "url": "https://youngfarmers.org/2026/12/salesforce-rfp/",
-   "buyer": "National Young Farmers Coalition",
-   "region": "",
-   "due": "no date listed",
-   "summary": "Maintain, troubleshoot and extend Salesforce instance with Nonprofit Success Pack support.",
-   "tags": [
-    "CRM & business systems"
-   ],
-   "value": "",
-   "scope": "Nonprofit & foundation",
-   "due_iso": null,
-   "country": "US",
-   "kind": "nonprofit",
-   "category": "CRM & business systems"
-  },
-  {
    "title": "Request for Proposals: Salesforce Migration and Implementation",
    "url": "https://urgentactionfund.org/wp-content/uploads/2025/10/2025-Partnerships-Salesforce-Consultant-RFP_FINAL.pdf",
    "buyer": "Urgent Action Fund for Feminist Activism",
@@ -368,6 +369,23 @@
    "region": "Brooklyn, NY",
    "due": "no date listed",
    "summary": "Nonprofit seeks payroll and HR system for 3,000+ staff with employee data and multi-department tracking.",
+   "tags": [
+    "CRM & business systems"
+   ],
+   "value": "",
+   "scope": "Nonprofit & foundation",
+   "due_iso": null,
+   "country": "US",
+   "kind": "nonprofit",
+   "category": "CRM & business systems"
+  },
+  {
+   "title": "Request for Proposal (RFP): Client Relationship Management (CRM) Implementation",
+   "url": "https://ufwfoundation.org/about/careers/rfpcrmimplementation/",
+   "buyer": "UFW Foundation",
+   "region": "",
+   "due": "no date listed",
+   "summary": "CRM implementation for 100 internal users across multiple departments with configurable workflows.",
    "tags": [
     "CRM & business systems"
    ],
